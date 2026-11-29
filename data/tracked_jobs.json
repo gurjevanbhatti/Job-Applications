@@ -15467,7 +15467,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-29T08:44:24.061881Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-30T23:56:21.634315Z",
     "id": "203557a8-5675-4c1a-b21c-82306b96d11f",
     "issue_number": 2517,
@@ -15475,7 +15476,7 @@
     "locations": [
       "Warren, MI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -46739,7 +46740,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-29T08:44:24.061881Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "609fde11-6095-45a4-902f-79ecf7cee43f",
     "issue_number": 3742,
@@ -46747,7 +46749,7 @@
     "locations": [
       "Overland Park, KS"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -60496,7 +60498,8 @@
       "Bachelor's",
       "MBA"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-29T08:44:24.061881Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "7e8f0983-907b-4479-bc81-0ca013d30bcd",
     "issue_number": 3756,
@@ -60504,7 +60507,7 @@
     "locations": [
       "Cambridge, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -99042,7 +99045,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-29T08:44:24.061881Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-29T23:07:02.080881Z",
     "id": "cb472a4d-abf7-424b-8a9b-bb782e1f01c8",
     "issue_number": 2488,
@@ -99050,7 +99054,7 @@
     "locations": [
       "Arlington, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
