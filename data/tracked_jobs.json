@@ -37008,7 +37008,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-29T17:12:12.211106Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "4e073760-48f3-439e-ba80-07bb70e5b6de",
     "issue_number": 3735,
@@ -37016,7 +37017,7 @@
     "locations": [
       "Overland Park, KS"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -61179,7 +61180,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-29T17:12:12.211106Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "7fe913ae-a03d-465d-bb0d-53351103d575",
     "issue_number": 3757,
@@ -61187,7 +61189,7 @@
     "locations": [
       "San Ramon, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027"
     ],
