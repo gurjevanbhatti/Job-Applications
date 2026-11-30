@@ -2512,7 +2512,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-15T09:26:13.134349Z",
     "id": "05a491cc-5552-4539-b1dc-4bba5dbdcc6c",
     "issue_number": 1661,
@@ -2520,7 +2521,7 @@
     "locations": [
       "Waterloo, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -5773,7 +5774,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-28T15:42:03.415053Z",
     "id": "0c109763-7f92-446e-847b-f3410ae8c02a",
     "issue_number": 2361,
@@ -5781,7 +5783,7 @@
     "locations": [
       "Cambridge, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -11754,6 +11756,33 @@
     ],
     "title": "Product Management & Product Operations Intern",
     "url": "https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022393"
+  },
+  "182b6b08-02f6-4e5d-9d04-66cff81a01f5": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Trimble",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-11-29T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-11-30T15:32:45.908727Z",
+    "id": "182b6b08-02f6-4e5d-9d04-66cff81a01f5",
+    "issue_number": 3815,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3815",
+    "locations": [
+      "Lake Oswego, OR"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214"
   },
   "18803ec8-f589-4545-bb91-2d5378346d55": {
     "applied_at": null,
@@ -26500,6 +26529,35 @@
     "title": "Systems Engineer Intern",
     "url": "https://careers-gdms.icims.com/jobs/74748/job?mobile=true&needsRedirect=false"
   },
+  "37d341cc-fdae-4247-9560-7bcd7e6f2e54": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Travelers",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-11-30T00:00:00Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-11-30T15:32:45.908727Z",
+    "id": "37d341cc-fdae-4247-9560-7bcd7e6f2e54",
+    "issue_number": 3816,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3816",
+    "locations": [
+      "Hartford, CT",
+      "St Paul, MN"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Data Science Leadership Development Program Intern",
+    "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1"
+  },
   "37d58ddd-afcb-49be-bd32-4911843a04c9": {
     "applied_at": null,
     "backfilled": false,
@@ -34759,7 +34817,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-14T02:35:14.350639Z",
     "id": "49430b88-122f-4342-8266-38570cdaf59c",
     "issue_number": 3248,
@@ -34767,7 +34826,7 @@
     "locations": [
       "Spokane, WA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -50049,7 +50108,8 @@
       "Master's",
       "MBA"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-23T23:30:36.913363Z",
     "id": "68798195-c0ff-48d5-9008-b0518e01e992",
     "issue_number": 2129,
@@ -50057,7 +50117,7 @@
     "locations": [
       "Boston, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -60045,7 +60105,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "7d6f686a-2a53-4b3c-a6a4-4f72dbf4775e",
     "issue_number": 3754,
@@ -60055,7 +60116,7 @@
       "Bellevue, WA",
       "Overland Park, KS"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -65113,7 +65174,8 @@
       "Master's",
       "Associate's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-11T23:36:16.435267Z",
     "id": "88f39a62-41a2-461e-af8d-da1fdce26b4e",
     "issue_number": 3129,
@@ -65121,7 +65183,7 @@
     "locations": [
       "Oakbrook Terrace, IL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2026"
     ],
@@ -69035,7 +69097,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-22T23:29:05.860462Z",
     "id": "90978c18-c431-416a-9e39-834cb497bc76",
     "issue_number": 2045,
@@ -69043,7 +69106,7 @@
     "locations": [
       "Illinois"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -71948,7 +72011,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "95c5c80d-1abf-459b-ac62-1feae3f9070b",
     "issue_number": 3767,
@@ -71956,7 +72020,7 @@
     "locations": [
       "Bellevue, WA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -90242,7 +90306,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-22T23:29:05.860462Z",
     "id": "ba0364a9-1ac6-476c-bce0-118895d7a5ed",
     "issue_number": 2053,
@@ -90250,7 +90315,7 @@
     "locations": [
       "North Carolina"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -101548,7 +101613,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-22T23:29:05.860462Z",
     "id": "d0db8f05-2c60-4b81-919a-f0aa54b9cb8c",
     "issue_number": 2056,
@@ -101556,7 +101622,7 @@
     "locations": [
       "Illinois"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -102146,7 +102212,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "d1e8d770-6042-4a01-8c67-67b6e583e8c1",
     "issue_number": 3791,
@@ -102154,7 +102221,7 @@
     "locations": [
       "Fort Wayne, IN"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -113163,7 +113230,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-30T23:56:21.634315Z",
     "id": "e6c43401-ebb5-456a-a86a-953146274922",
     "issue_number": 2547,
@@ -113171,7 +113239,7 @@
     "locations": [
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -118105,7 +118173,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-15T00:00:10.189345Z",
     "id": "f07c4188-7f6d-47ee-b9ab-5a380934c27d",
     "issue_number": 1648,
@@ -118113,7 +118182,7 @@
     "locations": [
       "Waterloo, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -124737,7 +124806,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-11-30T15:32:45.908727Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-08T23:15:16.038697Z",
     "id": "fd295519-9a15-422a-a9c7-36067c9a404a",
     "issue_number": 1320,
@@ -124745,7 +124815,7 @@
     "locations": [
       "Boca Raton, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
