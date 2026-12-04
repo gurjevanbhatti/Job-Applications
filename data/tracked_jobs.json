@@ -2168,8 +2168,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "049e71f8-3beb-4b14-8569-e8b0ff0394a6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3942,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3942",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -2343,8 +2343,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "04e3e709-6116-4827-8ce4-ca1cdfcfa6cf",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3943,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3943",
     "locations": [
       "Irvine, CA"
     ],
@@ -3151,6 +3151,33 @@
     "title": "Software Engineering Co-op",
     "url": "https://careers.lutron.com/jobs/5616?icims=1"
   },
+  "061220e7-e07e-45f6-bc4e-050062808254": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "CoStar Group",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-04T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-04T21:39:28.839713Z",
+    "id": "061220e7-e07e-45f6-bc4e-050062808254",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Richmond, VA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data Science Intern",
+    "url": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1"
+  },
   "061b12f4-c554-4c79-a788-b4d8f4ba0880": {
     "applied_at": null,
     "backfilled": false,
@@ -3730,8 +3757,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "071e0048-7016-4a0a-989c-88bfc9b5f3bd",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3944,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3944",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -4039,8 +4066,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "0798511e-9b8f-44d0-8043-f3e51e70461c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3945,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3945",
     "locations": [
       "Ann Arbor, MI"
     ],
@@ -4893,8 +4920,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "09883111-1a30-42d3-96e7-8e745b882866",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3946,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3946",
     "locations": [
       "San Diego, CA"
     ],
@@ -5371,8 +5398,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "0a3ff0b7-6f71-4431-9cd2-5f721e6d2043",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3947,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3947",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -7709,6 +7736,7 @@
     "degrees": [
       "Bachelor's"
     ],
+    "expired_at": "2026-12-04T21:39:28.839713Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "0e5523e8-cc0e-443b-9759-515aee1871b5",
@@ -7717,7 +7745,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -8019,8 +8047,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "0ed9b14b-d946-40fe-926b-ff516bc4841d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3948,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3948",
     "locations": [
       "Framingham, MA"
     ],
@@ -9140,8 +9168,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "10d7abf4-c261-40b5-b8ed-9b5fca7435cd",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3949,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3949",
     "locations": [
       "Atlanta, GA"
     ],
@@ -11745,8 +11773,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "1608b956-c070-4a4f-ba60-5c4f0ad87021",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3950,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3950",
     "locations": [
       "Pittsburgh, PA"
     ],
@@ -14417,6 +14445,7 @@
     "degrees": [
       "Bachelor's"
     ],
+    "expired_at": "2026-12-04T21:39:28.839713Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-04T13:37:15.019688Z",
     "id": "1b62f6c2-607b-4996-ab42-f3dcadc43c99",
@@ -14425,7 +14454,7 @@
     "locations": [
       "Boulder, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -19042,8 +19071,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "24830ae5-d3e8-4e6e-af07-57943b90c8ed",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3951,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3951",
     "locations": [
       "Denver, CO"
     ],
@@ -19810,8 +19839,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "25ad8cf3-0414-4cd7-861e-8efc9780cf8d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3952,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3952",
     "locations": [
       "East Hartford, CT"
     ],
@@ -22241,8 +22270,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "29eeb682-75d2-4db7-8df1-54954a032993",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3953,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3953",
     "locations": [
       "Charlotte, NC"
     ],
@@ -23003,6 +23032,7 @@
     "degrees": [
       "Bachelor's"
     ],
+    "expired_at": "2026-12-04T21:39:28.839713Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-04T01:42:21.907948Z",
     "id": "2b8f148d-d5dc-4ca0-97cb-c5d714c68693",
@@ -23012,7 +23042,7 @@
       "Philadelphia, PA",
       "Pittsburgh, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -25743,8 +25773,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "30f970e3-d807-44e8-9c02-6e0c2f6865e8",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3954,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3954",
     "locations": [
       "Austin, TX"
     ],
@@ -37002,8 +37032,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "48955f63-88cd-42c8-919b-0dbd3f1cd65e",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3955,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3955",
     "locations": [
       "Palo Alto, CA",
       "Fremont, CA",
@@ -37175,8 +37205,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "48ec7114-260c-4931-8181-1e80872d7e1e",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3956,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3956",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -37743,8 +37773,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "4a62e5ed-957f-47c6-82d1-c8b16ef458ad",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3957,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3957",
     "locations": [
       "Eden Prairie, MN"
     ],
@@ -43505,7 +43535,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-04T21:39:28.839713Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-21T12:03:03.346925Z",
     "id": "54b604ed-cdf0-4d1b-b9cf-d01b687dcd49",
     "issue_number": 3580,
@@ -43513,7 +43544,7 @@
     "locations": [
       "Cleveland, OH"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -43789,6 +43820,7 @@
     "degrees": [
       "Bachelor's"
     ],
+    "expired_at": "2026-12-04T21:39:28.839713Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-04T01:42:21.907948Z",
     "id": "5524e1b5-0e5b-40a8-bbfb-ffa35353377b",
@@ -43797,7 +43829,7 @@
     "locations": [
       "Albuquerque, NM"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -45614,8 +45646,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "587fdaaa-ae51-41b4-838d-74d3631f8601",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3958,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3958",
     "locations": [
       "Palo Alto, CA"
     ],
@@ -47641,8 +47673,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "5c52ed5c-4a25-46e5-b313-c9deb23d22ab",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3959,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3959",
     "locations": [
       "Framingham, MA"
     ],
@@ -48640,8 +48672,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "5de0f2dd-d6b0-4dc9-97d7-3bca3ce73cad",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3960,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3960",
     "locations": [
       "Arlington County, Arlington, VA"
     ],
@@ -54558,8 +54590,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "6aa170bf-e222-48a6-9347-463d48fbd362",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3961,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3961",
     "locations": [
       "Irving, TX"
     ],
@@ -54867,6 +54899,7 @@
     "degrees": [
       "Bachelor's"
     ],
+    "expired_at": "2026-12-04T21:39:28.839713Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "6b5b1b56-4907-48a6-abe8-c0bd07d598a0",
@@ -54875,7 +54908,7 @@
     "locations": [
       "Chandler, AZ"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -55297,8 +55330,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "6c08af0a-4be6-4fc2-ab32-1f96a4e8ac88",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3962,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3962",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -56134,8 +56167,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "6d8b9ac1-5223-4135-bdb4-8a08d699aa00",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3963,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3963",
     "locations": [
       "Overland Park, KS"
     ],
@@ -57239,7 +57272,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-04T21:39:28.839713Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-21T00:44:15.781283Z",
     "id": "6fe65c46-3262-4ee8-9f5b-27fd77cfecf3",
     "issue_number": 1900,
@@ -57247,7 +57281,7 @@
     "locations": [
       "Boise, ID"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -63756,8 +63790,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "7ce3f5a1-e2bc-4cfc-8a57-fb82fdc6e8fa",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3964,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3964",
     "locations": [
       "Toronto, ON, Canada"
     ],
@@ -65810,8 +65844,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "81191f87-99a3-4e94-bd72-145a5adae971",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3965,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3965",
     "locations": [
       "Boston, MA"
     ],
@@ -68615,7 +68649,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-04T21:39:28.839713Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-06T02:17:41.169451Z",
     "id": "87566803-f6c9-48c3-a131-43c4bfe824ee",
     "issue_number": 988,
@@ -68623,7 +68658,7 @@
     "locations": [
       "Mountain View, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -69423,8 +69458,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "8893717c-3cd0-4364-9d25-c81f93e53561",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 3966,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/3966",
     "locations": [
       "Buffalo, NY"
     ],
@@ -71032,6 +71067,35 @@
     ],
     "title": "Robotics Engineer Intern",
     "url": "https://lunaroutpost.bamboohr.com/careers/391/"
+  },
+  "8b6954b4-b68d-4785-8074-d80492785352": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Advanced Energy",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-04T16:01:05Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-04T21:39:28.839713Z",
+    "id": "8b6954b4-b68d-4785-8074-d80492785352",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Fort Collins, CO"
+    ],
+    "status": "new",
+    "terms": [
+      "Spring 2027"
+    ],
+    "title": "Firmware Engineer Intern",
+    "url": "https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors"
   },
   "8b7eafbe-423b-46f9-8bf5-ef164bb2b9bc": {
     "applied_at": null,
@@ -76874,6 +76938,33 @@
     "title": "Software Engineer Intern",
     "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134"
   },
+  "954f9373-fd46-49bf-abea-1414344ef13f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Chick-fil-A",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-04T15:26:05Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-04T21:39:28.839713Z",
+    "id": "954f9373-fd46-49bf-abea-1414344ef13f",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
+    "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us"
+  },
   "95542b2a-559f-4043-9abf-11784ddc524b": {
     "applied_at": null,
     "backfilled": false,
@@ -81072,7 +81163,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-04T21:39:28.839713Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-22T20:20:12.152123Z",
     "id": "9c9115ad-7e10-4ed2-9f6d-b00d4a2c8f1c",
     "issue_number": 3602,
@@ -81080,7 +81172,7 @@
     "locations": [
       "Oakdale, MN"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -91968,6 +92060,37 @@
     ],
     "title": "Silicon Photonics Advanced Packaging Intern",
     "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Advanced-Packaging-Intern--Summer-2027-_JR-2605136"
+  },
+  "b0b20f60-9759-4032-a983-b4a1caba9f3f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "CareBridge",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-04T00:00:00Z",
+    "degrees": [
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-04T21:39:28.839713Z",
+    "id": "b0b20f60-9759-4032-a983-b4a1caba9f3f",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Indianapolis, IN",
+      "Richmond, VA",
+      "Chicago, IL",
+      "Mason, OH",
+      "Atlanta, GA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Engineering Graduate Intern",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2"
   },
   "b0b2555a-638d-48e8-b2ba-b9c70b079360": {
     "applied_at": null,
@@ -115387,6 +115510,33 @@
     "title": "Software Engineering Intern - MS/PhD - Sys Intel & ML",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161"
   },
+  "dd1d239c-34c0-4547-acfd-78670f862c08": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Ralliant",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-04T16:01:53Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-04T21:39:28.839713Z",
+    "id": "dd1d239c-34c0-4547-acfd-78670f862c08",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Beaverton, OR"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383"
+  },
   "dd2973ae-073f-4dfb-a211-94b50b8b7a19": {
     "applied_at": null,
     "backfilled": false,
@@ -123292,6 +123442,33 @@
     "title": "Software Development Intern",
     "url": "https://vtindustries.rec.pro.ukg.net/VTI1500VTIN/JobBoard/674339ab-9285-4ba2-80bd-aa3503cae1b2/OpportunityDetail?opportunityId=c6ed6034-a946-447b-bc0f-46cf40fe4367"
   },
+  "ea7f063a-652f-4ce4-bfa5-dfaaebcbf1f0": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Bloomberg Industry Group",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-04T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-04T21:39:28.839713Z",
+    "id": "ea7f063a-652f-4ce4-bfa5-dfaaebcbf1f0",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Arlington County, Arlington, VA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Engineering Intern - News Automation",
+    "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017"
+  },
   "ea7f53b9-c895-4eaa-ad75-6af0fe802535": {
     "applied_at": null,
     "backfilled": false,
@@ -125522,6 +125699,33 @@
     "title": "Mixed Signal Circuit Design Co-op",
     "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41222"
   },
+  "ef61d0e9-01f8-4c6d-a590-f6bac4200599": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "ASML",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-04T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-04T21:39:28.839713Z",
+    "id": "ef61d0e9-01f8-4c6d-a590-f6bac4200599",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Wilton, CT"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Electrical Connectivity Design Engineering Intern - Electronics Development",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209"
+  },
   "ef8bdc0e-a54e-411a-9367-999007481d55": {
     "applied_at": null,
     "backfilled": false,
@@ -125591,7 +125795,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-04T21:39:28.839713Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "ef9b6fb5-d879-4284-8f7a-e3bdc6e94b37",
     "issue_number": 3805,
@@ -125599,7 +125804,7 @@
     "locations": [
       "Cambridge, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027"
     ],
@@ -130599,7 +130804,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-04T21:39:28.839713Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "f95531bd-891a-4f0b-9f0c-230b5113464f",
     "issue_number": 3809,
@@ -130608,7 +130814,7 @@
       "Chicago, IL",
       "Schaumburg, IL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -134303,7 +134509,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-04T21:39:28.839713Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-20T00:49:39.381397Z",
     "id": "ffd308ae-0047-4f00-9033-765b3021b684",
     "issue_number": 3430,
@@ -134311,7 +134518,7 @@
     "locations": [
       "Beaverton, OR"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
