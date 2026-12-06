@@ -5280,7 +5280,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-06T17:56:32.280035Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-20T00:49:39.381397Z",
     "id": "09de125b-81fc-4aaf-abf4-9de34a890a79",
     "issue_number": 3404,
@@ -5288,7 +5289,7 @@
     "locations": [
       "Dallas, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -7366,8 +7367,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "0d2bd3a7-91bf-4324-869e-7ff7667cc830",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4092,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4092",
     "locations": [
       "Fremont, CA"
     ],
@@ -10238,8 +10239,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "12c9cbe7-cfc0-4977-abc5-d1db7163857b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4093,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4093",
     "locations": [
       "London, UK",
       "Austin, TX",
@@ -11388,6 +11389,34 @@
     "title": "Applied AI Engineering Intern",
     "url": "https://jobs.eu.lever.co/cirrus/beaa562f-5ec2-447f-8175-8a2833a401d8/apply"
   },
+  "14de3c35-e9be-473f-8731-cc251ccaaa07": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Intel",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-06T00:00:00Z",
+    "degrees": [
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-06T17:56:32.280035Z",
+    "id": "14de3c35-e9be-473f-8731-cc251ccaaa07",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Hillsboro, OR",
+      "Folsom, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "GPU Compiler Engineer Intern",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517"
+  },
   "14ed48ad-0973-4d16-8719-d1200c19dc70": {
     "applied_at": null,
     "backfilled": false,
@@ -12172,8 +12201,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "16652e28-880b-454c-a2b8-3fc921a03777",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4094,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4094",
     "locations": [
       "Palo Alto, CA"
     ],
@@ -14761,8 +14790,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "1bfa7089-c40d-47eb-9d3b-26036b03d2c0",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4095,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4095",
     "locations": [
       "Cincinnati, OH"
     ],
@@ -16481,8 +16510,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "1ef13ad3-5d4b-4911-8d51-49546d1b1efa",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4096,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4096",
     "locations": [
       "Santa Clara, CA"
     ],
@@ -22163,8 +22192,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "2931db29-2799-41b1-bf8f-144ebf3ea046",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4097,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4097",
     "locations": [
       "Minneapolis, MN"
     ],
@@ -33296,8 +33325,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "3fe29fe8-4ebb-494c-b505-23364603acf6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4098,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4098",
     "locations": [
       "San Jose, CA"
     ],
@@ -34634,8 +34663,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "42828f60-4e94-49ac-9c56-a0d2ef5bbfe7",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4099,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4099",
     "locations": [
       "Santa Clara, CA"
     ],
@@ -36776,8 +36805,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "47254cbe-8e4e-4823-9498-2c31032a6739",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4100,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4100",
     "locations": [
       "Canada",
       "Santa Clara, CA",
@@ -38660,8 +38689,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "4b96d5e9-4098-4b5c-9f9b-5a5cd8edd152",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4101,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4101",
     "locations": [
       "Champaign, IL"
     ],
@@ -39382,6 +39411,35 @@
     ],
     "title": "Incubation Developer Student Intern",
     "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/39967"
+  },
+  "4c947273-9fa5-49c6-b1be-7624b5c32182": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Skyworks",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-01T23:42:16Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-06T17:56:32.280035Z",
+    "id": "4c947273-9fa5-49c6-b1be-7624b5c32182",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Irvine, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "title": "Component Engineering Co-op",
+    "url": "https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors"
   },
   "4c976905-4876-48ed-8c5e-7cc71c1dbbe8": {
     "applied_at": null,
@@ -40517,8 +40575,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "4eaf54ce-974c-4b66-bd79-a8cec622049c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4102,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4102",
     "locations": [
       "Atlanta, GA"
     ],
@@ -41547,8 +41605,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "50d57005-a641-4086-83a9-eb863993571d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4103,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4103",
     "locations": [
       "Seattle, WA"
     ],
@@ -45964,8 +46022,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "57fb29f0-9d9b-4f8b-9b8c-fd720f83679a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4104,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4104",
     "locations": [
       "Atlanta, GA"
     ],
@@ -47732,8 +47790,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "5b5c0a7b-0ccc-4995-b825-529ecad4e2f1",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4105,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4105",
     "locations": [
       "San Jose, CA"
     ],
@@ -48935,8 +48993,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "5d78fec5-505e-45bf-9cfd-a4487d68b865",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4106,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4106",
     "locations": [
       "Raleigh, NC"
     ],
@@ -49580,8 +49638,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "5ee746ec-2bcb-4c2b-85b0-4a1babcb4ef9",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4107,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4107",
     "locations": [
       "San Jose, CA"
     ],
@@ -54281,8 +54339,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "68e52937-1caf-43ac-914a-cb537094b82a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4108,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4108",
     "locations": [
       "Atlanta, GA"
     ],
@@ -54392,8 +54450,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "693a5e35-7838-4182-8279-b68c6b1d4762",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4109,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4109",
     "locations": [
       "Atlanta, GA"
     ],
@@ -55501,8 +55559,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "6b40d21a-c1fb-40c7-867b-c093208634df",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4110,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4110",
     "locations": [
       "Rosemont, IL"
     ],
@@ -55729,8 +55787,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "6b8f7fe8-83f8-43d3-9fb5-f7c096675149",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4111,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4111",
     "locations": [
       "San Diego, CA"
     ],
@@ -58041,8 +58099,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "701f1b3d-ae3f-4501-b25e-8f2e1520863c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4112,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4112",
     "locations": [
       "Remote in USA"
     ],
@@ -58896,8 +58954,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "718f24a3-ca6d-488a-b40a-15dfb8673aae",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4113,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4113",
     "locations": [
       "Minneapolis, MN"
     ],
@@ -64027,8 +64085,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "7bcc8332-22cd-4f64-a9c2-53bcd3f8c0dc",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4114,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4114",
     "locations": [
       "Durham, NC",
       "Walnut Creek, CA",
@@ -69420,8 +69478,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "86fdf543-5691-4cd8-b5fb-b0a1703cb0d9",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4115,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4115",
     "locations": [
       "Lexington, KY",
       "North Bethesda, MD"
@@ -69448,8 +69506,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "86fe6940-f296-4dc1-a921-65985edf985c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4116,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4116",
     "locations": [
       "Dublin, OH"
     ],
@@ -112084,6 +112142,33 @@
     ],
     "title": "Systems Engineering Co-op Intern",
     "url": "https://caci.wd1.myworkdayjobs.com/external/job/Rochester-NY-US/Systems-Engineering-Co-op-Intern---Spring-2027_334157"
+  },
+  "d4a3b4bc-1846-4589-8667-a402d2e76552": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Skyworks",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-05T02:12:08Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-06T17:56:32.280035Z",
+    "id": "d4a3b4bc-1846-4589-8667-a402d2e76552",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "United States"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Test Engineer Intern",
+    "url": "https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors"
   },
   "d4aaacf7-470e-48ba-aa9e-059dc2d01890": {
     "applied_at": null,
