@@ -9641,7 +9641,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-07T07:04:26.638915Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-02T02:21:57.775697Z",
     "id": "1189553f-8816-4c38-b8d2-37784403bb8f",
     "issue_number": 3891,
@@ -9649,7 +9650,7 @@
     "locations": [
       "Swiftwater, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -30476,8 +30477,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-06T23:57:45.561079Z",
     "id": "3aa5e0ec-86fc-4b98-8172-3e97fe27c59a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4143,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4143",
     "locations": [
       "Bedford, MA"
     ],
@@ -34601,7 +34602,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-07T07:04:26.638915Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-11T02:03:43.084712Z",
     "id": "425703fe-ec4e-4fde-a447-2415ec7cdeac",
     "issue_number": 3068,
@@ -34609,7 +34611,7 @@
     "locations": [
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -70958,7 +70960,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-07T07:04:26.638915Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-05T03:06:05.330905Z",
     "id": "895e7a39-8d76-43eb-8176-ea90e58b2223",
     "issue_number": 2757,
@@ -70966,7 +70969,7 @@
     "locations": [
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -112187,8 +112190,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-06T17:56:32.280035Z",
     "id": "d4a3b4bc-1846-4589-8667-a402d2e76552",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4142,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4142",
     "locations": [
       "United States"
     ],
