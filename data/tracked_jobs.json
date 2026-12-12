@@ -40265,8 +40265,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "49213335-4138-4e8d-9660-958315bf5f91",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4356,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4356",
     "locations": [
       "Waterloo, ON, Canada"
     ],
@@ -40718,8 +40718,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "4a17c9f9-f4ae-428d-825d-469b4330e123",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4357,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4357",
     "locations": [
       "Raritan, NJ"
     ],
@@ -49417,8 +49417,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "58a39be4-1a05-4c34-8331-3c6b75072342",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4358,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4358",
     "locations": [
       "Minneapolis, MN"
     ],
@@ -49558,8 +49558,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "58b5a69c-0384-49c5-89c0-c53ded070263",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4359,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4359",
     "locations": [
       "Cambridge, MA"
     ],
@@ -55177,8 +55177,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "6311b3fa-f1d8-4ee8-8307-afdc66368ab6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4360,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4360",
     "locations": [
       "Superior Township, MI"
     ],
@@ -56951,8 +56951,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "66d450d2-ffd0-458d-990b-a4e317c115b9",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4361,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4361",
     "locations": [
       "Irvine, CA"
     ],
@@ -62330,8 +62330,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "70becc30-f817-4f97-8c29-6199657a38bf",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4362,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4362",
     "locations": [
       "Bellevue, WA"
     ],
@@ -62388,8 +62388,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "70cb6079-a9e1-4a12-8d5a-600e91995397",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4363,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4363",
     "locations": [
       "Champaign, IL"
     ],
@@ -65610,8 +65610,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "761099e3-9882-48d2-b4d6-1346c2eacd27",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4364,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4364",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -66013,8 +66013,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "76fb01b5-3efd-46dc-9a74-2111ad2b30b1",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4365,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4365",
     "locations": [
       "Toronto, ON, Canada",
       "Vancouver, BC, Canada"
@@ -66640,8 +66640,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "77fdde56-d20b-48fa-b9e0-1b9d7c4819f0",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4366,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4366",
     "locations": [
       "Urbandale, IA",
       "Ames, IA"
@@ -73409,8 +73409,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "8567866e-8665-4470-9756-de5bb522405e",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4367,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4367",
     "locations": [
       "Dedham, MA"
     ],
@@ -75243,7 +75243,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-12T23:40:01.030905Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "8893717c-3cd0-4364-9d25-c81f93e53561",
     "issue_number": 3966,
@@ -75251,7 +75252,7 @@
     "locations": [
       "Buffalo, NY"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -77614,8 +77615,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "8c813784-9efc-430c-8abf-1e032b893f3b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4368,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4368",
     "locations": [
       "Greenville, SC"
     ],
@@ -78341,6 +78342,33 @@
     ],
     "title": "Data Analyst Intern",
     "url": "https://stripe.com/jobs/search?gh_jid=8194287"
+  },
+  "8d682f24-8036-4fc0-898b-0a505cfe4336": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Terranova",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-12T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-12T23:40:01.030905Z",
+    "id": "8d682f24-8036-4fc0-898b-0a505cfe4336",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Berkeley, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Embedded Systems Engineer Intern - Summer 2027",
+    "url": "https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true"
   },
   "8d74a4e0-6d9b-40bf-b64e-16d6d5ecc516": {
     "applied_at": null,
@@ -80051,8 +80079,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "9068769a-1b47-4a29-843c-351d2d4267f6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4369,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4369",
     "locations": [
       "Farmington Hills, MI"
     ],
@@ -81139,8 +81167,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "920c761b-970e-4e31-b87e-240f96c7fefc",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4370,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4370",
     "locations": [
       "Richmond, VA"
     ],
@@ -89805,8 +89833,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "9f2aa799-26d1-44eb-bc9b-7509160d7a50",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4371,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4371",
     "locations": [
       "Somerset County, NJ"
     ],
@@ -95327,8 +95355,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "a8bf103a-59db-46dd-90f4-bc7bbc2686d2",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4372,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4372",
     "locations": [
       "Bentonville, AR"
     ],
@@ -96634,8 +96662,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "aafa0877-37da-4e61-aae8-7c27a11f8f83",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4373,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4373",
     "locations": [
       "Glendale, WI"
     ],
@@ -97302,7 +97330,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-12T23:40:01.030905Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T06:55:13.534500Z",
     "id": "ac439b9e-f181-49b4-8c99-d03558039e49",
     "issue_number": 4199,
@@ -97310,7 +97339,7 @@
     "locations": [
       "Falls Church, VA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -102168,8 +102197,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "b5173c54-fcf1-43ed-9097-333a19a3a8ed",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4374,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4374",
     "locations": [
       "Austin, TX",
       "Redmond, WA",
@@ -102334,6 +102363,33 @@
     "title": "Synthesis and STA Intern",
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005-1"
   },
+  "b5533da0-b5e3-4009-a4a4-af5226044a46": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Terranova",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-12T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-12T23:40:01.030905Z",
+    "id": "b5533da0-b5e3-4009-a4a4-af5226044a46",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Berkeley, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Controls/Robotics Intern",
+    "url": "https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true"
+  },
   "b55a42a1-15a1-44c2-aa48-c6eba28cb565": {
     "applied_at": null,
     "backfilled": true,
@@ -102406,8 +102462,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "b57e9c82-acde-41c9-9e7a-f193f8fc4b9f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4375,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4375",
     "locations": [
       "Remote in USA"
     ],
@@ -103265,8 +103321,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "b6eb977d-d2f9-4bf6-85de-f6f70fde1cb4",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4376,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4376",
     "locations": [
       "Lehi, UT"
     ],
@@ -104350,7 +104406,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-12T23:40:01.030905Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-10T01:51:31.135422Z",
     "id": "b8e1d706-adaa-45d7-800c-1c69eb08ca1c",
     "issue_number": 2998,
@@ -104358,7 +104415,7 @@
     "locations": [
       "Athens, GA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -106107,8 +106164,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "bb8d152a-1f70-45b7-a947-8f0ce9641ff7",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4377,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4377",
     "locations": [
       "Wilmington, MA",
       "Durham, NC"
@@ -108069,8 +108126,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "bf10f932-def2-46c2-9a0f-be6df20713d7",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4378,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4378",
     "locations": [
       "Sparwood, BC, Canada"
     ],
@@ -111261,8 +111318,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "c4157ca6-6683-4211-a89c-4017ce63e8bf",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4379,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4379",
     "locations": [
       "King of Prussia, PA"
     ],
@@ -112240,8 +112297,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "c5f509d1-3152-4be2-8460-e02142bbc96b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4380,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4380",
     "locations": [
       "Waterloo, ON, Canada"
     ],
@@ -126217,7 +126274,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-12T23:40:01.030905Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-22T20:20:12.152123Z",
     "id": "de5b84ef-da26-41b7-a59d-1dd83d33491c",
     "issue_number": 3606,
@@ -126225,7 +126283,7 @@
     "locations": [
       "Middleton, WI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2026"
     ],
@@ -129644,6 +129702,33 @@
     ],
     "title": "Data Science Intern",
     "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006"
+  },
+  "e3ec8b65-a626-4ec3-900f-ffd56a302df9": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "General Dynamics Mission Systems",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-09T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-12T23:40:01.030905Z",
+    "id": "e3ec8b65-a626-4ec3-900f-ffd56a302df9",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Scottsdale, AZ"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Test Automation Engineering Intern",
+    "url": "https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false"
   },
   "e3fdb2df-5e0d-4317-9acc-91d19f0c62f1": {
     "applied_at": null,
