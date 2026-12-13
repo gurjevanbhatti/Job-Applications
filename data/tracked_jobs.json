@@ -3671,8 +3671,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "0664462a-9d7a-4e2a-8b85-6e48306bd423",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4391,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4391",
     "locations": [
       "King of Prussia, PA"
     ],
@@ -9197,8 +9197,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "10293c53-e417-4d3e-9a97-f4d031377a1b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4392,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4392",
     "locations": [
       "Beaverton, OR",
       "Boulder, CO"
@@ -12215,8 +12215,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "156b2739-5807-4f8c-be43-b95be96682f3",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4393,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4393",
     "locations": [
       "Austin, TX",
       "Redmond, WA",
@@ -17042,7 +17042,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-13T10:18:05.278774Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "1e306da7-c943-41c5-a50a-ab98f3399d60",
     "issue_number": 4349,
@@ -17050,7 +17051,7 @@
     "locations": [
       "Apopka, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -20009,8 +20010,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "23fbc7ea-5f2d-4010-a5c0-b0a28224e4c9",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4394,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4394",
     "locations": [
       "Falls Church, VA"
     ],
@@ -27843,8 +27844,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "31aa0388-e49e-4e33-b255-0fbf1bc521f5",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4395,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4395",
     "locations": [
       "Chantilly, VA"
     ],
@@ -33826,8 +33827,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "3d203165-dae4-4ac1-a4df-77c86f832af6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4396,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4396",
     "locations": [
       "Richmond, VA"
     ],
@@ -34353,8 +34354,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "3e0c583a-120a-43e1-b540-5ff3d4ff7efe",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4397,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4397",
     "locations": [
       "Boise, ID"
     ],
@@ -36494,8 +36495,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "4196743b-38d6-41fe-bbd1-ee4d0d396e84",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4398,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4398",
     "locations": [
       "San Jose, CA"
     ],
@@ -41148,8 +41149,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "4b4c11dc-e6ca-43b0-a41d-12cfa13ef460",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4399,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4399",
     "locations": [
       "San Jose, CA"
     ],
@@ -45312,8 +45313,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "521dca87-5b35-4077-9bcb-82ffe7104757",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4400,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4400",
     "locations": [
       "Rock Hill, SC"
     ],
@@ -46455,8 +46456,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "53dabaaa-c640-4a37-8a1c-f65cf4dd507e",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4401,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4401",
     "locations": [
       "Chantilly, VA"
     ],
@@ -48936,8 +48937,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "5790dda3-bf43-4374-8285-0e489f257cc6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4402,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4402",
     "locations": [
       "Marlborough, MA"
     ],
@@ -49361,8 +49362,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "58941597-6273-4820-b5a4-1c0556bd0c25",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4403,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4403",
     "locations": [
       "Chantilly, VA"
     ],
@@ -50650,8 +50651,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "5aab5318-e814-4aa2-bbfc-a3ed397d3b67",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4404,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4404",
     "locations": [
       "Waterloo, ON, Canada"
     ],
@@ -55361,8 +55362,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "6365a104-47b4-455e-895c-4980f92205e9",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4405,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4405",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -115570,8 +115571,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "cc258de9-07c9-46c3-bf22-59d8a3ef0d34",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4381,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4381",
     "locations": [
       "Neenah, WI"
     ],
@@ -115826,8 +115827,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "ccd49ab1-1e01-45df-ae61-5c4927ca4c82",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4382,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4382",
     "locations": [
       "Superior Township, MI"
     ],
@@ -116449,8 +116450,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "cdf8d952-5c7b-4c80-9f6c-60e3b4c9010c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4383,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4383",
     "locations": [
       "Mountain View, CA"
     ],
@@ -116991,8 +116992,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "cebbe8f9-49eb-4bc9-a771-c746c20810b6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4384,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4384",
     "locations": [
       "Burbank, CA"
     ],
@@ -120145,8 +120146,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "d3b51286-997e-456f-b2f4-39ccea2f27cb",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4385,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4385",
     "locations": [
       "Toronto, ON, Canada"
     ],
@@ -121337,8 +121338,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "d5b80281-eb08-4994-b198-c12799af19d8",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4386,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4386",
     "locations": [
       "Little Rock, AR"
     ],
@@ -132559,8 +132560,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "e7df6d4d-65af-4769-b068-d4a55f8c9e65",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4387,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4387",
     "locations": [
       "Schaumburg, IL"
     ],
@@ -138265,8 +138266,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "f22c7fd2-abd5-49d5-b01e-ab45c4b89dc4",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4388,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4388",
     "locations": [
       "Ann Arbor, MI"
     ],
@@ -138554,8 +138555,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "f2bde32f-842d-4782-9dd7-eca0e954172b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4389,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4389",
     "locations": [
       "New Providence, NJ"
     ],
@@ -143247,8 +143248,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "fabe4203-906b-44f0-9091-0920629aaac7",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4390,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4390",
     "locations": [
       "Simsbury, CT"
     ],
