@@ -5528,6 +5528,33 @@
     "title": "Systems Engineer Intern - Summer Games",
     "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/El-Segundo-CA/University---2027-Summer-Games-Systems-Engineer-Intern---El-Segundo--CA_R0249870"
   },
+  "09b36260-b58c-4582-850d-9ee04409b99d": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Parsons",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "09b36260-b58c-4582-850d-9ee04409b99d",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Electrical Engineering Intern",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919"
+  },
   "09c94917-70f6-40c1-b1e4-ad10b54d98ee": {
     "applied_at": null,
     "backfilled": false,
@@ -5982,6 +6009,35 @@
     ],
     "title": "Optical Verification Engineer Co-op Intern",
     "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Verification-Engineer-Co-op-Intern_20261208"
+  },
+  "0a5bde00-d285-4715-81c4-e742164158aa": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T13:59:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "0a5bde00-d285-4715-81c4-e742164158aa",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Laurel, MD"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Quantum Computing Research Intern",
+    "url": "https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us"
   },
   "0a6e08f1-d289-4ad9-b8df-01ed8f0f0a53": {
     "applied_at": null,
@@ -8012,6 +8068,33 @@
     ],
     "title": "Software Engineer AI/ML Intern",
     "url": "https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61/apply"
+  },
+  "0dcd1de2-ecb0-45cf-83be-529b11218188": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Rockwell Automation",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "0dcd1de2-ecb0-45cf-83be-529b11218188",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Waterloo, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Robotics Research Co-op - Physical AI",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1"
   },
   "0dcd7b9d-3561-44b4-bdb4-212b537d935e": {
     "applied_at": null,
@@ -13578,8 +13661,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "17a85f57-2b51-485d-b818-d7e71a739e42",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4435,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4435",
     "locations": [
       "SF",
       "Mountain View, CA"
@@ -13780,7 +13863,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-30T15:32:45.908727Z",
     "id": "182b6b08-02f6-4e5d-9d04-66cff81a01f5",
     "issue_number": 3815,
@@ -13788,7 +13872,7 @@
     "locations": [
       "Lake Oswego, OR"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -24997,8 +25081,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "2c0e41af-87a6-4670-b8f2-94d2ebd6c83d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4436,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4436",
     "locations": [
       "Long Beach, CA"
     ],
@@ -26063,6 +26147,33 @@
     ],
     "title": "Design Engineer Intern - High Bandwidth Memory",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR112552"
+  },
+  "2e53c2f5-077e-4720-b968-8f23c9087076": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Baxter International",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "2e53c2f5-077e-4720-b968-8f23c9087076",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Raleigh, NC"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "R&D Software Intern",
+    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1"
   },
   "2e5df730-d9a8-47e0-aac3-c386a7274276": {
     "applied_at": null,
@@ -28469,8 +28580,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "3309f630-f2fa-4dc7-a6dd-a0372d81cdb9",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4437,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4437",
     "locations": [
       "Winston-Salem, NC",
       "NYC"
@@ -30177,6 +30288,34 @@
     ],
     "title": "Artificial Intelligence Intern",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4542420"
+  },
+  "366274e0-e64f-4640-aa6c-e415b2b75d05": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Global Partners",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "366274e0-e64f-4640-aa6c-e415b2b75d05",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Newton, MA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data Science Intern",
+    "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284"
   },
   "36697ae4-2c1a-4649-82f5-c13159e97aad": {
     "applied_at": null,
@@ -33910,8 +34049,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "3d64cb59-0624-49e2-ab52-7465a4f170ca",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4438,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4438",
     "locations": [
       "Toronto, ON, Canada"
     ],
@@ -34119,6 +34258,33 @@
     "title": "Optical Engineering Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Optical-Engineering-Intern_1214223"
   },
+  "3dc2d754-9edb-425c-b6c3-08a38713e5ad": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "3dc2d754-9edb-425c-b6c3-08a38713e5ad",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Technology Intern - Developer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1"
+  },
   "3dc7e2e7-7d88-408e-b4e4-5101badc4f38": {
     "applied_at": null,
     "backfilled": false,
@@ -34134,8 +34300,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "3dc7e2e7-7d88-408e-b4e4-5101badc4f38",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4439,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4439",
     "locations": [
       "San Jose, CA"
     ],
@@ -35311,6 +35477,34 @@
     "title": "Software Tools and Assurance Intern - Information Systems and Cyber Division",
     "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Intern_R016429"
   },
+  "3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "HoYoverse",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Pretraining Infrastructure Researcher Intern",
+    "url": "https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true"
+  },
   "3fb8b7bd-86cb-4d5f-ab4d-109326b3686b": {
     "applied_at": null,
     "backfilled": false,
@@ -35792,6 +35986,33 @@
     ],
     "title": "Software Engineer Co-op Intern - Enterprise Applications",
     "url": "https://careers.rivian.com/jobs/33803?icims=1"
+  },
+  "40527535-5926-4b27-b543-bc2d6a7f468b": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Medpace",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T14:34:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "40527535-5926-4b27-b543-bc2d6a7f468b",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data Engineer Intern",
+    "url": "https://careers.medpace.com/jobs/14444?icims=1&lang=en-us"
   },
   "40714b55-23e6-4ad4-af4f-3fb84666d2be": {
     "applied_at": null,
@@ -36304,6 +36525,33 @@
     ],
     "title": "Sparse Linear Algebra Libraries Intern",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429"
+  },
+  "414ac674-9573-461e-bd55-227342d45991": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Constellation Brands",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "414ac674-9573-461e-bd55-227342d45991",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "San Antonio, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Engineering Intern",
+    "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686"
   },
   "41594944-0d03-4204-81e9-049d182d2825": {
     "applied_at": null,
@@ -37611,8 +37859,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "4363737a-4fb3-407e-8aa6-3cd199c6884b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4440,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4440",
     "locations": [
       "Andover, MA"
     ],
@@ -37903,6 +38151,33 @@
     ],
     "title": "Firmware Engineer Intern Co-op",
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Toronto-Canada/Firmware-Engineer-Intern---BS-MS---2027-Co-Op_2604959"
+  },
+  "43ddcf19-678d-4b24-8f92-45e309c409d3": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "43ddcf19-678d-4b24-8f92-45e309c409d3",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Quantitative Technology Services Co-op - Capital Markets",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1"
   },
   "440a7b43-921e-4e0a-b2b8-0b66d1366483": {
     "applied_at": null,
@@ -38347,8 +38622,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "44b3c914-e4c2-4e88-85c1-13ef364d756e",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4441,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4441",
     "locations": [
       "Berkeley, CA"
     ],
@@ -38358,6 +38633,34 @@
     ],
     "title": "Environmental Data Management Student Assistant Intern",
     "url": "https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993"
+  },
+  "44bbc1d3-8c83-49c5-8e38-bef2899510b6": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "GAI Consultants",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T15:13:36Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "44bbc1d3-8c83-49c5-8e38-bef2899510b6",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Orlando, FL"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Project Analyst Intern - Data and Research",
+    "url": "https://recruiting.ultipro.com/GAI1001GAII/JobBoard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/OpportunityDetail?opportunityId=f253244d-4834-4a22-a36d-b39154c76a15"
   },
   "44c5476b-29a9-42cd-8bd8-4691ff83f588": {
     "applied_at": null,
@@ -38930,6 +39233,33 @@
     ],
     "title": "Project Delivery Digital Engineering & Property Services Co-op",
     "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/New-Brunswick-New-Jersey-United-States-of-America/Project-Delivery-Digital-Engineering---Property-Services-Co-Op_R-096717"
+  },
+  "466f3c40-f664-49de-8a48-8549eb34eb63": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Quest Analytics",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T15:11:33Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "466f3c40-f664-49de-8a48-8549eb34eb63",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Overland Park, KS"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data Engineer Intern - Summer 2027",
+    "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply"
   },
   "46811bb8-111e-47e3-b675-aca761f58e59": {
     "applied_at": null,
@@ -39614,6 +39944,34 @@
     ],
     "title": "Data Engineering Co-op",
     "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/MA-Needham-117-Kendrick-St/WB-Games-Data-Engineering-Co-op--Needham--MA---January-May-2027_R000109902"
+  },
+  "47ce0804-1fc3-4a82-a128-e164f7a67789": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "47ce0804-1fc3-4a82-a128-e164f7a67789",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada",
+      "Vancouver, BC, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Wealth Management Data Analyst Intern",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1"
   },
   "47d45caa-b7cf-4f72-b59d-2b3c52395472": {
     "applied_at": null,
@@ -41160,6 +41518,33 @@
     ],
     "title": "Design Engineer Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379"
+  },
+  "4b4c78f3-193b-4171-972d-3d7dfec8a032": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "4b4c78f3-193b-4171-972d-3d7dfec8a032",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data Analyst Intern - Personal Banking",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1"
   },
   "4b4cb315-35f7-4668-ac34-a05ba134f9ae": {
     "applied_at": null,
@@ -43585,8 +43970,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "4f581d78-9ab3-414b-abb0-d45d624f338e",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4442,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4442",
     "locations": [
       "Huntsville, AL"
     ],
@@ -46882,7 +47267,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-04T01:42:21.907948Z",
     "id": "54657553-fc79-4a87-bb9f-bbe6838d4a4e",
     "issue_number": 4023,
@@ -46891,7 +47277,7 @@
       "Austin, TX",
       "Santa Clara, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -47973,6 +48359,34 @@
     ],
     "title": "AI and Autonomous Systems Engineer Intern",
     "url": "https://careers.jhuapl.edu/jobs/60021?icims=1"
+  },
+  "560d8971-f825-4045-b741-db3b0df5f1c8": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "560d8971-f825-4045-b741-db3b0df5f1c8",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada",
+      "Vancouver, BC, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Wealth Management Intern - Technology/Developer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2"
   },
   "560dca20-ee7d-4406-bef2-be998ced912d": {
     "applied_at": null,
@@ -51301,7 +51715,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-10T01:16:06.398349Z",
     "id": "5bf92a94-5d4b-4a85-a6c6-ede434a4e74b",
     "issue_number": 1360,
@@ -51309,7 +51724,7 @@
     "locations": [
       "Santa Clara, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -53859,8 +54274,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "606ffa6b-cd23-4a70-a88e-dfee1837832f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4443,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4443",
     "locations": [
       "Salt Lake City, UT",
       "Remote in USA",
@@ -57413,6 +57828,33 @@
     "title": "Powerfolio Data Analyst Intern",
     "url": "https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us"
   },
+  "67821960-0dd1-4ea2-825d-85372cdf51bd": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "67821960-0dd1-4ea2-825d-85372cdf51bd",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Business Intelligence Developer/Engineer Intern - Cdo",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1"
+  },
   "6795e080-5626-469b-a609-48988a09eab1": {
     "applied_at": null,
     "backfilled": false,
@@ -57830,8 +58272,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "68b8f971-b92c-4a79-a3ce-fc940dd18365",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4444,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4444",
     "locations": [
       "El Segundo, CA"
     ],
@@ -61248,6 +61690,33 @@
     "title": "Software Engineer Intern",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640548"
   },
+  "6ebfbc0e-b927-485a-a78e-033f9f5e92bf": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Invenergy",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Chicago, IL"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Applied AI Intern - Enterprise Analytics & AI",
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1"
+  },
   "6ed7ff21-30e8-4226-8f6d-e5ae330eba77": {
     "applied_at": null,
     "backfilled": false,
@@ -61827,7 +62296,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "6fc6923a-dcf3-42fe-b3d5-da5f791dfacc",
     "issue_number": 4407,
@@ -61835,7 +62305,7 @@
     "locations": [
       "Fort Walton Beach, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -62679,8 +63149,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "71507092-066d-4094-8f56-c1fc0c61e782",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4445,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4445",
     "locations": [
       "Richmond, VA"
     ],
@@ -63308,8 +63778,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "7223adb2-db08-4814-bba2-b131c9708c41",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4446,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4446",
     "locations": [
       "Kirkland, WA"
     ],
@@ -67212,8 +67682,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "79276c2f-7ef7-404d-842a-abbcfff8b91f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4447,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4447",
     "locations": [
       "Raleigh, NC"
     ],
@@ -67918,7 +68388,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "7a2b98bd-4c92-48a7-b78c-d42a8b3530fd",
     "issue_number": 4411,
@@ -67926,7 +68397,7 @@
     "locations": [
       "Washington, DC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -68490,8 +68961,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "7b952c20-6bff-4c79-875a-285380a9c49a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4448,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4448",
     "locations": [
       "Atlanta, GA"
     ],
@@ -68676,6 +69147,34 @@
     ],
     "title": "Finance AI Engineer Intern",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131"
+  },
+  "7c0852a6-c318-4991-b967-971ce5d678b4": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Freddie Mac",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "7c0852a6-c318-4991-b967-971ce5d678b4",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "McLean, VA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineering and Data Intern",
+    "url": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892"
   },
   "7c22338a-df0b-4095-91bf-a410a9cb65f4": {
     "applied_at": null,
@@ -70503,8 +71002,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "7f48d322-7d45-4763-9eff-c6a93d28ae0b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4449,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4449",
     "locations": [
       "Huntsville, AL"
     ],
@@ -71552,7 +72051,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-29T00:25:28.115604Z",
     "id": "81b53a9d-31ff-4481-83c9-87505d06dbab",
     "issue_number": 2397,
@@ -71560,7 +72060,7 @@
     "locations": [
       "Cambridge, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -71988,6 +72488,34 @@
     ],
     "title": "AI/ML Engineer Intern - Autonomous Vehicle: Simulation",
     "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508"
+  },
+  "82875514-d862-4925-bc6c-5dfbaf007231": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Tampa International Forest Products",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T15:23:46Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "82875514-d862-4925-bc6c-5dfbaf007231",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Tampa, FL"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "AI & Business Systems Development Intern",
+    "url": "https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship"
   },
   "828a4dbb-5797-4e1f-8b81-d5f469169768": {
     "applied_at": null,
@@ -72969,6 +73497,35 @@
     "title": "Global Marketing AI & Data Intern",
     "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299054"
   },
+  "83f0cf09-1cb3-4f30-aa6f-d64cd4e6b636": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "83f0cf09-1cb3-4f30-aa6f-d64cd4e6b636",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada",
+      "Vancouver, BC, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Machine Learning Software Engineer Co-op - Machine Learning Software Engineer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1"
+  },
   "84093f11-2319-4e29-a63b-6c4a03dc4ee7": {
     "applied_at": null,
     "backfilled": true,
@@ -73635,7 +74192,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-10T01:51:31.135422Z",
     "id": "85e39c78-3214-458c-8c40-cb7cf34d83a1",
     "issue_number": 2983,
@@ -73644,7 +74202,7 @@
       "Houston, TX",
       "Pensacola, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027",
       "Summer 2027",
@@ -74806,6 +75364,33 @@
     "title": "Semiconductor Engineer Intern",
     "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888"
   },
+  "87e84734-a277-44ae-9575-c848a06708a5": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "87e84734-a277-44ae-9575-c848a06708a5",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Montreal, QC, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Quantitative Technology Services Co-op - Software Developer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042"
+  },
   "87fb4399-48fd-4035-854a-817a133804a7": {
     "applied_at": null,
     "backfilled": false,
@@ -75159,7 +75744,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-04T01:42:21.907948Z",
     "id": "885cd65a-3156-469d-9e61-e2622f872483",
     "issue_number": 4039,
@@ -75167,7 +75753,7 @@
     "locations": [
       "Atlanta, GA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -75443,7 +76029,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-09T04:13:31.251158Z",
     "id": "88e64909-beb5-453a-9302-f6fdac50ae46",
     "issue_number": 4256,
@@ -75451,7 +76038,7 @@
     "locations": [
       "Indianapolis, IN"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -75501,7 +76088,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-04T01:42:21.907948Z",
     "id": "88f48764-6c86-4fc7-b473-00ac8a7bec00",
     "issue_number": 4040,
@@ -75509,7 +76097,7 @@
     "locations": [
       "East Aurora, NY"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -75544,6 +76132,33 @@
     ],
     "title": "Embedded Software Engineer Intern",
     "url": "https://jobs.lever.co/CesiumAstro/e3abc815-107d-4206-8a83-dd02932e2361/apply"
+  },
+  "8912f875-586b-4416-9d66-bf20d4607d35": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Invenergy",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "8912f875-586b-4416-9d66-bf20d4607d35",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Chicago, IL"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data Engineer Intern - Operations Engineering",
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1"
   },
   "891648a3-4448-4a46-8766-35e298d86a6e": {
     "applied_at": null,
@@ -77333,8 +77948,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "8c031ce3-5d35-4d85-8a0f-2238f34fd2b8",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4450,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4450",
     "locations": [
       "Winston-Salem, NC",
       "NYC"
@@ -78614,8 +79229,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "8e1476b1-8e54-4dd1-819e-be3e25468f5c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4451,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4451",
     "locations": [
       "Philadelphia, PA"
     ],
@@ -80078,7 +80693,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "9068769a-1b47-4a29-843c-351d2d4267f6",
     "issue_number": 4369,
@@ -80086,7 +80702,7 @@
     "locations": [
       "Farmington Hills, MI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -80109,8 +80725,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "906cc64b-3a32-451e-b081-5cded6da415b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4452,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4452",
     "locations": [
       "Frisco, TX"
     ],
@@ -82696,6 +83312,34 @@
     "title": "People Analytics Co-op",
     "url": "https://job-boards.greenhouse.io/klaviyocampus/jobs/8002711003"
   },
+  "94646868-eec3-4ebb-96ab-f7d0410181da": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "BioMarin",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T15:45:31Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "94646868-eec3-4ebb-96ab-f7d0410181da",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Remote in USA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "AI Data Scientist Intern",
+    "url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false"
+  },
   "94701b25-a1e7-43b1-88a6-dba6fef5c0ea": {
     "applied_at": null,
     "backfilled": false,
@@ -83080,8 +83724,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "94cc829e-89ec-46d2-b39a-3c7032fe7fef",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4453,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4453",
     "locations": [
       "Overland Park, KS"
     ],
@@ -83877,8 +84521,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "963a736d-97df-4647-b481-0256fa9e397c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4454,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4454",
     "locations": [
       "Boston, MA",
       "Remote in USA",
@@ -85189,8 +85833,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "984eb8f6-f7e8-45b5-a7cc-40cf8f0d68cc",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4455,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4455",
     "locations": [
       "Holladay, UT"
     ],
@@ -93394,6 +94038,33 @@
     "title": "AI Intern",
     "url": "https://recruiting2.ultipro.com/WER1000WERE/JobBoard/9cc9fbca-288f-4c69-99d7-b81d31b89844/OpportunityDetail?opportunityId=48ee1836-bd71-4533-a83a-a5170a0e984d"
   },
+  "a54fabd1-cd4b-4fd6-9a22-50f8bd2a344f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Northrop Grumman",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "a54fabd1-cd4b-4fd6-9a22-50f8bd2a344f",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Linthicum Heights, MD"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008"
+  },
   "a5702f5f-906d-4b1f-8b18-e4034368a2cb": {
     "applied_at": null,
     "backfilled": false,
@@ -95549,6 +96220,7 @@
     "degrees": [
       "Bachelor's"
     ],
+    "expired_at": "2026-12-14T17:22:08.943884Z",
     "expired_issue_closed": false,
     "found_at": "2026-09-21T01:40:20.630526Z",
     "id": "a8ff8a94-f419-4cfa-b21d-c84fa9400041",
@@ -95557,7 +96229,7 @@
     "locations": [
       "Knoxville, TN"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -96010,6 +96682,7 @@
       "Bachelor's",
       "Master's"
     ],
+    "expired_at": "2026-12-14T17:22:08.943884Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "aa0cc7b8-a400-4153-9a86-e7e7425e3736",
@@ -96018,7 +96691,7 @@
     "locations": [
       "Melbourne, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -97578,6 +98251,33 @@
     ],
     "title": "Quantitative Trading Analyst Intern",
     "url": "https://job-boards.greenhouse.io/drwuniversityjobs/jobs/8259714"
+  },
+  "acf80d35-006f-44b1-b1c7-f57dcdf1c154": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "acf80d35-006f-44b1-b1c7-f57dcdf1c154",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Capital Markets Co-op - QTS - Software Developer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035"
   },
   "ad04fe43-1999-4f2e-b16a-2420d5395dfe": {
     "applied_at": null,
@@ -105144,6 +105844,35 @@
     "title": "GPU-Accelerated Design Analysis & Verification Intern",
     "url": "https://synopsys.avature.net/careers/JobDetail/20084"
   },
+  "ba04f06e-54e2-4f7e-895a-9373a942165a": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "ba04f06e-54e2-4f7e-895a-9373a942165a",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada",
+      "Vancouver, BC, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Machine Learning Software Engineer Co-op",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2"
+  },
   "ba118afe-7991-4a5a-87c7-f68325d9f99d": {
     "applied_at": null,
     "backfilled": false,
@@ -105766,7 +106495,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-09T04:13:31.251158Z",
     "id": "baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3",
     "issue_number": 4268,
@@ -105774,7 +106504,7 @@
     "locations": [
       "Durham, NC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -108795,7 +109525,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "bfdb1880-bb9b-4aa1-afba-6835a191b8e3",
     "issue_number": 4422,
@@ -108804,7 +109535,7 @@
       "Toronto, ON, Canada",
       "Vancouver, BC, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -109961,7 +110692,8 @@
       "Bachelor's",
       "Bootcamp"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-21T03:51:12.947255Z",
     "id": "c1b5275b-0bf4-44a0-8adb-dbfdc54127d3",
     "issue_number": 3559,
@@ -109973,7 +110705,7 @@
       "NYC",
       "Remote in Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -111571,7 +112303,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-09T17:57:17.701831Z",
     "id": "c4a06386-3bb3-43fb-9952-3b64ef117cc6",
     "issue_number": 4289,
@@ -111580,7 +112313,7 @@
       "Houston, TX",
       "Pensacola, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027",
       "Summer 2027",
@@ -122229,7 +122962,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-10T01:16:06.398349Z",
     "id": "d758e83a-11e4-44be-9758-0accaa82c352",
     "issue_number": 1383,
@@ -122237,7 +122971,7 @@
     "locations": [
       "Vista, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -125668,6 +126402,33 @@
     "title": "Research Intern - World Models and Synthetic Data for Autonomous Driving",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1"
   },
+  "dcf17323-0656-475d-9893-e4d37fbd3720": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Mastercard",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "dcf17323-0656-475d-9893-e4d37fbd3720",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620"
+  },
   "dcfc9399-37e0-42cc-965a-fd425dfbb1ce": {
     "applied_at": null,
     "backfilled": false,
@@ -126178,6 +126939,33 @@
     "title": "Software Development Intern - AI Development",
     "url": "https://job-boards.greenhouse.io/nisc/jobs/8204086"
   },
+  "de16fa30-e19a-479b-bde7-82f303ea9dd2": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "City of Woodstock",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T15:43:54Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "de16fa30-e19a-479b-bde7-82f303ea9dd2",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Woodstock, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "GIS Co-op",
+    "url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies"
+  },
   "de1fae80-4df8-4d1d-9d69-9bdecb9cdade": {
     "applied_at": null,
     "backfilled": true,
@@ -126291,6 +127079,33 @@
     ],
     "title": "Product Management Intern",
     "url": "https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Middleton/Product-Management-Intern--Summer-2027-_JR-009520"
+  },
+  "de6331fa-0318-4b3d-a48e-de1cad7a8e3a": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "de6331fa-0318-4b3d-a48e-de1cad7a8e3a",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Montreal, QC, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Quantitative Technology Services Co-op - Software Developer",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042-1"
   },
   "de793f53-2fa1-4d89-8615-3d0110b3e96a": {
     "applied_at": null,
@@ -130178,7 +130993,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "e490970e-f104-44b6-90a6-ecd681d3fac6",
     "issue_number": 4428,
@@ -130186,7 +131002,7 @@
     "locations": [
       "Boucherville, QC, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -136378,7 +137194,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "eea8be04-2efd-449f-a4cf-c568e500fdf4",
     "issue_number": 4429,
@@ -136386,7 +137203,7 @@
     "locations": [
       "Richmond, VA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -137007,7 +137824,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T17:22:08.943884Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T06:55:13.534500Z",
     "id": "efcd7c07-31fe-4b05-907c-031d4fbaf17d",
     "issue_number": 4214,
@@ -137015,7 +137833,7 @@
     "locations": [
       "Boise, ID"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -140163,6 +140981,33 @@
     "title": "R&D Data Visualization Intern",
     "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2628298"
   },
+  "f561e207-adf4-4bdd-9e17-d79ae42e8b7d": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Rockwell Automation",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "f561e207-adf4-4bdd-9e17-d79ae42e8b7d",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Waterloo, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Robotics Research Co-op - Physical AI",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110"
+  },
   "f59257fb-9deb-439b-867b-379bc02454b2": {
     "applied_at": null,
     "backfilled": false,
@@ -140713,8 +141558,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "f644a733-2af7-4cd0-9f5d-a5c4cf759466",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4431,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4431",
     "locations": [
       "San Jose, CA"
     ],
@@ -140914,8 +141759,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "f6922c6c-c6de-4955-8617-ed66b1eea2a6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4432,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4432",
     "locations": [
       "Remote in USA"
     ],
@@ -141990,8 +142835,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "f8bbae54-8df6-4630-8fc7-eb0207dcecb0",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4433,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4433",
     "locations": [
       "Livermore, CA"
     ],
@@ -143892,6 +144737,33 @@
     "title": "Service Data and Analytics Intern",
     "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Indianapolis/XMLNAME-2027-Summer-Intern---Service-Data-and-Analytics_202611-129686"
   },
+  "fb7941e4-bc91-49b1-ae11-5855ef38ae78": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Royal Bank of Canada",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-14T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-14T17:22:08.943884Z",
+    "id": "fb7941e4-bc91-49b1-ae11-5855ef38ae78",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "AI Engineer Intern",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607"
+  },
   "fb864212-d3c0-4051-9019-29f9bcfde6ac": {
     "applied_at": null,
     "backfilled": false,
@@ -145087,8 +145959,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "fd796764-caba-4461-b900-ff1167ab9655",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4434,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4434",
     "locations": [
       "Lawton, OK"
     ],
