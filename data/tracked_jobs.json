@@ -61548,8 +61548,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "6f447642-ee1c-4555-959c-ac12be73db57",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4406,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4406",
     "locations": [
       "Minneapolis, MN"
     ],
@@ -61830,8 +61830,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "6fc6923a-dcf3-42fe-b3d5-da5f791dfacc",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4407,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4407",
     "locations": [
       "Fort Walton Beach, FL"
     ],
@@ -63813,7 +63813,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T02:06:25.547037Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T06:55:13.534500Z",
     "id": "730ad277-818b-4eb1-aba2-dfb048f3cea1",
     "issue_number": 4184,
@@ -63821,7 +63822,7 @@
     "locations": [
       "Hillsboro, OR"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -64588,8 +64589,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "747a490e-a9e2-4169-88b4-80abd4e7a87e",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4408,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4408",
     "locations": [
       "Kansas City, MO"
     ],
@@ -66612,8 +66613,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "77e65a94-151e-41d8-b704-d774a496fa6d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4409,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4409",
     "locations": [
       "Houston, TX"
     ],
@@ -67039,8 +67040,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "78ec8b36-0d01-44ea-b4ae-bcf63611b705",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4410,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4410",
     "locations": [
       "Research Triangle Park, Durham, NC",
       "Burlington, NC"
@@ -67920,8 +67921,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "7a2b98bd-4c92-48a7-b78c-d42a8b3530fd",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4411,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4411",
     "locations": [
       "Washington, DC"
     ],
@@ -68230,8 +68231,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "7ac11194-21d7-409f-a276-eaa0473c279a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4412,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4412",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -71383,8 +71384,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "81260ca4-f97c-40e1-81ba-3cfe99d0315a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4413,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4413",
     "locations": [
       "Richmond, VA"
     ],
@@ -72661,8 +72662,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "83573d40-cd49-4819-9f67-a60a0baa4dd9",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4414,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4414",
     "locations": [
       "Minneapolis, MN"
     ],
@@ -74725,8 +74726,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "87d16d45-2fea-443a-b8f9-6e4ce0a3ba94",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4415,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4415",
     "locations": [
       "Warrendale, PA"
     ],
@@ -77074,8 +77075,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "8b8f508d-e151-405f-aeb7-52b27a42f5b5",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4416,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4416",
     "locations": [
       "Framingham, MA"
     ],
@@ -77901,8 +77902,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "8ce107f7-0489-4f86-a40c-fd97e879ce96",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4417,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4417",
     "locations": [
       "Toronto, ON, Canada"
     ],
@@ -84615,8 +84616,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "975ebef6-6af1-4cc0-b9a5-c65fceec5173",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4418,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4418",
     "locations": [
       "Waterloo, ON, Canada"
     ],
@@ -93899,8 +93900,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "a61c521f-3582-4b4f-a2f0-eea742a75834",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4419,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4419",
     "locations": [
       "Charleston, WV"
     ],
@@ -100524,8 +100525,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "b19bf617-b366-4afb-8982-916f11242630",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4420,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4420",
     "locations": [
       "San Jose, CA"
     ],
@@ -104127,8 +104128,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "b8483b05-2c3b-464c-98b4-68b2beede3ad",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4421,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4421",
     "locations": [
       "Minneapolis, MN"
     ],
@@ -108797,8 +108798,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "bfdb1880-bb9b-4aa1-afba-6835a191b8e3",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4422,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4422",
     "locations": [
       "Toronto, ON, Canada",
       "Vancouver, BC, Canada"
@@ -117531,8 +117532,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "cfb124ef-fcaf-413e-9659-e14ec78a9ee1",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4423,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4423",
     "locations": [
       "Remote in USA",
       "Fort Worth, TX"
@@ -119302,8 +119303,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "d2611cb0-845a-4f2a-ba12-ca18c805cd48",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4424,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4424",
     "locations": [
       "Warrendale, PA"
     ],
@@ -120090,8 +120091,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "d39beb77-3c15-49b6-8a52-40a711874804",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4425,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4425",
     "locations": [
       "Chantilly, VA"
     ],
@@ -123458,8 +123459,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "d9789bac-0821-4e2b-b4b0-2396260a8401",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4426,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4426",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -128137,8 +128138,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "e0c65a68-91da-4815-931d-93175d98c70c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4427,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4427",
     "locations": [
       "Warrendale, PA"
     ],
@@ -130180,8 +130181,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "e490970e-f104-44b6-90a6-ecd681d3fac6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4428,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4428",
     "locations": [
       "Boucherville, QC, Canada"
     ],
@@ -136380,8 +136381,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "eea8be04-2efd-449f-a4cf-c568e500fdf4",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4429,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4429",
     "locations": [
       "Richmond, VA"
     ],
@@ -140457,8 +140458,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "f60e4df6-5518-4539-9d01-b5bd965bf2f6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4430,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4430",
     "locations": [
       "Newark, CA"
     ],
@@ -141052,7 +141053,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-14T02:06:25.547037Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-09T17:57:17.701831Z",
     "id": "f6d3db40-4cc1-4bf9-b809-a3cc4fa9660b",
     "issue_number": 4291,
@@ -141060,7 +141062,7 @@
     "locations": [
       "Houston, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027",
       "Summer 2027",
