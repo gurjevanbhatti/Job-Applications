@@ -719,6 +719,35 @@
     "title": "Software Engineer Co-op",
     "url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersUniversity/job/Andover-MA/XMLNAME-2027-Summer-Software-Engineer-Co-op_R20610"
   },
+  "014a0753-8367-4357-9e47-3b0b76e3cc97": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Canadian Strategic Missions",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-15T15:10:56Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "014a0753-8367-4357-9e47-3b0b76e3cc97",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Waterloo, ON, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Engineering Intern",
+    "url": "https://csmc.bamboohr.com/careers/66/"
+  },
   "0150e350-a32f-4473-a4ee-93b1e1b1ea7e": {
     "applied_at": null,
     "backfilled": false,
@@ -1690,6 +1719,34 @@
     ],
     "title": "Software Engineer Intern",
     "url": "https://jobs.l3harris.com/job/Melbourne-Software-Engineer-Intern-FL-32919/1453684500/?ats=successfactors"
+  },
+  "0359a7d9-f458-429c-b01b-fc22230c40e3": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Amii",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-15T23:59:32Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "0359a7d9-f458-429c-b01b-fc22230c40e3",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Edmonton, AB, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Machine Learning Resident",
+    "url": "https://amii.bamboohr.com/careers/258/"
   },
   "036393f5-b3da-45d6-890b-df65d847ca6e": {
     "applied_at": null,
@@ -2852,7 +2909,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-10T07:24:52.890419Z",
     "id": "05654401-22bf-44b7-bf82-f9d2eecd9544",
     "issue_number": 4294,
@@ -2860,7 +2918,7 @@
     "locations": [
       "Las Vegas, NV"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -5016,6 +5074,33 @@
     "title": "DME Intern",
     "url": "https://synopsys.avature.net/careers/JobDetail/19985"
   },
+  "0861f586-7d0d-4c46-ade9-d28532d058ad": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "onsemi",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-16T00:04:24Z",
+    "degrees": [
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "0861f586-7d0d-4c46-ade9-d28532d058ad",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Scottsdale, AZ"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Semiconductor Device Engineering Intern",
+    "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291"
+  },
   "0867f4c7-93df-4147-964b-980fbc6f31fb": {
     "applied_at": null,
     "backfilled": false,
@@ -5658,8 +5743,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "09b36260-b58c-4582-850d-9ee04409b99d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4483,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4483",
     "locations": [
       "Huntsville, AL"
     ],
@@ -6142,8 +6227,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "0a5bde00-d285-4715-81c4-e742164158aa",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4484,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4484",
     "locations": [
       "Laurel, MD"
     ],
@@ -8045,6 +8130,34 @@
     "title": "Analyst Model Validation Intern",
     "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Montreal---1190-av-des-Canadiens-de-Montreal/Intern-Analyst-Model-Validation---Winter-term_R-6603"
   },
+  "0d7a47da-2c4c-45ce-b467-b7d966517506": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Instacart",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T21:28:46Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "0d7a47da-2c4c-45ce-b467-b7d966517506",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Remote in USA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Machine Learning Engineer PhD Intern",
+    "url": "https://instacart.careers/job/?gh_jid=8487902"
+  },
   "0d975f4a-64df-4148-98fd-46ab01f959b8": {
     "applied_at": null,
     "backfilled": false,
@@ -8228,8 +8341,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "0dcd1de2-ecb0-45cf-83be-529b11218188",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4485,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4485",
     "locations": [
       "Waterloo, ON, Canada"
     ],
@@ -8425,7 +8538,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-20T00:18:53.109573Z",
     "id": "0e371048-09e7-4111-8768-bae91b1a2437",
     "issue_number": 1815,
@@ -8433,7 +8547,7 @@
     "locations": [
       "Remote in USA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -8511,7 +8625,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-26T23:22:16.490839Z",
     "id": "0e75cae4-e315-4886-9c81-87bc9f671a74",
     "issue_number": 2184,
@@ -8568,7 +8683,7 @@
       "Alabama",
       "Idaho"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -10776,6 +10891,34 @@
     "title": "Systematic Multi-Strategy Intern",
     "url": "https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Systematic-Multi-Strategy-Intern_R-001342"
   },
+  "1240b9a1-b20a-474c-93b3-bc805dd50529": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Siemens",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T15:12:09Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "1240b9a1-b20a-474c-93b3-bc805dd50529",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Livonia, MI"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Graduate Research and Software Development Intern - Ops-Sw",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027"
+  },
   "124ea243-efc7-445a-b7b6-93988eab5ec8": {
     "applied_at": null,
     "backfilled": false,
@@ -10846,7 +10989,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-09-26T01:09:31.889844Z",
     "id": "128ee1a3-4234-414f-bf0e-253945bdc241",
     "issue_number": 466,
@@ -10854,7 +10998,7 @@
     "locations": [
       "Frisco, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2026"
     ],
@@ -11106,7 +11250,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-23T01:49:00.661019Z",
     "id": "12ebf494-b5e8-4c8c-bb32-e1607f0a81ec",
     "issue_number": 2071,
@@ -11114,7 +11259,7 @@
     "locations": [
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -11642,7 +11787,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-02T02:21:57.775697Z",
     "id": "13c471f4-24cc-4666-8451-9e52a30263c1",
     "issue_number": 3893,
@@ -11650,7 +11796,7 @@
     "locations": [
       "Malvern, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -13140,6 +13286,33 @@
     "title": "Business Analyst Intern",
     "url": "https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors"
   },
+  "165e9fb7-c7e4-415b-9a02-b8e47102f235": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "General Dynamics Mission Systems",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "165e9fb7-c7e4-415b-9a02-b8e47102f235",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Dedham, MA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false"
+  },
   "16652e28-880b-454c-a2b8-3fc921a03777": {
     "applied_at": null,
     "backfilled": false,
@@ -13294,7 +13467,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-12T23:37:10.450722Z",
     "id": "168c78d4-794a-45ac-8bfa-f51ece09f018",
     "issue_number": 1419,
@@ -13302,7 +13476,7 @@
     "locations": [
       "Menomonee Falls, WI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027"
     ],
@@ -13421,6 +13595,33 @@
     ],
     "title": "Product Operations Manager Intern",
     "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Operations-Manager-Internship_REQ380888"
+  },
+  "16e43704-5797-4949-8103-cee58881b9bc": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Marvell",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "16e43704-5797-4949-8103-cee58881b9bc",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Switch Architecture Intern",
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422-1"
   },
   "16eda482-7528-44a9-a9ea-c4c30b42b339": {
     "applied_at": null,
@@ -14307,6 +14508,34 @@
     ],
     "title": "Software Engineer Intern",
     "url": "https://ryan.wd1.myworkdayjobs.com/Students-Graduates/job/Plano/Summer-2027-Intern--Software-Engineering_R0020843"
+  },
+  "18db25fc-c237-4ebb-aa0f-2257998db021": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "GE Vernova",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "MBA"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "18db25fc-c237-4ebb-aa0f-2257998db021",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Schenectady, NY"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Product Management Leadership Program Intern",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3"
   },
   "18e3866d-2742-4686-b497-2f6ec0eaa835": {
     "applied_at": null,
@@ -17228,6 +17457,34 @@
     "title": "Data Scientist Intern",
     "url": "https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331"
   },
+  "1dec050c-73b4-4cb1-bdb1-d8f939eca3ae": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Mackenzie Investments",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "1dec050c-73b4-4cb1-bdb1-d8f939eca3ae",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Montreal, QC, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Investment Management Intern - AI Fixed Income",
+    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false"
+  },
   "1deda976-5920-4586-8a2e-b904ee4d0863": {
     "applied_at": null,
     "backfilled": false,
@@ -18317,6 +18574,37 @@
     "title": "AI Engineer Intern - Winter 2027",
     "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-Engineer-Intern--Winter-2027-_R031667"
   },
+  "20099be9-071b-41a8-8993-8465bf91d0f6": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "NVIDIA",
+    "countries": [
+      "Canada",
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "20099be9-071b-41a8-8993-8465bf91d0f6",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Canada",
+      "Santa Clara, CA",
+      "United States"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Applied Physics ML Research Intern - Summer 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239"
+  },
   "200e1047-ceff-42d7-a55e-bc37f0fb69ab": {
     "applied_at": null,
     "backfilled": false,
@@ -19275,6 +19563,33 @@
     ],
     "title": "Applications Intern",
     "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506799"
+  },
+  "223eaee9-1728-47ab-bd1c-7f1a3afeec4e": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "CrowdStrike",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "223eaee9-1728-47ab-bd1c-7f1a3afeec4e",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Rev Ops Launch Intern - Summer 2027",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625"
   },
   "2241ec96-bc3b-4561-b94a-4e27e020422c": {
     "applied_at": null,
@@ -20756,6 +21071,33 @@
     ],
     "title": "Seasonal Associate Intern - Full Stack Developer",
     "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Seasonal-Associate--Full-Stack-Developer--Remote-_R2603571"
+  },
+  "245eb5c5-6cf1-41d3-a119-bf68736a8883": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Lands' End",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T16:05:28Z",
+    "degrees": [
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "245eb5c5-6cf1-41d3-a119-bf68736a8883",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Dodgeville, WI"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Master's Level Intern - Data Science & AI",
+    "url": "https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e"
   },
   "246b7e44-d669-439e-b813-5ac37fd15240": {
     "applied_at": null,
@@ -23088,6 +23430,7 @@
       "Bachelor's",
       "Master's"
     ],
+    "expired_at": "2026-12-16T06:43:28.268995Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "27ad8f5f-920d-4054-ad7b-ed4436b4f1ba",
@@ -23096,7 +23439,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -26650,8 +26993,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "2e53c2f5-077e-4720-b968-8f23c9087076",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4486,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4486",
     "locations": [
       "Raleigh, NC"
     ],
@@ -30119,6 +30462,34 @@
     "title": "C++ CGF Unreal Developer Intern",
     "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GE-416---Stagiaire-dveloppeur-se--C---CGF-Unreal_123656"
   },
+  "3523d2e7-4eb0-41b7-8e15-8a8f24c51b0a": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "ORAU",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "3523d2e7-4eb0-41b7-8e15-8a8f24c51b0a",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Oak Ridge, TN"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Applied Super Intelligence Intern - SI",
+    "url": "https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false"
+  },
   "352ca30a-f20a-448d-8092-68c1f8720f68": {
     "applied_at": null,
     "backfilled": false,
@@ -30645,7 +31016,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-04T01:42:21.907948Z",
     "id": "35d537f7-d57b-4024-82b8-2463302e9f4e",
     "issue_number": 4018,
@@ -30653,7 +31025,7 @@
     "locations": [
       "Cambridge, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -30930,8 +31302,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "366274e0-e64f-4640-aa6c-e415b2b75d05",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4487,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4487",
     "locations": [
       "Newton, MA"
     ],
@@ -31645,7 +32017,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-03T02:17:33.455468Z",
     "id": "37fdec6d-3460-4884-9a67-c3563730d3cf",
     "issue_number": 2590,
@@ -31653,7 +32026,7 @@
     "locations": [
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -33570,7 +33943,8 @@
       "Master's",
       "MBA"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-11T02:03:43.084712Z",
     "id": "3b677082-2af5-4469-8ca6-bf5f8a107b6d",
     "issue_number": 3064,
@@ -33578,7 +33952,7 @@
     "locations": [
       "Palo Alto, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -34928,8 +35302,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "3dc2d754-9edb-425c-b6c3-08a38713e5ad",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4488,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4488",
     "locations": [
       "Toronto, ON, Canada"
     ],
@@ -35022,6 +35396,33 @@
     ],
     "title": "Embedded Software Engineer Intern - Thermal Systems",
     "url": "https://www.tesla.com/careers/search/job/285797"
+  },
+  "3dd56665-531f-44ad-abc4-56a93b2d9f2f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "nLIGHT",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T23:39:27Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "3dd56665-531f-44ad-abc4-56a93b2d9f2f",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Camas, WA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Electrical Engineering Intern",
+    "url": "https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false"
   },
   "3de26aa9-16da-475d-b04a-27308364c92f": {
     "applied_at": null,
@@ -35200,7 +35601,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-04T09:51:20.482064Z",
     "id": "3e173799-74c8-4ce9-9379-d3eade04b17b",
     "issue_number": 2719,
@@ -35208,7 +35610,7 @@
     "locations": [
       "Liberty Lake, WA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -35228,7 +35630,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-09-23T05:11:24.769052Z",
     "id": "3e255e6f-7b4c-4d0b-9c5f-cc5980d7f16c",
     "issue_number": 259,
@@ -35236,7 +35639,7 @@
     "locations": [
       "Colorado Springs, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2026"
     ],
@@ -36176,8 +36579,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4489,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4489",
     "locations": [
       "Mountain View, CA"
     ],
@@ -36714,8 +37117,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "40527535-5926-4b27-b543-bc2d6a7f468b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4490,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4490",
     "locations": [
       "Cincinnati, OH"
     ],
@@ -36980,6 +37383,33 @@
     ],
     "title": "IT Data Services Co-op",
     "url": "https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26157"
+  },
+  "40cff3d0-2464-4d84-a55c-c675fede997a": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Marvell",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "40cff3d0-2464-4d84-a55c-c675fede997a",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Switch Architecture Intern",
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422"
   },
   "40dd1519-1e93-4ce3-bc14-101198366afa": {
     "applied_at": null,
@@ -37253,8 +37683,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "414ac674-9573-461e-bd55-227342d45991",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4491,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4491",
     "locations": [
       "San Antonio, TX"
     ],
@@ -37733,7 +38163,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-09T04:13:31.251158Z",
     "id": "42318e96-d742-4296-a6bd-0882841b3b66",
     "issue_number": 4248,
@@ -37741,7 +38172,7 @@
     "locations": [
       "Remote in USA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -38933,8 +39364,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "43ddcf19-678d-4b24-8f92-45e309c409d3",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4492,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4492",
     "locations": [
       "Toronto, ON, Canada"
     ],
@@ -40756,8 +41187,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "47ce0804-1fc3-4a82-a128-e164f7a67789",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4493,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4493",
     "locations": [
       "Toronto, ON, Canada",
       "Vancouver, BC, Canada"
@@ -42363,8 +42794,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "4b4c78f3-193b-4171-972d-3d7dfec8a032",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4494,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4494",
     "locations": [
       "Toronto, ON, Canada"
     ],
@@ -43536,6 +43967,34 @@
     ],
     "title": "Optical New Product Engineering Intern - New Product Introduction \u2013 Photonic Test Engineer (Co-op)",
     "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Montreal/Optical-New-Product-Engineering-Intern_R032040"
+  },
+  "4cf0547a-6780-4728-9b65-56c110255b83": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Ambiq",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-16T01:13:45Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "4cf0547a-6780-4728-9b65-56c110255b83",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Austin, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Validation Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009"
   },
   "4cf30745-6f3b-4afc-b4a7-8c156b74804c": {
     "applied_at": null,
@@ -45575,6 +46034,33 @@
     "title": "AI Intern",
     "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false"
   },
+  "50eba3d2-0bed-471d-a7bf-574e0fae074d": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Micron Technology",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "50eba3d2-0bed-471d-a7bf-574e0fae074d",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Boise, ID"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "HBM Component Validation Intern",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814"
+  },
   "50f373f0-86f6-4b75-bfae-95734aaa3f6e": {
     "applied_at": null,
     "backfilled": false,
@@ -46072,7 +46558,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-10T07:24:52.890419Z",
     "id": "51a08e1f-0ee9-40d9-b528-55a2a522758d",
     "issue_number": 4311,
@@ -46080,7 +46567,7 @@
     "locations": [
       "Lawton, OK"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -49204,8 +49691,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "560d8971-f825-4045-b741-db3b0df5f1c8",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4495,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4495",
     "locations": [
       "Toronto, ON, Canada",
       "Vancouver, BC, Canada"
@@ -49348,7 +49835,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-04T09:51:20.482064Z",
     "id": "563a912d-6959-424f-a0d4-5647249b9904",
     "issue_number": 2720,
@@ -49356,7 +49844,7 @@
     "locations": [
       "Liberty Lake, WA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -54224,7 +54712,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-06T19:42:55.838082Z",
     "id": "5ef8daf8-ad4f-4cea-b963-be50d5d118f4",
     "issue_number": 2876,
@@ -54232,7 +54721,7 @@
     "locations": [
       "Farmington Hills, MI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -54419,7 +54908,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-17T03:51:20.059097Z",
     "id": "5f58a0fb-d141-428a-9d07-2aaafd67354e",
     "issue_number": 3311,
@@ -54427,7 +54917,7 @@
     "locations": [
       "Princeton, NJ"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -54646,7 +55136,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-21T03:51:12.947255Z",
     "id": "5f7a3d6d-babb-4928-a79d-fadbab9c4dbb",
     "issue_number": 3522,
@@ -54654,7 +55145,7 @@
     "locations": [
       "Cary, NC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -57579,6 +58070,33 @@
     "title": "Marketing Analytics Intern",
     "url": "https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Rosemont-IL/Marketing-Analytics-Intern_JR-025253"
   },
+  "655d97a7-0a12-47d9-8378-a5a2e4f74f3f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Collaborative Robotics",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-16T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "655d97a7-0a12-47d9-8378-a5a2e4f74f3f",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
+    "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true"
+  },
   "6575060e-aaff-40ad-933f-71de9e71e926": {
     "applied_at": null,
     "backfilled": false,
@@ -58676,8 +59194,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "67821960-0dd1-4ea2-825d-85372cdf51bd",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4496,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4496",
     "locations": [
       "Toronto, ON, Canada"
     ],
@@ -59614,7 +60132,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-17T03:51:20.059097Z",
     "id": "698a8027-ed89-4816-bcfc-8203e67f5131",
     "issue_number": 3313,
@@ -59622,7 +60141,7 @@
     "locations": [
       "Cary, NC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -60199,6 +60718,34 @@
     ],
     "title": "AI Hardware Design Verification Engineer Intern - AI Hardware - Tesla AI",
     "url": "https://www.tesla.com/careers/search/job/285088"
+  },
+  "6a6f63c1-8435-45b1-967a-58851fa9a57e": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "GE Vernova",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "MBA"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "6a6f63c1-8435-45b1-967a-58851fa9a57e",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Schenectady, NY"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Product Management Leadership Program Intern",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2"
   },
   "6a8df327-be36-4d08-802c-d5a2793c0b67": {
     "applied_at": null,
@@ -61099,7 +61646,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "6c08af0a-4be6-4fc2-ab32-1f96a4e8ac88",
     "issue_number": 3962,
@@ -61107,7 +61655,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -61751,6 +62299,33 @@
     "title": "ASIC Design Associate Intern",
     "url": "https://fermilab.wd5.myworkdayjobs.com/FermilabCareers/job/Batavia/ASIC-Design-Associate_R_009924"
   },
+  "6ce57eb9-1031-4e7b-bf89-f80b2e3f63c9": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "onsemi",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T20:03:09Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "6ce57eb9-1031-4e7b-bf89-f80b2e3f63c9",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Allen, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Mask Design Automation Intern",
+    "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474"
+  },
   "6d096fd6-91d6-425b-9d76-fdb3eea54dd1": {
     "applied_at": null,
     "backfilled": false,
@@ -62047,6 +62622,7 @@
     "degrees": [
       "Bachelor's"
     ],
+    "expired_at": "2026-12-16T06:43:28.268995Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "6d94baea-2775-4813-aa04-5d513d0d42d4",
@@ -62055,7 +62631,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -62204,6 +62780,34 @@
     ],
     "title": "Data Scientist Intern - Product",
     "url": "https://www.google.com/about/careers/applications/jobs/results/119184035237765830"
+  },
+  "6de8ebb2-3123-446b-8488-7757d476470a": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Micron Technology",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "6de8ebb2-3123-446b-8488-7757d476470a",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Boise, ID"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "ATE Test Engineer Intern - DRAM",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137"
   },
   "6dee80eb-5b2d-4684-8dd3-8c5324036443": {
     "applied_at": null,
@@ -62450,7 +63054,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-02T23:55:38.667803Z",
     "id": "6e2de8e6-b0dd-45d3-915d-9fc952cc4a7f",
     "issue_number": 876,
@@ -62458,7 +63063,7 @@
     "locations": [
       "Torrance, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -62548,6 +63153,33 @@
     ],
     "title": "Data Science Intern",
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Boise-ID/Data-Science-Intern--BS---Summer-2027_2603782"
+  },
+  "6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Vantage MedTech",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T19:12:11Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Olathe, KS"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2026"
+    ],
+    "title": "Medical Device Electrical Engineer Intern",
+    "url": "https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS"
   },
   "6e8e76d7-e340-4d9d-b76e-cd1cf74434d1": {
     "applied_at": null,
@@ -62647,8 +63279,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4497,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4497",
     "locations": [
       "Chicago, IL"
     ],
@@ -63098,6 +63730,7 @@
     "degrees": [
       "Bachelor's"
     ],
+    "expired_at": "2026-12-16T06:43:28.268995Z",
     "expired_issue_closed": false,
     "found_at": "2026-09-21T01:40:20.630526Z",
     "id": "6f7ac145-e2ab-44ce-afc0-2cb825c9a4dd",
@@ -63106,7 +63739,7 @@
     "locations": [
       "Arlington, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2026"
     ],
@@ -65082,7 +65715,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-13T16:55:19.426256Z",
     "id": "72b5942c-9dc6-4ec1-9a0c-c84205825459",
     "issue_number": 3235,
@@ -65090,7 +65724,7 @@
     "locations": [
       "Troy, MI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -66320,7 +66954,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "74c2343c-e85c-4478-a5ff-027869c23b0d",
     "issue_number": 3750,
@@ -66328,7 +66963,7 @@
     "locations": [
       "Reading, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -68438,6 +69073,34 @@
     "title": "Technology Intern",
     "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Irvine-US/Summer-2027-Technology-Intern---Irvine--CA_R39673"
   },
+  "78d9e657-2b31-4bd4-8979-c81a3f30000f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Whisker",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T15:14:49Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "78d9e657-2b31-4bd4-8979-c81a3f30000f",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Auburn Hills, MI"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Machine Learning Engineer Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206"
+  },
   "78dea16e-7995-4a4e-89c9-002d993054b1": {
     "applied_at": null,
     "backfilled": true,
@@ -69176,6 +69839,34 @@
     ],
     "title": "Data Science Intern",
     "url": "https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---Data-Science--Remote-_R-102342"
+  },
+  "79f212dc-1c24-4d04-95fa-4d3b0daf622d": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Neptune Medical",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T22:41:43Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "79f212dc-1c24-4d04-95fa-4d3b0daf622d",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Burlingame, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Winter 2027"
+    ],
+    "title": "FPGA and Embedded Vision Engineer Co-op",
+    "url": "https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005"
   },
   "79f3969b-886f-4281-9e1a-926e475353e8": {
     "applied_at": null,
@@ -70103,7 +70794,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "7bf38ba6-b6d7-419e-9045-6bc3cf1391d4",
     "issue_number": 3753,
@@ -70113,7 +70805,7 @@
       "Santa Clara, CA",
       "United States"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -70136,8 +70828,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "7c0852a6-c318-4991-b967-971ce5d678b4",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4498,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4498",
     "locations": [
       "McLean, VA"
     ],
@@ -70244,6 +70936,7 @@
     "degrees": [
       "Bachelor's"
     ],
+    "expired_at": "2026-12-16T06:43:28.268995Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "7c3ce95f-d675-44af-8659-18c3612a66b3",
@@ -70254,7 +70947,7 @@
       "Hillsboro, OR",
       "Folsom, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -70301,7 +70994,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-14T20:26:30.790208Z",
     "id": "7c480571-b438-4123-bc21-a130e8090831",
     "issue_number": 3281,
@@ -70309,7 +71003,7 @@
     "locations": [
       "Menomonee Falls, WI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027",
       "Spring 2027",
@@ -70533,7 +71227,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-21T00:44:15.781283Z",
     "id": "7cbcd7b6-0d36-4f4e-b474-5a37bdb49090",
     "issue_number": 1904,
@@ -70541,7 +71236,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -72099,6 +72794,33 @@
     "title": "Flight Software Intern",
     "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003"
   },
+  "7f5066ae-323a-46e9-8d7d-f6d7eb221319": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Copart",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "7f5066ae-323a-46e9-8d7d-f6d7eb221319",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Dallas, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Technology Product Analyst Intern",
+    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113316"
+  },
   "7f656994-e4f3-4bff-a6cf-de5cf50cf204": {
     "applied_at": null,
     "backfilled": false,
@@ -72238,6 +72960,33 @@
     ],
     "title": "Application/Software Developer Co-op",
     "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Application-Software-Developer-Co-op_2619454"
+  },
+  "7fa0511f-6996-44ee-b5ca-c334415f954d": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Angi",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "7fa0511f-6996-44ee-b5ca-c334415f954d",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Remote in USA"
+    ],
+    "status": "new",
+    "terms": [
+      "Winter 2027"
+    ],
+    "title": "AI Data Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true"
   },
   "7facf78c-a3d2-4cd9-bbbe-c1673f0e7b99": {
     "applied_at": null,
@@ -72522,6 +73271,34 @@
     ],
     "title": "Software Engineer Intern",
     "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137"
+  },
+  "808e23f0-18a9-4ffc-9941-a13033c1a2b9": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Shield AI",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "808e23f0-18a9-4ffc-9941-a13033c1a2b9",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Seattle, WA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Co-op - Hardware Test",
+    "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true"
   },
   "809e608d-9d89-4cb1-8bfb-6e2225ed1a2d": {
     "applied_at": null,
@@ -72851,7 +73628,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "81191f87-99a3-4e94-bd72-145a5adae971",
     "issue_number": 3965,
@@ -72859,7 +73637,7 @@
     "locations": [
       "Boston, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -73562,8 +74340,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "82875514-d862-4925-bc6c-5dfbaf007231",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4499,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4499",
     "locations": [
       "Tampa, FL"
     ],
@@ -73630,6 +74408,33 @@
     ],
     "title": "Software Engineer Intern - Connectivity Platform - Product",
     "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply"
+  },
+  "8297e0c6-6043-4aec-9bde-190b6d01bcae": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "AbbVie",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T19:30:08Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "8297e0c6-6043-4aec-9bde-190b6d01bcae",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "North Chicago, IL"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017463056"
   },
   "82983d30-e0d9-4a6c-b404-3761e8773222": {
     "applied_at": null,
@@ -74367,7 +75172,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-20T00:18:53.109573Z",
     "id": "8380f6f8-d9af-4411-9bf0-e340bc47df59",
     "issue_number": 1841,
@@ -74375,7 +75181,7 @@
     "locations": [
       "Remote in USA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -74570,8 +75376,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "83f0cf09-1cb3-4f30-aa6f-d64cd4e6b636",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4500,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4500",
     "locations": [
       "Toronto, ON, Canada",
       "Vancouver, BC, Canada"
@@ -76521,8 +77327,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "87e84734-a277-44ae-9575-c848a06708a5",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4501,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4501",
     "locations": [
       "Montreal, QC, Canada"
     ],
@@ -76901,6 +77707,34 @@
     ],
     "title": "Behavioral Health Product Management Intern",
     "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1"
+  },
+  "8863af05-0bea-4830-bf97-9dfede34987a": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Bright Machines",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T23:55:13Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "8863af05-0bea-4830-bf97-9dfede34987a",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Burlingame, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Robotics Engineer Intern",
+    "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply"
   },
   "8878ddd1-1e49-42ed-bfb2-82a00cd15970": {
     "applied_at": null,
@@ -77290,8 +78124,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "8912f875-586b-4416-9d66-bf20d4607d35",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4502,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4502",
     "locations": [
       "Chicago, IL"
     ],
@@ -78469,6 +79303,33 @@
     "title": "Connected Vehicle Engineer Intern - V2X - Communications Modeling and Traffic Simulation",
     "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Connected-Vehicle--V2X--Communications-Modeling-and-Traffic-Simulation_R14564"
   },
+  "8ad3016c-5558-496d-9205-71f3bcd6555e": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Ralliant",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T23:13:15Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "8ad3016c-5558-496d-9205-71f3bcd6555e",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Beaverton, OR"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "AI Product Quality & Innovation Intern",
+    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"
+  },
   "8ad9e96e-bea3-4507-906f-f3d01f27b92c": {
     "applied_at": null,
     "backfilled": false,
@@ -78509,7 +79370,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T06:55:13.534500Z",
     "id": "8adc349b-716d-4bb4-8254-f61dc378f8c4",
     "issue_number": 4189,
@@ -78517,7 +79379,7 @@
     "locations": [
       "Cambridge, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -80384,6 +81246,37 @@
     "title": "Data Science Engineer Intern",
     "url": "https://bostonscientific.eightfold.ai/careers/job/563602813600504"
   },
+  "8e0effa3-9d05-4f35-90c2-915a0ec52fe7": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "NVIDIA",
+    "countries": [
+      "Canada",
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "8e0effa3-9d05-4f35-90c2-915a0ec52fe7",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Canada",
+      "Santa Clara, CA",
+      "United States"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Industrial Automation and Simulation Intern - Omniverse Product Management",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977"
+  },
   "8e1476b1-8e54-4dd1-819e-be3e25468f5c": {
     "applied_at": null,
     "backfilled": false,
@@ -80664,6 +81557,35 @@
     ],
     "title": "Software Engineer Intern",
     "url": "https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c/apply"
+  },
+  "8e76389a-6a21-4523-8cad-550f01073fd8": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Collaborative Robotics",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-16T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "8e76389a-6a21-4523-8cad-550f01073fd8",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Seattle, WA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "AI Research Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true"
   },
   "8e77f653-a96d-4c5f-abc0-06ffb62f8a73": {
     "applied_at": null,
@@ -84584,8 +85506,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "94646868-eec3-4ebb-96ab-f7d0410181da",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4503,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4503",
     "locations": [
       "Remote in USA"
     ],
@@ -85449,6 +86371,33 @@
     ],
     "title": "DRAM Technology Physical Design and Block-Level PPA Optimization Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Technology-Physical-Design-and-Block-Level-PPA-Optimization_JR109584"
+  },
+  "95b7f218-fa35-4905-ae6a-8a69f61dcfd2": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "CACI",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "95b7f218-fa35-4905-ae6a-8a69f61dcfd2",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "King George, VA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Application Developer Intern",
+    "url": "https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149"
   },
   "95c1d1a0-3fe5-4666-a8b9-fd45c3237c63": {
     "applied_at": null,
@@ -88256,7 +89205,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-05T03:05:26.836851Z",
     "id": "9a0917ba-9e36-48af-9ee3-a77523dac5df",
     "issue_number": 4119,
@@ -88264,7 +89214,7 @@
     "locations": [
       "Santa Clara, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -88995,7 +89945,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-21T03:51:12.947255Z",
     "id": "9b4ba210-85a2-47f2-ac76-c01df9d9b748",
     "issue_number": 3543,
@@ -89003,7 +89954,7 @@
     "locations": [
       "Duncan, SC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -90036,6 +90987,34 @@
     "title": "Embedded Systems Engineer Intern",
     "url": "https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Oakdale/Software-or-Firmware-Engineer-Intern_REQ-11064"
   },
+  "9c9db715-d847-4d94-8546-bc1f4d0b408e": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "M&T Bank",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "9c9db715-d847-4d94-8546-bc1f4d0b408e",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Amherst, NY"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Corporate Summer Internship Program - Mortgage Servicing Analytics Intern",
+    "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326"
+  },
   "9ca48e9a-a09b-4300-802e-47d9b4466d99": {
     "applied_at": null,
     "backfilled": false,
@@ -90477,7 +91456,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-01T06:07:39.393007Z",
     "id": "9d38dc81-f0b1-4b0e-b07a-e5b128034594",
     "issue_number": 3863,
@@ -90485,7 +91465,7 @@
     "locations": [
       "Wyoming, MI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -91317,6 +92297,33 @@
     ],
     "title": "Product Intern",
     "url": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1"
+  },
+  "9ea51fdb-7d74-4415-a43a-fec1a0118789": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Tesla",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T19:57:22Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "9ea51fdb-7d74-4415-a43a-fec1a0118789",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern - SI Infrastructure",
+    "url": "https://www.tesla.com/careers/search/job/293013"
   },
   "9eb2fc2b-ac16-4039-acfe-365736261f28": {
     "applied_at": null,
@@ -95367,8 +96374,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "a54fabd1-cd4b-4fd6-9a22-50f8bd2a344f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4504,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4504",
     "locations": [
       "Linthicum Heights, MD"
     ],
@@ -97383,6 +98390,34 @@
     "title": "Software Engineer Intern",
     "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Intern_REQ368322"
   },
+  "a89f9547-cc00-46e5-8834-dc05a3cd9ac1": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Corcept Therapeutics",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T17:22:09Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "a89f9547-cc00-46e5-8834-dc05a3cd9ac1",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data Science & Engineering Intern - Market Planning & Operations",
+    "url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004"
+  },
   "a8a98251-a69d-4ce6-a139-e90ed9636073": {
     "applied_at": null,
     "backfilled": false,
@@ -98732,7 +99767,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "aafa0877-37da-4e61-aae8-7c27a11f8f83",
     "issue_number": 4373,
@@ -98740,7 +99776,7 @@
     "locations": [
       "Glendale, WI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -99692,8 +100728,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "acf80d35-006f-44b1-b1c7-f57dcdf1c154",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4505,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4505",
     "locations": [
       "Toronto, ON, Canada"
     ],
@@ -101456,6 +102492,34 @@
     "title": "Software Engineer Intern",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-McClellan/XMLNAME-2027-Software-Engineer-Intern---McClellan-CA_R10255207"
   },
+  "afb0e1f7-4994-4672-bbec-8ba7e0a5d904": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "ASML",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "afb0e1f7-4994-4672-bbec-8ba7e0a5d904",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Austin, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195"
+  },
   "afb133d1-e91b-4a67-adc8-c99f849a84fd": {
     "applied_at": null,
     "backfilled": true,
@@ -101599,6 +102663,34 @@
     ],
     "title": "Forward Deployed Engineer Intern - Global Public Sector",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Arkansas---Remote/Summer-2027-Intern---Forward-Deployed-Engineer---Global-Public-Sector_JR366026-1"
+  },
+  "afd4987e-9c53-4de1-940b-7d8976f8ad68": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "APEX Analytix",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T20:07:52Z",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "afd4987e-9c53-4de1-940b-7d8976f8ad68",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Greensboro, NC"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "AI Engineer Intern",
+    "url": "https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7"
   },
   "afe67c2f-cce1-4dba-b02e-511c73ae28c0": {
     "applied_at": null,
@@ -104211,7 +105303,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-29T00:25:28.115604Z",
     "id": "b49479c8-08f3-4e18-b9aa-00ebbcbf2f9d",
     "issue_number": 2411,
@@ -104219,7 +105312,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2026"
     ],
@@ -104533,8 +105626,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T23:40:01.030905Z",
     "id": "b5533da0-b5e3-4009-a4a4-af5226044a46",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4481,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4481",
     "locations": [
       "Berkeley, CA"
     ],
@@ -105029,6 +106122,33 @@
     "title": "Machine Learning Engineer Intern",
     "url": "https://careers-sig.icims.com/jobs/11555/job?mobile=true&needsRedirect=false"
   },
+  "b62054bb-d54a-4c86-aa85-7ba825641c48": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Lactalis",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T19:11:49Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "b62054bb-d54a-4c86-aa85-7ba825641c48",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Buffalo, NY"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Digital Assets Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679"
+  },
   "b622890b-1757-4c2f-972b-6a6c480b909f": {
     "applied_at": null,
     "backfilled": false,
@@ -105176,6 +106296,34 @@
     ],
     "title": "Software Engineer Intern - Graduates",
     "url": "https://bostonscientific.eightfold.ai/careers/job/563602813600558"
+  },
+  "b67257c3-a079-46db-8c02-2b334b09ca12": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "QTS",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "b67257c3-a079-46db-8c02-2b334b09ca12",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Duluth, GA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Associate Product Owner Intern",
+    "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713"
   },
   "b685eb9a-3c67-46fe-b44d-24dc58e134a4": {
     "applied_at": null,
@@ -111675,6 +112823,33 @@
     "title": "Software Engineer Intern",
     "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462"
   },
+  "c0a71a17-bd6b-4da7-ad9e-15afe59ee9a2": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Allen Lund Company",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T23:49:41Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "c0a71a17-bd6b-4da7-ad9e-15afe59ee9a2",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Orlando, FL"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Data Integrity Intern",
+    "url": "https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern"
+  },
   "c0aed789-49bb-4850-9de6-09203a4e1a7a": {
     "applied_at": null,
     "backfilled": false,
@@ -112371,7 +113546,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-29T23:07:02.080881Z",
     "id": "c1ba6f20-fc24-4161-a598-49b44171c273",
     "issue_number": 2486,
@@ -112379,7 +113555,7 @@
     "locations": [
       "Cincinnati, OH"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -113130,7 +114306,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-09-26T01:09:31.889844Z",
     "id": "c30c5453-329a-4adc-809f-dccac3c13b29",
     "issue_number": 499,
@@ -113138,7 +114315,7 @@
     "locations": [
       "Frisco, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2026"
     ],
@@ -115432,6 +116609,33 @@
     ],
     "title": "Hardware Engineering Intern",
     "url": "https://jobs.keysight.com/jobs/55112?icims=1"
+  },
+  "c6e640d6-f2a5-4ee2-81d9-19a79f24acab": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "CSL",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "c6e640d6-f2a5-4ee2-81d9-19a79f24acab",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "King of Prussia, PA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Data Engineering Co-op",
+    "url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916"
   },
   "c6e71168-5228-45f2-aae2-4d2e90ad34a0": {
     "applied_at": null,
@@ -119459,7 +120663,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-24T05:25:01.487417Z",
     "id": "cea3cf41-7e95-4fed-a73b-125fa23ce04c",
     "issue_number": 3639,
@@ -119467,7 +120672,7 @@
     "locations": [
       "Dallas, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -119611,6 +120816,34 @@
     ],
     "title": "Hardware Validation Engineer Intern - Optimus",
     "url": "https://www.tesla.com/careers/search/job/291556"
+  },
+  "cefe88a3-ffe6-49bd-90c6-8f3c1e5a3b1b": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Nokia",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T23:25:21Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "cefe88a3-ffe6-49bd-90c6-8f3c1e5a3b1b",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Dallas, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "Winter 2027"
+    ],
+    "title": "TRX Engineer Co-op",
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616"
   },
   "cf087720-dc7e-4df3-b9fa-d0d59e3b023a": {
     "applied_at": null,
@@ -123345,6 +124578,34 @@
     "title": "FPGA Design Engineer Intern",
     "url": "https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true"
   },
+  "d4b6f834-b7ea-4ff0-9522-043f0ace788f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "The Aerospace Corporation",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "d4b6f834-b7ea-4ff0-9522-043f0ace788f",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Sensor Modeling and Simulation Engineer Intern",
+    "url": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482"
+  },
   "d4bf695e-6ac3-4841-8cc2-f9e488af4239": {
     "applied_at": null,
     "backfilled": false,
@@ -123713,6 +124974,33 @@
     ],
     "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
     "url": "https://lifeattiktok.com/search/7679220954338494773"
+  },
+  "d560bb66-c86c-4ce5-bf64-31bc2ad10284": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "WPS Health Solutions",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-16T00:01:55Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "d560bb66-c86c-4ce5-bf64-31bc2ad10284",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Madison, WI"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data Analyst Intern",
+    "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8"
   },
   "d5665c8b-2419-4801-92cf-a32ac867402b": {
     "applied_at": null,
@@ -125471,7 +126759,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-20T00:18:53.109573Z",
     "id": "d8ede2e6-c1f3-40fb-a435-9772d2aabf18",
     "issue_number": 1858,
@@ -125479,7 +126768,7 @@
     "locations": [
       "Remote in USA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -127856,6 +129145,33 @@
     "title": "Product Intern",
     "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900"
   },
+  "dc198cf7-c338-4cf7-9262-b76278e61aa2": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "RAVE Aerospace",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T18:36:48Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "dc198cf7-c338-4cf7-9262-b76278e61aa2",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Brea, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Manufacturing Software Engineering Intern",
+    "url": "https://apply.workable.com/raveaerospace/j/D583C1C288/apply"
+  },
   "dc225990-b400-400e-a1e3-c5d7dadb10f2": {
     "applied_at": null,
     "backfilled": false,
@@ -128875,6 +130191,33 @@
     "title": "Marketing Analytics Intern",
     "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Marketing-Analytics-Intern_R0023534"
   },
+  "de30c2a9-8fbe-431d-bc17-628188365608": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Gordon Food Service",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "de30c2a9-8fbe-431d-bc17-628188365608",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Wyoming, MI"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Category Support Intern",
+    "url": "https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/NA-Category-Support-Intern_R-58892"
+  },
   "de41ec17-395e-4433-bbb9-14440560d2bb": {
     "applied_at": null,
     "backfilled": true,
@@ -129043,6 +130386,34 @@
     "title": "Data Intelligence/Technical Program Manager Intern",
     "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705"
   },
+  "de7d18db-afb8-4e69-8417-27f1e7e0b274": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Intel",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "de7d18db-afb8-4e69-8417-27f1e7e0b274",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Hillsboro, OR"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Agentic AI Graduate Intern - Data Science & Analytics",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044"
+  },
   "de7fa612-c692-41df-bee6-384a28885a20": {
     "applied_at": null,
     "backfilled": false,
@@ -129185,6 +130556,35 @@
     ],
     "title": "Analog Design Engineering Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Analog-Design-Engineering-Intern_R266614"
+  },
+  "deaa9929-a354-4508-9096-5c106cc90406": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Collaborative Robotics",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-16T00:00:00Z",
+    "degrees": [
+      "Master's",
+      "PhD",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "deaa9929-a354-4508-9096-5c106cc90406",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern - Agentic Robotics",
+    "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true"
   },
   "deaaebc1-9868-40d7-8cd4-25c44c9bc976": {
     "applied_at": null,
@@ -131112,7 +132512,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-10T01:51:31.135422Z",
     "id": "e132b273-7dfe-4812-ba0e-d9c50fbfaaaa",
     "issue_number": 3010,
@@ -131120,7 +132521,7 @@
     "locations": [
       "Phoenix, AZ"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -132230,6 +133631,33 @@
     "title": "Associate Solutions Engineer Intern - Data Warehouse",
     "url": "https://midlandsb.wd1.myworkdayjobs.com/msbcareers/job/Effingham-IL/Intern---Associate-Solutions-Engineer---Data-Warehouse_JR1462"
   },
+  "e3b4edb3-1567-41cb-a6a5-4eef063bf850": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "RFA Engineering",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T15:06:36Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "e3b4edb3-1567-41cb-a6a5-4eef063bf850",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Dubuque, IA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc"
+  },
   "e3cf6509-f322-4163-a238-7211a0f99a57": {
     "applied_at": null,
     "backfilled": false,
@@ -132444,8 +133872,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-12T23:40:01.030905Z",
     "id": "e3ec8b65-a626-4ec3-900f-ffd56a302df9",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4482,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4482",
     "locations": [
       "Scottsdale, AZ"
     ],
@@ -133740,6 +135168,35 @@
     "title": "Physical Design Engineer Intern",
     "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731401005"
   },
+  "e5af8d1c-0a94-4c5a-a9eb-e9ba4107e46f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Motorola Solutions",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "e5af8d1c-0a94-4c5a-a9eb-e9ba4107e46f",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Utah"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Developer Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446"
+  },
   "e5b3e14d-c3ad-4946-ba43-d81148fc8179": {
     "applied_at": null,
     "backfilled": false,
@@ -134349,7 +135806,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-10T17:01:48.156423Z",
     "id": "e6830c63-857b-4f03-83ac-bb0149515d2d",
     "issue_number": 3054,
@@ -134357,7 +135815,7 @@
     "locations": [
       "Palo Alto, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027",
       "Spring 2027"
@@ -145044,6 +146502,35 @@
     "title": "Analytics Intern",
     "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738"
   },
+  "f8dc5a19-9c32-4768-9a86-d7cea315203c": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Intuitive Surgical",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-16T01:23:01Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-16T06:43:28.268995Z",
+    "id": "f8dc5a19-9c32-4768-9a86-d7cea315203c",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Manufacturing Software Engineer Intern",
+    "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199"
+  },
   "f8dd7f00-f7e5-4079-a695-23d6e7e1e315": {
     "applied_at": null,
     "backfilled": false,
@@ -145143,7 +146630,8 @@
       "Master's",
       "MBA"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-25T00:42:20.491260Z",
     "id": "f8f30537-c326-4d7f-9014-ada2b84211a0",
     "issue_number": 3657,
@@ -145151,7 +146639,7 @@
     "locations": [
       "Palo Alto, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027"
     ],
@@ -148150,7 +149638,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-16T06:43:28.268995Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "fd796764-caba-4461-b900-ff1167ab9655",
     "issue_number": 4434,
@@ -148158,7 +149647,7 @@
     "locations": [
       "Lawton, OK"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
