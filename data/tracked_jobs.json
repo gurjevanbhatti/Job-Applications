@@ -736,8 +736,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "014a0753-8367-4357-9e47-3b0b76e3cc97",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4583,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4583",
     "locations": [
       "Waterloo, ON, Canada"
     ],
@@ -1736,8 +1736,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "0359a7d9-f458-429c-b01b-fc22230c40e3",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4584,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4584",
     "locations": [
       "Edmonton, AB, Canada"
     ],
@@ -5148,8 +5148,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "0861f586-7d0d-4c46-ade9-d28532d058ad",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4585,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4585",
     "locations": [
       "Scottsdale, AZ"
     ],
@@ -7069,6 +7069,35 @@
     "title": "Finance Intern - Finance Operations Associate",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2"
   },
+  "0bd6b639-e650-429c-b3cd-128c427e9cef": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "WSP",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T02:42:03Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-17T10:34:08.516812Z",
+    "id": "0bd6b639-e650-429c-b3cd-128c427e9cef",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Denver, CO"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Safety Intern",
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084"
+  },
   "0bdc204b-b384-47e0-a000-c153b92520c6": {
     "applied_at": null,
     "backfilled": false,
@@ -8260,8 +8289,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "0d7a47da-2c4c-45ce-b467-b7d966517506",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4586,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4586",
     "locations": [
       "Remote in USA"
     ],
@@ -9367,7 +9396,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-03T17:29:40.328773Z",
     "id": "0fafd493-8e5a-4e86-87ae-617311283122",
     "issue_number": 2662,
@@ -9375,7 +9405,7 @@
     "locations": [
       "Lithia, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -11049,8 +11079,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "1240b9a1-b20a-474c-93b3-bc805dd50529",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4587,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4587",
     "locations": [
       "Livonia, MI"
     ],
@@ -13472,8 +13502,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "165e9fb7-c7e4-415b-9a02-b8e47102f235",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4588,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4588",
     "locations": [
       "Dedham, MA"
     ],
@@ -13782,8 +13812,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "16e43704-5797-4949-8103-cee58881b9bc",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4589,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4589",
     "locations": [
       "Santa Clara, CA"
     ],
@@ -14696,8 +14726,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "18db25fc-c237-4ebb-aa0f-2257998db021",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4590,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4590",
     "locations": [
       "Schenectady, NY"
     ],
@@ -17673,8 +17703,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "1dec050c-73b4-4cb1-bdb1-d8f939eca3ae",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4591,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4591",
     "locations": [
       "Montreal, QC, Canada"
     ],
@@ -18701,7 +18731,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-11T02:03:43.084712Z",
     "id": "1fc7609f-1901-43d7-b514-6dfcc545d605",
     "issue_number": 3060,
@@ -18709,7 +18740,7 @@
     "locations": [
       "Manchester, NH"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -18820,8 +18851,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "20099be9-071b-41a8-8993-8465bf91d0f6",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4592,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4592",
     "locations": [
       "Canada",
       "Santa Clara, CA",
@@ -19837,8 +19868,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "223eaee9-1728-47ab-bd1c-7f1a3afeec4e",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4593,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4593",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -20290,7 +20321,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-26T02:21:17.058310Z",
     "id": "22cb20f7-3ffa-407e-b57b-85ff52fd59b5",
     "issue_number": 3687,
@@ -20299,7 +20331,7 @@
       "Austin, TX",
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -21426,8 +21458,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "245eb5c5-6cf1-41d3-a119-bf68736a8883",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4594,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4594",
     "locations": [
       "Dodgeville, WI"
     ],
@@ -30985,8 +31017,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "3523d2e7-4eb0-41b7-8e15-8a8f24c51b0a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4595,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4595",
     "locations": [
       "Oak Ridge, TN"
     ],
@@ -35977,8 +36009,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "3dd56665-531f-44ad-abc4-56a93b2d9f2f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4596,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4596",
     "locations": [
       "Camas, WA"
     ],
@@ -37965,8 +37997,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "40cff3d0-2464-4d84-a55c-c675fede997a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4597,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4597",
     "locations": [
       "Santa Clara, CA"
     ],
@@ -42732,7 +42764,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-26T02:21:17.058310Z",
     "id": "497858e5-5e3c-4444-83e7-09be20bc7f06",
     "issue_number": 3688,
@@ -42741,7 +42774,7 @@
       "Austin, TX",
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2026"
     ],
@@ -44719,8 +44752,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "4cf0547a-6780-4728-9b65-56c110255b83",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4598,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4598",
     "locations": [
       "Austin, TX"
     ],
@@ -46814,8 +46847,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "50eba3d2-0bed-471d-a7bf-574e0fae074d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4599,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4599",
     "locations": [
       "Boise, ID"
     ],
@@ -58483,7 +58516,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-26T02:21:17.058310Z",
     "id": "649d2c8c-a463-47e4-a52b-2245098c3b47",
     "issue_number": 3693,
@@ -58492,7 +58526,7 @@
       "Austin, TX",
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -58910,8 +58944,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "655d97a7-0a12-47d9-8378-a5a2e4f74f3f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4600,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4600",
     "locations": [
       "Santa Clara, CA"
     ],
@@ -59696,6 +59730,35 @@
     ],
     "title": "Firmware Engineer Intern - Optical",
     "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738565005"
+  },
+  "66ff78e1-6e04-483e-bd87-5c4bf9e0db39": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "WSP",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-15T02:42:04Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-17T10:34:08.516812Z",
+    "id": "66ff78e1-6e04-483e-bd87-5c4bf9e0db39",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Houston, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Intelligent Grid Solutions Intern",
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043"
   },
   "6700105f-c97f-4e96-a186-4814ab00fa72": {
     "applied_at": null,
@@ -61587,8 +61650,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "6a6f63c1-8435-45b1-967a-58851fa9a57e",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4601,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4601",
     "locations": [
       "Schenectady, NY"
     ],
@@ -63167,8 +63230,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "6ce57eb9-1031-4e7b-bf89-f80b2e3f63c9",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4602,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4602",
     "locations": [
       "Allen, TX"
     ],
@@ -63650,8 +63713,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "6de8ebb2-3123-446b-8488-7757d476470a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4603,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4603",
     "locations": [
       "Boise, ID"
     ],
@@ -64022,8 +64085,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4604,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4604",
     "locations": [
       "Olathe, KS"
     ],
@@ -70054,8 +70117,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "78d9e657-2b31-4bd4-8979-c81a3f30000f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4605,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4605",
     "locations": [
       "Auburn Hills, MI"
     ],
@@ -94528,7 +94591,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-12T23:37:10.450722Z",
     "id": "9fe5cb59-10c4-44a8-80e4-6cb6542c2889",
     "issue_number": 1460,
@@ -94536,7 +94600,7 @@
     "locations": [
       "Kanata, Ottawa, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -95887,7 +95951,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-04T01:42:21.907948Z",
     "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
     "issue_number": 4050,
@@ -95895,7 +95960,7 @@
     "locations": [
       "Salmon Arm, BC, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027"
     ],
@@ -97708,7 +97773,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "a54fabd1-cd4b-4fd6-9a22-50f8bd2a344f",
     "issue_number": 4504,
@@ -97716,7 +97782,7 @@
     "locations": [
       "Linthicum Heights, MD"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -105534,7 +105600,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T19:16:24.612746Z",
     "id": "b252aa27-d479-471b-accc-7d2243702e86",
     "issue_number": 4226,
@@ -105542,7 +105609,7 @@
     "locations": [
       "Mt Laurel Township, NJ"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -112743,6 +112810,33 @@
     ],
     "title": "Vision & Learning Intern",
     "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Vision---Learning-Intern_R40196"
+  },
+  "be6d6df3-6aff-4361-abb0-d7524155295d": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "GreenLancer",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-17T10:21:50Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-17T10:34:08.516812Z",
+    "id": "be6d6df3-6aff-4361-abb0-d7524155295d",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Detroit, MI"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern - Summer 2027 Internship",
+    "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
   },
   "be7a85db-d805-4c2a-b5d3-9e65f0e50f15": {
     "applied_at": null,
@@ -129202,7 +129296,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "d9789bac-0821-4e2b-b4b0-2396260a8401",
     "issue_number": 4426,
@@ -129210,7 +129305,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -146968,7 +147063,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-17T10:34:08.516812Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T06:55:13.534500Z",
     "id": "f609be7d-8798-49e9-b39c-7daade8f7cdf",
     "issue_number": 4216,
@@ -146976,7 +147072,7 @@
     "locations": [
       "Austin, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -150648,8 +150744,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "fb9ad5c4-26b6-4357-81ca-5513bc847c9b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4581,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4581",
     "locations": [
       "San Jose, CA"
     ],
@@ -150817,8 +150913,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "fbce5260-2c6c-443e-bfe8-a28e03ebccf1",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4582,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4582",
     "locations": [
       "Pleasanton, CA"
     ],
