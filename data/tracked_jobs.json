@@ -80732,7 +80732,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T22:26:07.779571Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "8828bb68-3e80-4324-aedc-c7dea12b74bc",
     "issue_number": 4809,
@@ -80740,7 +80741,7 @@
     "locations": [
       "King of Prussia, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -125315,6 +125316,35 @@
     ],
     "title": "Rotational Data Analytics Intern",
     "url": "https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-Data-Analytics-Intern_JR103458"
+  },
+  "cd733658-4163-47e0-b14d-0574aa81bb28": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Astera Labs",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-19T19:52:15Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T22:26:07.779571Z",
+    "id": "cd733658-4163-47e0-b14d-0574aa81bb28",
+    "issue_number": 4863,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4863",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Fall 2027"
+    ],
+    "title": "Signal Integrity Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005"
   },
   "cd797b97-31de-482a-bda6-2a5a6836dd6b": {
     "applied_at": null,
