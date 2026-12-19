@@ -735,8 +735,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "012bfa56-3374-4695-bdad-47dc6c2744d8",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4836,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4836",
     "locations": [
       "Santa Cruz, CA"
     ],
@@ -21476,7 +21476,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T10:45:12.184063Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "23c7dbdd-a16e-40ea-8165-066ff81c658f",
     "issue_number": 4524,
@@ -21484,7 +21485,7 @@
     "locations": [
       "Overland Park, KS"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -26948,8 +26949,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "2c6af738-52c0-4ce6-9e9e-2fa011000f02",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4837,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4837",
     "locations": [
       "Boston, MA"
     ],
@@ -36708,8 +36709,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "3db8b599-7d30-4ed2-8169-6fb71910eb3a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4838,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4838",
     "locations": [
       "San Luis Obispo, CA"
     ],
@@ -39716,8 +39717,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "424007a8-1e92-408d-be25-6e8e99672fb8",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4839,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4839",
     "locations": [
       "San Jose, CA"
     ],
@@ -40967,8 +40968,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "4435b225-658e-4021-ab74-4b33d38c7e85",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4840,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4840",
     "locations": [
       "Irving, TX"
     ],
@@ -41165,8 +41166,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "446b8bc9-2a7b-4fe2-b4b5-8157c7116538",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4841,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4841",
     "locations": [
       "Miami, FL",
       "NYC"
@@ -52613,7 +52614,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T10:45:12.184063Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "5790dda3-bf43-4374-8285-0e489f257cc6",
     "issue_number": 4402,
@@ -52621,7 +52623,7 @@
     "locations": [
       "Marlborough, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -63431,8 +63433,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "6b4cbc6a-76ff-4106-a5e2-40b8633567cb",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4842,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4842",
     "locations": [
       "Austin, TX"
     ],
@@ -70067,8 +70069,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "7582ca8e-154b-447b-8b77-d9b332c4ba96",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4843,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4843",
     "locations": [
       "Arlington County, Arlington, VA",
       "Herndon, VA"
@@ -76181,8 +76183,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "80b16f05-f7a0-4218-9cf4-25454ea7a29b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4831,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4831",
     "locations": [
       "Madison, WI"
     ],
@@ -82640,8 +82642,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "8ad9ad72-47ea-4d3e-9f1a-0b226df77db1",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4844,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4844",
     "locations": [
       "Chicago, IL"
     ],
@@ -92040,7 +92042,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T10:45:12.184063Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-07T20:45:06.903314Z",
     "id": "98c52b10-5a18-475e-8099-dddfecd2b2ba",
     "issue_number": 4149,
@@ -92048,7 +92051,7 @@
     "locations": [
       "Dublin, OH"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -94161,8 +94164,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "9bd9dc13-1e31-4c0b-af58-0b94d1d6a9c8",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4845,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4845",
     "locations": [
       "Austin, TX"
     ],
@@ -97253,6 +97256,33 @@
     ],
     "title": "Software Engineer Intern - Digital Commerce",
     "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703"
+  },
+  "a01b6daa-fc16-4e66-891f-ca5ed57862c4": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Tesla",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-19T10:13:22Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T10:45:12.184063Z",
+    "id": "a01b6daa-fc16-4e66-891f-ca5ed57862c4",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+    "url": "https://www.tesla.com/careers/search/job/293527"
   },
   "a01e4505-c351-4177-91c4-d76273c077a3": {
     "applied_at": null,
@@ -106356,8 +106386,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "af588d24-8d65-42a1-956d-3fb22507f1d7",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4832,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4832",
     "locations": [
       "Palo Alto, CA"
     ],
@@ -107043,8 +107073,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "aff07b84-10b4-4474-a39a-1b2925333c83",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4846,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4846",
     "locations": [
       "Tempe, AZ"
     ],
@@ -108478,8 +108508,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "b23efabf-f150-4c69-9683-c456712a00c0",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4847,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4847",
     "locations": [
       "Mountain View, CA"
     ],
@@ -108619,8 +108649,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "b287b60c-99ff-42a3-b01f-303a7d9f6b35",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4833,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4833",
     "locations": [
       "Palo Alto, CA"
     ],
@@ -111616,8 +111646,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "b794027c-3df5-41ed-8ce3-27ec99c36a96",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4848,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4848",
     "locations": [
       "LA"
     ],
@@ -114733,8 +114763,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "bc09911e-8449-4f44-aa60-4d150d4daf5d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4849,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4849",
     "locations": [
       "Seattle, WA",
       "Bellevue, WA"
@@ -115584,8 +115614,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "bd7ada29-f71e-424e-8370-4d26909b6805",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4850,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4850",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -120571,8 +120601,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "c542bfbc-502a-4de4-8fe3-87fd3cdba5d4",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4834,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4834",
     "locations": [
       "Palo Alto, CA"
     ],
@@ -121540,7 +121570,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T10:45:12.184063Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "c6a8cfa9-cef9-4b3c-adcb-3af64beb10db",
     "issue_number": 4567,
@@ -121548,7 +121579,7 @@
     "locations": [
       "Houston, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -125437,7 +125468,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T10:45:12.184063Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "cdf8d952-5c7b-4c80-9f6c-60e3b4c9010c",
     "issue_number": 4383,
@@ -125445,7 +125477,7 @@
     "locations": [
       "Mountain View, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -125609,8 +125641,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "ce1d8d7a-38fb-40d8-8550-4a7f059a62ea",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4851,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4851",
     "locations": [
       "Sunnyvale, CA"
     ],
@@ -131568,8 +131600,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "d7582298-ecd9-4027-af78-1925621f317d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4852,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4852",
     "locations": [
       "Detroit, MI"
     ],
@@ -131650,8 +131682,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "d77cf882-f6a7-438c-bc3c-dd305ab74dd7",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4835,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4835",
     "locations": [
       "Cincinnati, OH"
     ],
@@ -132308,8 +132340,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "d8f44911-141b-45df-a041-66f2a9f45c8c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4853,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4853",
     "locations": [
       "Edmonton, AB, Canada"
     ],
@@ -132536,8 +132568,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "d91f917d-b78e-4f11-bcaf-7a10532a3a17",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4854,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4854",
     "locations": [
       "Palo Alto, CA"
     ],
@@ -133947,8 +133979,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "daca505e-1cf5-47ca-93a8-4d2e84ff658c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4855,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4855",
     "locations": [
       "Vancouver, BC, Canada"
     ],
