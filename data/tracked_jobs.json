@@ -719,6 +719,34 @@
     "title": "Software Engineer Co-op",
     "url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersUniversity/job/Andover-MA/XMLNAME-2027-Summer-Software-Engineer-Co-op_R20610"
   },
+  "012bfa56-3374-4695-bdad-47dc6c2744d8": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:57:01Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "012bfa56-3374-4695-bdad-47dc6c2744d8",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Santa Cruz, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program"
+  },
   "014a0753-8367-4357-9e47-3b0b76e3cc97": {
     "applied_at": null,
     "backfilled": false,
@@ -3509,8 +3537,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "05e075e7-e84c-49bb-8e54-71628fe366b4",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4826,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4826",
     "locations": [
       "Research Triangle Park, Durham, NC",
       "Milpitas, CA",
@@ -13511,8 +13539,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "160aed5f-e0b7-4db2-a430-f960ce73d55c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4827,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4827",
     "locations": [
       "Palo Alto, CA"
     ],
@@ -16813,7 +16841,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-18T11:38:37.858808Z",
     "id": "1c0b3a83-e4a4-411d-b934-aa145c6d33c9",
     "issue_number": 4766,
@@ -16821,7 +16850,7 @@
     "locations": [
       "Boulder, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -26904,6 +26933,33 @@
     "title": "Software Digital Intern",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Software-Digital-Intern---Rolling-Meadows-IL_R10252812"
   },
+  "2c6af738-52c0-4ce6-9e9e-2fa011000f02": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Santander",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "2c6af738-52c0-4ce6-9e9e-2fa011000f02",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Boston, MA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Data & Analytics Intern",
+    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833"
+  },
   "2c73ca1b-9721-4b27-8136-c1168f53106c": {
     "applied_at": null,
     "backfilled": false,
@@ -29964,7 +30020,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-14T02:35:14.350639Z",
     "id": "31ab742c-419d-487a-a7db-05afa0bf3014",
     "issue_number": 3247,
@@ -29972,7 +30029,7 @@
     "locations": [
       "Santa Clara, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -36635,6 +36692,34 @@
     "title": "Optical Engineering Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Optical-Engineering-Intern_1214223"
   },
+  "3db8b599-7d30-4ed2-8169-6fb71910eb3a": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:57:01Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "3db8b599-7d30-4ed2-8169-6fb71910eb3a",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "San Luis Obispo, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program"
+  },
   "3dc2d754-9edb-425c-b6c3-08a38713e5ad": {
     "applied_at": null,
     "backfilled": false,
@@ -39615,6 +39700,34 @@
     "title": "Developer Intern",
     "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731"
   },
+  "424007a8-1e92-408d-be25-6e8e99672fb8": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Cisco",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:32:13Z",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "424007a8-1e92-408d-be25-6e8e99672fb8",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "San Jose, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Full Stack / Backend 1 Intern",
+    "url": "https://careers.cisco.com/global/en/job/2025924"
+  },
   "424885bf-4524-42f8-aae0-88ebf8504142": {
     "applied_at": null,
     "backfilled": false,
@@ -40839,6 +40952,33 @@
     "title": "Associate Software Engineer Intern",
     "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Software-Engineer---Sunnyvale--CA_R39942"
   },
+  "4435b225-658e-4021-ab74-4b33d38c7e85": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "7-Eleven",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T00:00:00Z",
+    "degrees": [
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "4435b225-658e-4021-ab74-4b33d38c7e85",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Irving, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1"
+  },
   "4440f192-d74e-49a9-bc57-34eb313ea40c": {
     "applied_at": null,
     "backfilled": false,
@@ -41009,6 +41149,34 @@
     ],
     "title": "Software Engineer Intern - Platform Tooling",
     "url": "https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19"
+  },
+  "446b8bc9-2a7b-4fe2-b4b5-8157c7116538": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Santander",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "446b8bc9-2a7b-4fe2-b4b5-8157c7116538",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Miami, FL",
+      "NYC"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Digital Product Management & Transformation Intern",
+    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856"
   },
   "446f95d6-24aa-4e79-aeda-4daa77550a0f": {
     "applied_at": null,
@@ -45503,7 +45671,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-04T13:37:15.019688Z",
     "id": "4cd81082-8d61-4caa-8c93-17619bd07af0",
     "issue_number": 4074,
@@ -45511,7 +45680,7 @@
     "locations": [
       "Redwood City, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -48454,8 +48623,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "51d48261-01f8-4ec1-86ff-726615139a8c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4828,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4828",
     "locations": [
       "Palo Alto, CA"
     ],
@@ -54188,7 +54357,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "5aab5318-e814-4aa2-bbfc-a3ed397d3b67",
     "issue_number": 4404,
@@ -54196,7 +54366,7 @@
     "locations": [
       "Waterloo, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -63246,6 +63416,33 @@
     "title": "Software Engineer Intern",
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093"
   },
+  "6b4cbc6a-76ff-4106-a5e2-40b8633567cb": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Ambiq",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T20:32:35Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "6b4cbc6a-76ff-4106-a5e2-40b8633567cb",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Austin, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "MCU Software Security Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009"
+  },
   "6b5a8e1d-453b-4ab8-bbb1-285a8074b9ce": {
     "applied_at": null,
     "backfilled": false,
@@ -63722,8 +63919,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "6be84a8a-5d92-4606-b670-4bb5e434f57d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4806,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4806",
     "locations": [
       "Wilton, CT"
     ],
@@ -64808,8 +65005,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "6da7b047-de70-4bef-a910-37743e277f68",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4829,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4829",
     "locations": [
       "Charlottesville, VA"
     ],
@@ -69534,8 +69731,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "74dc72ec-d561-472a-ad5c-0ad17f7fe527",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4807,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4807",
     "locations": [
       "Bala Cynwyd, PA"
     ],
@@ -69591,8 +69788,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "74f1bf06-d4c2-4d04-b95d-f96f78f4134a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4830,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4830",
     "locations": [
       "Madison, WI"
     ],
@@ -69853,6 +70050,35 @@
     ],
     "title": "Quantum Technologies Intern",
     "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-Student-Opportunities-Technology---Operations---Quantum-Computing-Specialist--8-Months_R-0000188860"
+  },
+  "7582ca8e-154b-447b-8b77-d9b332c4ba96": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:56:17Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "7582ca8e-154b-447b-8b77-d9b332c4ba96",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Arlington County, Arlington, VA",
+      "Herndon, VA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program"
   },
   "75a57c7c-d53e-471f-ad32-b424227e9f4a": {
     "applied_at": null,
@@ -76069,8 +76295,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "80d48ecc-4b9e-41d2-967e-53b26e73c4f0",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4808,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4808",
     "locations": [
       "Boston, MA"
     ],
@@ -77430,7 +77656,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-10T07:24:52.890419Z",
     "id": "82f23e33-f34f-4332-ba57-6fa10b080641",
     "issue_number": 4322,
@@ -77438,7 +77665,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -80476,8 +80703,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "8828bb68-3e80-4324-aedc-c7dea12b74bc",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4809,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4809",
     "locations": [
       "King of Prussia, PA"
     ],
@@ -82395,6 +82622,35 @@
     ],
     "title": "AI Product Quality & Innovation Intern",
     "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"
+  },
+  "8ad9ad72-47ea-4d3e-9f1a-0b226df77db1": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "CCC Intelligent Solutions",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "8ad9ad72-47ea-4d3e-9f1a-0b226df77db1",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Chicago, IL"
+    ],
+    "status": "new",
+    "terms": [
+      "Spring 2027"
+    ],
+    "title": "R&D & Data Science Intern",
+    "url": "https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/R-D---Data-Science-Internship-Spring-2027_0015098"
   },
   "8ad9e96e-bea3-4507-906f-f3d01f27b92c": {
     "applied_at": null,
@@ -85660,7 +85916,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "8fc3665c-9175-47d9-893a-30498a48d57b",
     "issue_number": 4549,
@@ -85668,7 +85925,7 @@
     "locations": [
       "Irving, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -92179,7 +92436,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-12T04:16:05.702465Z",
     "id": "99989330-4792-411f-8085-e5cbcfcd11b4",
     "issue_number": 3158,
@@ -92187,7 +92445,7 @@
     "locations": [
       "Ottawa, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027"
     ],
@@ -92644,7 +92902,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-10T07:24:52.890419Z",
     "id": "9a126aca-463b-4744-8972-b948f678f227",
     "issue_number": 4326,
@@ -92652,7 +92911,7 @@
     "locations": [
       "Mountain View, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -93885,6 +94144,34 @@
     ],
     "title": "Design Evaluation Engineer Intern - Summer 2027",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555"
+  },
+  "9bd9dc13-1e31-4c0b-af58-0b94d1d6a9c8": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:57:01Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "9bd9dc13-1e31-4c0b-af58-0b94d1d6a9c8",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Austin, TX"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program"
   },
   "9bf07bc4-4118-4283-b715-d53f7129e10f": {
     "applied_at": null,
@@ -100451,7 +100738,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-26T02:21:17.058310Z",
     "id": "a5c7cf18-e98f-4038-b97a-b2892fc5e469",
     "issue_number": 3708,
@@ -100459,7 +100747,7 @@
     "locations": [
       "Dallas, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -106041,8 +106329,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "af4f6f7e-759c-4bbe-90a0-84b6bd4cd679",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4810,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4810",
     "locations": [
       "Ottawa, ON, Canada"
     ],
@@ -106739,6 +107027,34 @@
     "title": "Software Engineer Intern",
     "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Software-Engineering-Intern_J000704368-1"
   },
+  "aff07b84-10b4-4474-a39a-1b2925333c83": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:57:01Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "aff07b84-10b4-4474-a39a-1b2925333c83",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Tempe, AZ"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program"
+  },
   "aff4fc5b-ba2c-4d64-ad10-c2a54e504b51": {
     "applied_at": null,
     "backfilled": false,
@@ -107190,8 +107506,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "b07e403d-4276-4adb-8b9e-a0fb7f8e08ea",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4811,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4811",
     "locations": [
       "Columbus, OH"
     ],
@@ -108145,6 +108461,36 @@
     "title": "Design Verification Intern",
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/CA-ON---Ontario---Toronto/Design-Verification-Intern_2603984"
   },
+  "b23efabf-f150-4c69-9683-c456712a00c0": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "DensityAI",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T21:11:41Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "b23efabf-f150-4c69-9683-c456712a00c0",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "title": "Technical Intern",
+    "url": "https://job-boards.greenhouse.io/densityai/jobs/4435621009"
+  },
   "b244da04-58ed-497d-96ed-ffff5f6e430b": {
     "applied_at": null,
     "backfilled": false,
@@ -108445,8 +108791,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "b2bad6fd-d1bf-4b54-8676-da333398403f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4812,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4812",
     "locations": [
       "Santa Clara, CA"
     ],
@@ -111253,6 +111599,34 @@
     ],
     "title": "AI Resident - Machine Learning / Software Engineering - Early Stage Project",
     "url": "https://x.company/careers/8802900002?gh_jid=8802900002"
+  },
+  "b794027c-3df5-41ed-8ce3-27ec99c36a96": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Apex",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "b794027c-3df5-41ed-8ce3-27ec99c36a96",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "LA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineering Intern - FPGA",
+    "url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?embed=true"
   },
   "b79b0ef1-8f41-453f-b0e0-032dc23fdcfe": {
     "applied_at": null,
@@ -114343,6 +114717,35 @@
     "title": "Uptime Management Center Intern",
     "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8211925"
   },
+  "bc09911e-8449-4f44-aa60-4d150d4daf5d": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:56:18Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "bc09911e-8449-4f44-aa60-4d150d4daf5d",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Seattle, WA",
+      "Bellevue, WA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program"
+  },
   "bc12a50a-23a7-4265-8ea4-1c51833cca64": {
     "applied_at": null,
     "backfilled": false,
@@ -115165,6 +115568,33 @@
     ],
     "title": "Software Systems Engineer Intern",
     "url": "https://idtus.pinpointhq.com/en/postings/77292978-8fb0-4bdd-8c2e-b8e37eacdf46?ats=pinpointhq"
+  },
+  "bd7ada29-f71e-424e-8370-4d26909b6805": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Proofpoint",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "bd7ada29-f71e-424e-8370-4d26909b6805",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1"
   },
   "bd8058b7-a84d-4dfb-91d8-845c08275253": {
     "applied_at": null,
@@ -116400,8 +116830,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "bf85cba2-9249-4820-8686-36a12f612763",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4813,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4813",
     "locations": [
       "Charlottesville, VA"
     ],
@@ -117812,8 +118242,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "c152a68f-5a1f-42d2-a12c-98c5cfa0b76b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4814,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4814",
     "locations": [
       "Greensboro, NC"
     ],
@@ -118491,8 +118921,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "c248b9ca-7a06-4ade-8f6b-15c2a6b79435",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4815,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4815",
     "locations": [
       "Chicago, IL"
     ],
@@ -120624,7 +121054,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "c5f509d1-3152-4be2-8460-e02142bbc96b",
     "issue_number": 4380,
@@ -120632,7 +121063,7 @@
     "locations": [
       "Waterloo, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -121339,7 +121770,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "c6e640d6-f2a5-4ee2-81d9-19a79f24acab",
     "issue_number": 4624,
@@ -121347,7 +121779,7 @@
     "locations": [
       "King of Prussia, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -125160,6 +125592,34 @@
     ],
     "title": "Validation/Characterization Engineering Intern",
     "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016393"
+  },
+  "ce1d8d7a-38fb-40d8-8550-4a7f059a62ea": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:56:18Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "ce1d8d7a-38fb-40d8-8550-4a7f059a62ea",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program"
   },
   "ce3b8f14-1ad2-4f80-bec4-061f793b8f86": {
     "applied_at": null,
@@ -131092,6 +131552,34 @@
     "title": "Business Intelligence Enablement Intern",
     "url": "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Summer-2027-Intern---Business-Intelligence-Enablement_R39531"
   },
+  "d7582298-ecd9-4027-af78-1925621f317d": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:52:58Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "d7582298-ecd9-4027-af78-1925621f317d",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Detroit, MI"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern - Junior Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program"
+  },
   "d758e83a-11e4-44be-9758-0accaa82c352": {
     "applied_at": null,
     "backfilled": false,
@@ -131804,6 +132292,34 @@
     "title": "Product Management Intern",
     "url": "https://jobs.ashbyhq.com/amplify/c95f690f-28af-42b1-8847-5dcf14c1155e/application?embed=true"
   },
+  "d8f44911-141b-45df-a041-66f2a9f45c8c": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Amii",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-18T23:52:33Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "d8f44911-141b-45df-a041-66f2a9f45c8c",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Edmonton, AB, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Machine Learning Resident",
+    "url": "https://amii.bamboohr.com/careers/260/"
+  },
   "d8f8330d-c76c-4d26-8acf-c5fd027f5f25": {
     "applied_at": null,
     "backfilled": false,
@@ -132002,6 +132518,35 @@
     ],
     "title": "AI R&D Engineer Co-op",
     "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40677"
+  },
+  "d91f917d-b78e-4f11-bcaf-7a10532a3a17": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Rubrik",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T19:50:09Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "d91f917d-b78e-4f11-bcaf-7a10532a3a17",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334"
   },
   "d925ed37-e2f2-4278-bf34-2d4b8825a49c": {
     "applied_at": null,
@@ -132679,8 +133224,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "d9d9aaa0-2bff-4f98-ae91-b78911822151",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4816,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4816",
     "locations": [
       "Washington",
       "Toronto, ON, Canada",
@@ -133385,6 +133930,34 @@
     ],
     "title": "Electrical Engineer Intern",
     "url": "https://careers-gdms.icims.com/jobs/75142/job?mobile=true&needsRedirect=false"
+  },
+  "daca505e-1cf5-47ca-93a8-4d2e84ff658c": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-18T23:52:58Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "daca505e-1cf5-47ca-93a8-4d2e84ff658c",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program"
   },
   "dade4a7e-b733-4ae0-9e37-2961ee5ae57e": {
     "applied_at": null,
@@ -134741,8 +135314,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "dce53e0c-bcc1-4c68-92ea-c3fe0910c38b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4817,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4817",
     "locations": [
       "Honolulu, HI"
     ],
@@ -140085,8 +140658,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "e5217e17-90e2-41dc-82d1-4ece15675868",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4818,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4818",
     "locations": [
       "Remote in USA"
     ],
@@ -144940,6 +145513,34 @@
     "title": "Data Science Intern",
     "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932"
   },
+  "ec1d2ef9-2e6d-48d7-a98c-27e3533c16f3": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Forward Networks",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T22:29:08Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "ec1d2ef9-2e6d-48d7-a98c-27e3533c16f3",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "UI Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003"
+  },
   "ec223388-d88d-4b7b-ad95-bc08ce04bd3c": {
     "applied_at": null,
     "backfilled": false,
@@ -145805,8 +146406,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "edb74af8-fbc4-4e89-a811-629ec275fa84",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4819,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4819",
     "locations": [
       "Fairport, NY"
     ],
@@ -148096,8 +148697,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "f1d70f0d-6453-47ed-b377-0c70e24ad6f5",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4820,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4820",
     "locations": [
       "Waltham, MA"
     ],
@@ -148623,6 +149224,34 @@
     "title": "Quantum Information Research Intern",
     "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688"
   },
+  "f2e93c85-451f-4c82-863b-2bde55492b5a": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:52:58Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "f2e93c85-451f-4c82-863b-2bde55492b5a",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "Portland, OR"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program"
+  },
   "f2fa349c-adac-4aa0-be6b-a7ed56368028": {
     "applied_at": null,
     "backfilled": false,
@@ -148751,8 +149380,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "f3244459-a1e9-48c2-9e91-6edc5aa79210",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4821,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4821",
     "locations": [
       "Billerica, MA"
     ],
@@ -148848,6 +149477,34 @@
     "title": "Software Engineering Co-op",
     "url": "https://careers-peraton.icims.com/jobs/171547/job?mobile=true&needsRedirect=false"
   },
+  "f34ba930-0b79-4872-acf2-bd59ab43be6b": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Amazon",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T23:52:58Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-19T05:07:53.708822Z",
+    "id": "f34ba930-0b79-4872-acf2-bd59ab43be6b",
+    "issue_number": null,
+    "issue_url": null,
+    "locations": [
+      "San Diego, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Junior Software Development Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program"
+  },
   "f34f90af-3f20-47ef-9534-ab43010de95f": {
     "applied_at": null,
     "backfilled": false,
@@ -148864,8 +149521,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "f34f90af-3f20-47ef-9534-ab43010de95f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4822,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4822",
     "locations": [
       "Boston, MA",
       "Seattle, WA",
@@ -150466,6 +151123,7 @@
       "Master's",
       "PhD"
     ],
+    "expired_at": "2026-12-19T05:07:53.708822Z",
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "f59a4be5-2d91-40c6-b89a-6400aa8cc3b9",
@@ -150474,7 +151132,7 @@
     "locations": [
       "King of Prussia, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -150720,8 +151378,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "f60e2f00-5b07-427a-8810-4ffc0b4eaade",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4823,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4823",
     "locations": [
       "Emeryville, CA",
       "Durham, NC"
@@ -152712,8 +153370,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "f9216fe2-3894-4730-a76a-0483aad08b1d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4824,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4824",
     "locations": [
       "San Jose, CA"
     ],
@@ -154622,7 +155280,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-19T05:07:53.708822Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "fbce5260-2c6c-443e-bfe8-a28e03ebccf1",
     "issue_number": 4582,
@@ -154630,7 +155289,7 @@
     "locations": [
       "Pleasanton, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -154652,8 +155311,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-18T20:55:57.303722Z",
     "id": "fbe6f1fa-c018-441b-8981-2206f3192d10",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 4825,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4825",
     "locations": [
       "Vancouver, BC, Canada"
     ],
