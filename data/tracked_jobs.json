@@ -3534,7 +3534,8 @@
       "Bachelor's",
       "Associate's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-20T13:01:07.142182Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-19T00:06:20.196421Z",
     "id": "05e075e7-e84c-49bb-8e54-71628fe366b4",
     "issue_number": 4826,
@@ -3545,7 +3546,7 @@
       "SF",
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -27370,7 +27371,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-20T13:01:07.142182Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "2d5d2857-38b6-4593-a92d-e5aca87eac88",
     "issue_number": 4527,
@@ -27380,7 +27382,7 @@
       "Chicago, IL",
       "Louisville, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -39714,7 +39716,8 @@
       "Bachelor's",
       "Associate's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-20T13:01:07.142182Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-19T05:07:53.708822Z",
     "id": "424007a8-1e92-408d-be25-6e8e99672fb8",
     "issue_number": 4839,
@@ -39722,7 +39725,7 @@
     "locations": [
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -129458,7 +129461,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-20T13:01:07.142182Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
     "issue_number": 4571,
@@ -129468,7 +129472,7 @@
       "Chicago, IL",
       "Louisville, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -135145,7 +135149,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-20T13:01:07.142182Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-16T23:35:21.502102Z",
     "id": "dc6fd4a9-f8d7-461e-9eb6-6b49fe1ec187",
     "issue_number": 4667,
@@ -135153,7 +135158,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -143866,7 +143871,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-20T13:01:07.142182Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "e9014c8d-c8f6-4711-85e7-e93bb3c39779",
     "issue_number": 4574,
@@ -143876,7 +143882,7 @@
       "Chicago, IL",
       "Louisville, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -156787,7 +156793,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-20T13:01:07.142182Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-17T20:58:12.150182Z",
     "id": "fe13ac52-d8a3-4789-b368-16f276c11269",
     "issue_number": 4736,
@@ -156795,7 +156802,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
