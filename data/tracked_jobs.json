@@ -29174,7 +29174,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-18T11:38:37.858808Z",
     "id": "2fb8216a-906a-4b5f-a731-81778b96edfe",
     "issue_number": 4768,
@@ -29182,7 +29183,7 @@
     "locations": [
       "Buffalo, NY"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -45392,7 +45393,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-17T20:58:12.150182Z",
     "id": "4c48ba48-c43f-4a32-95a6-2543e7e349a6",
     "issue_number": 4717,
@@ -45400,7 +45402,7 @@
     "locations": [
       "Cedar Rapids, IA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -70868,7 +70870,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "76fb01b5-3efd-46dc-9a74-2111ad2b30b1",
     "issue_number": 4365,
@@ -70877,7 +70880,7 @@
       "Toronto, ON, Canada",
       "Vancouver, BC, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -77210,7 +77213,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-18T11:38:37.858808Z",
     "id": "824818a5-4410-4f46-b9e2-5c1ac74ea90c",
     "issue_number": 4775,
@@ -77218,7 +77222,7 @@
     "locations": [
       "Buffalo, NY"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -77664,7 +77668,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-26T23:22:16.490839Z",
     "id": "82e2e686-f027-4e15-b25f-40f40510937e",
     "issue_number": 2211,
@@ -77672,7 +77677,7 @@
     "locations": [
       "New Berlin, WI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -110498,7 +110503,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-17T03:33:00.147826Z",
     "id": "b58e9869-58c1-41a3-9bb0-d192835a5a06",
     "issue_number": 4693,
@@ -110506,7 +110512,7 @@
     "locations": [
       "Boulder, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -133058,7 +133064,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T06:55:13.534500Z",
     "id": "d969f4a7-068d-48ad-a4f3-0fcf14f0f5c3",
     "issue_number": 4208,
@@ -133066,7 +133073,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -149823,7 +149830,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-10T07:24:52.890419Z",
     "id": "f3605420-1abe-4a36-9a71-adf4c1d8f364",
     "issue_number": 4341,
@@ -149834,7 +149842,7 @@
       "Tucson, AZ",
       "Illinois"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -151222,7 +151230,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "f561e207-adf4-4bdd-9e17-d79ae42e8b7d",
     "issue_number": 4510,
@@ -151230,7 +151239,7 @@
     "locations": [
       "Waterloo, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -156247,7 +156256,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T13:32:44.778036Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-18T16:55:53.728286Z",
     "id": "fceead39-b0e5-4b02-8d4e-6728dbd1e602",
     "issue_number": 4795,
@@ -156255,7 +156265,7 @@
     "locations": [
       "Buffalo, NY"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
