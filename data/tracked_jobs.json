@@ -18521,6 +18521,33 @@
     "title": "Software Architecture Intern",
     "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150"
   },
+  "1ebf7262-59a4-436a-b566-852705123aaa": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "AbbVie",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-20T21:33:57Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-21T00:09:12.938380Z",
+    "id": "1ebf7262-59a4-436a-b566-852705123aaa",
+    "issue_number": 4865,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4865",
+    "locations": [
+      "North Chicago, IL"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
+    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036"
+  },
   "1ec2496b-4201-4388-920c-918002942b70": {
     "applied_at": null,
     "backfilled": false,
@@ -115335,7 +115362,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-21T00:09:12.938380Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T06:55:13.534500Z",
     "id": "bceab5b7-3998-40bc-a91d-81acecd26776",
     "issue_number": 4205,
@@ -115345,7 +115373,7 @@
       "Pittsburgh, PA",
       "East Brunswick, NJ"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
