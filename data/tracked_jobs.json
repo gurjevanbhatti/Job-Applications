@@ -27857,7 +27857,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-22T17:28:44.322703Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-22T02:59:23.131134Z",
     "id": "2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b",
     "issue_number": 4908,
@@ -27865,7 +27866,7 @@
     "locations": [
       "Lexington Park, MD"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -32552,7 +32553,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-22T17:28:44.322703Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "35a690dd-9ebe-4e5f-9d90-01d57d7d17fd",
     "issue_number": 4531,
@@ -32560,7 +32562,7 @@
     "locations": [
       "Deerfield, IL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -60135,6 +60137,34 @@
     "title": "Engineering Graduate Intern",
     "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082"
   },
+  "6394e734-b8c7-4b0c-a130-8ae9f99b46b1": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Bosch Home Comfort",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-22T14:01:17Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-22T17:28:44.322703Z",
+    "id": "6394e734-b8c7-4b0c-a130-8ae9f99b46b1",
+    "issue_number": 4941,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4941",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Software Engineer Intern - Agentic AI Platform",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854"
+  },
   "639c91a7-626f-4da2-b6ed-934b98ece2af": {
     "applied_at": null,
     "backfilled": false,
@@ -82284,7 +82314,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-22T17:28:44.322703Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-10T07:24:52.890419Z",
     "id": "889c7ca1-a7ab-42f9-a788-4731571ff285",
     "issue_number": 4324,
@@ -82292,7 +82323,7 @@
     "locations": [
       "Palm Bay, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -83020,7 +83051,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-22T17:28:44.322703Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-22T02:59:23.131134Z",
     "id": "896fdb2b-3da3-4863-9612-3c371efdc580",
     "issue_number": 4925,
@@ -83028,7 +83060,7 @@
     "locations": [
       "Florida"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -105822,7 +105854,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-22T17:28:44.322703Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-18T16:55:53.728286Z",
     "id": "ab8ca9fd-72c4-49c4-a7a7-ba613d25b7f4",
     "issue_number": 4789,
@@ -105830,7 +105863,7 @@
     "locations": [
       "Clearwater, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -112407,6 +112440,38 @@
     "title": "Hardware/Silicon Intern",
     "url": "https://job-boards.greenhouse.io/efficientcomputer/jobs/4421539009"
   },
+  "b6461bf5-c633-4ae8-9f43-d3867628531b": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "PNC Financial Services",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-22T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-22T17:28:44.322703Z",
+    "id": "b6461bf5-c633-4ae8-9f43-d3867628531b",
+    "issue_number": 4942,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4942",
+    "locations": [
+      "Cleveland, OH",
+      "Birmingham, AL",
+      "Dallas, TX",
+      "Pittsburgh, PA",
+      "Phoenix, AZ",
+      "Denver, CO"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Technology Undergraduate Intern",
+    "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1"
+  },
   "b651ebc4-6d28-49c4-86b6-85437f9cd16a": {
     "applied_at": null,
     "backfilled": false,
@@ -112734,7 +112799,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-22T17:28:44.322703Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-10T07:24:52.890419Z",
     "id": "b6e0a35c-d777-4e22-8f5f-3dad52729f18",
     "issue_number": 4331,
@@ -112742,7 +112808,7 @@
     "locations": [
       "Palm Bay, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -118464,7 +118530,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-22T17:28:44.322703Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-22T02:59:23.131134Z",
     "id": "bf82462d-93d3-4773-a8e1-16b976d11f21",
     "issue_number": 4929,
@@ -118472,7 +118539,7 @@
     "locations": [
       "Shakopee, MN"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -120679,6 +120746,34 @@
     ],
     "title": "Application Delivery Intern",
     "url": "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876"
+  },
+  "c25d28e1-efc5-48f1-a32a-2301221e190c": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Element Biosciences",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-18T13:57:59Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-22T17:28:44.322703Z",
+    "id": "c25d28e1-efc5-48f1-a32a-2301221e190c",
+    "issue_number": 4943,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4943",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "AI Intern",
+    "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004"
   },
   "c2641502-2d28-4f06-943d-4eff5c330d06": {
     "applied_at": null,
