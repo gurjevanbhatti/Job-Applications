@@ -4516,6 +4516,34 @@
     "title": "Scientific Software Intern - Scientific Software and Compilation",
     "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5435902008"
   },
+  "07331665-4451-4c87-940f-80b663a37460": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Heron Power",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-23T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-23T09:08:24.317500Z",
+    "id": "07331665-4451-4c87-940f-80b663a37460",
+    "issue_number": 4979,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4979",
+    "locations": [
+      "Scotts Valley, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Spring 2028"
+    ],
+    "title": "Electronics Design Engineer Intern",
+    "url": "http://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1/application?embed=true"
+  },
   "0733febe-3c41-4a60-967d-d5bdc004e232": {
     "applied_at": null,
     "backfilled": false,
@@ -7127,7 +7155,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-27T23:12:27.076706Z",
     "id": "0b534aaf-9aa3-43fe-9031-b39196951989",
     "issue_number": 2296,
@@ -7135,7 +7164,7 @@
     "locations": [
       "Boston, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -7236,7 +7265,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-07T20:45:06.903314Z",
     "id": "0b9bc238-c2f8-4a21-bab3-763ddfe3d051",
     "issue_number": 4144,
@@ -7244,7 +7274,7 @@
     "locations": [
       "Hunt Valley, Cockeysville, MD"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -7863,7 +7893,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-06T04:56:36.996085Z",
     "id": "0c7e5252-d2b8-45c7-880c-9923fc29984a",
     "issue_number": 2841,
@@ -7873,7 +7904,7 @@
       "Redmond, WA",
       "Santa Clara, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -12938,7 +12969,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-12T04:16:05.702465Z",
     "id": "14be2013-8cfc-4697-bee6-4079af413274",
     "issue_number": 3148,
@@ -12946,7 +12978,7 @@
     "locations": [
       "Lawrence, KS"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2026"
     ],
@@ -12994,7 +13026,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-29T23:07:02.080881Z",
     "id": "14dbefc9-5e7e-42f5-b526-0e0349f60cab",
     "issue_number": 2444,
@@ -13002,7 +13035,7 @@
     "locations": [
       "Brea, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -13310,7 +13343,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-17T20:58:12.150182Z",
     "id": "155c542e-420c-466c-a1bf-bc04efdf38ef",
     "issue_number": 4714,
@@ -13318,7 +13352,7 @@
     "locations": [
       "Ohio"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -13569,7 +13603,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-10T07:24:52.890419Z",
     "id": "15bb018d-b34c-43c5-aedd-34e5959886e6",
     "issue_number": 4296,
@@ -13577,7 +13612,7 @@
     "locations": [
       "Cambridge, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -30477,7 +30512,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-03T09:49:16.468173Z",
     "id": "30d5ee82-f9e5-43e2-907b-56d37014983a",
     "issue_number": 2653,
@@ -30485,7 +30521,7 @@
     "locations": [
       "Boise, ID"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -41591,6 +41627,34 @@
     "title": "Energy Analyst Intern - Economics",
     "url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005"
   },
+  "4394f2b2-b072-4aad-bea7-fef2e91ed40b": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Heron Power",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-23T00:00:00Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-23T09:08:24.317500Z",
+    "id": "4394f2b2-b072-4aad-bea7-fef2e91ed40b",
+    "issue_number": 4980,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4980",
+    "locations": [
+      "Scotts Valley, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Electronics Design Engineer Intern",
+    "url": "http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true"
+  },
   "43a087b0-8161-42b8-85f6-745398fec20d": {
     "applied_at": null,
     "backfilled": false,
@@ -42563,7 +42627,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-16T17:37:12.131793Z",
     "id": "452ac267-74ff-4744-b436-9697adac9e2b",
     "issue_number": 4636,
@@ -42571,7 +42636,7 @@
     "locations": [
       "Naples, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -43107,7 +43172,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T19:16:24.612746Z",
     "id": "4682a951-aa3a-4995-b3ec-2054fa633b00",
     "issue_number": 4222,
@@ -43116,7 +43182,7 @@
       "Montpelier, VT",
       "Addison, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -44422,7 +44488,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "48ec7114-260c-4931-8181-1e80872d7e1e",
     "issue_number": 3956,
@@ -44430,7 +44497,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -49988,7 +50055,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T15:39:37.139202Z",
     "id": "521dca87-5b35-4077-9bcb-82ffe7104757",
     "issue_number": 4400,
@@ -49996,7 +50064,7 @@
     "locations": [
       "Rock Hill, SC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -54266,7 +54334,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-15T00:00:10.189345Z",
     "id": "58a7d235-fdc2-41b7-ba89-7924c32fc3f6",
     "issue_number": 1617,
@@ -54274,7 +54343,7 @@
     "locations": [
       "Franklin, TN"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -61977,7 +62046,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-30T23:56:21.634315Z",
     "id": "663a7c79-649c-400d-b91b-5c791e4bae7e",
     "issue_number": 2524,
@@ -61985,7 +62055,7 @@
     "locations": [
       "Boston, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -64384,6 +64454,33 @@
     ],
     "title": "Product Management Leadership Program Intern",
     "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2"
+  },
+  "6a77ab97-fc80-4343-a702-94ab9a23dbb4": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Sierra Nevada Corporation",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-22T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-23T09:08:24.317500Z",
+    "id": "6a77ab97-fc80-4343-a702-94ab9a23dbb4",
+    "issue_number": 4981,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/4981",
+    "locations": [
+      "Lone Tree, CO"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "AI Intern",
+    "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254"
   },
   "6a8df327-be36-4d08-802c-d5a2793c0b67": {
     "applied_at": null,
@@ -100346,7 +100443,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-21T21:51:07.396864Z",
     "id": "a166b813-81bc-4e1d-ac14-cb827b65978b",
     "issue_number": 4882,
@@ -100354,7 +100452,7 @@
     "locations": [
       "Troy, MI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -130765,7 +130863,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-23T09:08:24.317500Z",
+    "expired_issue_closed": true,
     "found_at": "2026-09-23T00:31:37.039261Z",
     "id": "d21b7b94-4ec6-4789-9893-f5bcb8a6d2b8",
     "issue_number": 244,
@@ -130773,7 +130872,7 @@
     "locations": [
       "Palo Alto, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
