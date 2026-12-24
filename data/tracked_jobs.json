@@ -29080,6 +29080,33 @@
     "title": "Software Engineer Intern - Compiler",
     "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019103"
   },
+  "2e5f7a63-9a33-4530-8ca9-6b5226cad2dd": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Hewlett Packard Enterprise",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-24T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-24T20:59:46.169015Z",
+    "id": "2e5f7a63-9a33-4530-8ca9-6b5226cad2dd",
+    "issue_number": 5041,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5041",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Technology Solutions Intern",
+    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137"
+  },
   "2e667874-147e-40bc-a266-2cf266805e01": {
     "applied_at": null,
     "backfilled": false,
@@ -54668,6 +54695,33 @@
     "title": "Software Engineer Intern",
     "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Software-Engineer-Intern--Bachelor-s-Master-s--Santa-Clara--CA-_R2630003"
   },
+  "5855ac55-eb2a-41a7-9ebb-b4eb9cc7d87f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Sunoco",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-21T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-24T20:59:46.169015Z",
+    "id": "5855ac55-eb2a-41a7-9ebb-b4eb9cc7d87f",
+    "issue_number": 5042,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5042",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Spring 2027"
+    ],
+    "title": "IT Product Intern - Data and Analytics",
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1"
+  },
   "5866904c-1ee5-4973-8ca1-2c57ecb0569f": {
     "applied_at": null,
     "backfilled": false,
@@ -70285,7 +70339,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-24T20:59:46.169015Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-08T06:55:13.534500Z",
     "id": "72635ca5-7671-4247-990f-073794efc4b0",
     "issue_number": 4183,
@@ -70294,7 +70349,7 @@
       "Philadelphia, PA",
       "Pittsburgh, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -85322,6 +85377,35 @@
     ],
     "title": "Store Operations Corporate Facilities Intern",
     "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Store-Operations-Corporate-Facilities---Undergrad-Internship---Summer-2027_JR-02650834-1"
+  },
+  "8a941886-758f-4606-838c-624e65db1f94": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Evolve Technology",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-24T15:31:16Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-24T20:59:46.169015Z",
+    "id": "8a941886-758f-4606-838c-624e65db1f94",
+    "issue_number": 5043,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5043",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Applied Scientist Intern - CV & Sensor Fusion",
+    "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply"
   },
   "8a9e6891-293e-40a9-b0cc-86a38defec9c": {
     "applied_at": null,
@@ -102784,7 +102868,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-24T20:59:46.169015Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-29T00:25:28.115604Z",
     "id": "a3eba704-ea56-4226-a4d4-f13d668868f0",
     "issue_number": 2407,
@@ -102792,7 +102877,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2026"
     ],
@@ -110067,6 +110152,34 @@
     "title": "Software Engineering Intern",
     "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Engineering-Grad-Intern_R017101"
   },
+  "af909ffe-a2dc-4cbd-af5d-f0bcd785d494": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Public Service Enterprise Group",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-24T19:45:54Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-24T20:59:46.169015Z",
+    "id": "af909ffe-a2dc-4cbd-af5d-f0bcd785d494",
+    "issue_number": 5044,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5044",
+    "locations": [
+      "Newark, NJ"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "IT Intern - EAPS Integration",
+    "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors"
+  },
   "af90df40-7750-4ed6-bbb9-dec33e43d333": {
     "applied_at": null,
     "backfilled": false,
@@ -114278,7 +114391,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-24T20:59:46.169015Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-22T17:28:44.322703Z",
     "id": "b6461bf5-c633-4ae8-9f43-d3867628531b",
     "issue_number": 4942,
@@ -114291,7 +114405,7 @@
       "Phoenix, AZ",
       "Denver, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
