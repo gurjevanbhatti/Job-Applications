@@ -27175,7 +27175,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-25T07:40:28.524898Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-16T23:35:21.502102Z",
     "id": "2b25bc66-c236-4ad6-a4aa-04f781a6f467",
     "issue_number": 4653,
@@ -27183,7 +27184,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -34593,6 +34594,33 @@
     ],
     "title": "Software Engineer Intern",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160659379"
+  },
+  "382c1d7e-9dff-42e8-ad1e-6ad82f23a391": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Boise Cascade",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-25T03:10:56Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-25T07:40:28.524898Z",
+    "id": "382c1d7e-9dff-42e8-ad1e-6ad82f23a391",
+    "issue_number": 5047,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5047",
+    "locations": [
+      "Boise, ID"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Data Integration Intern",
+    "url": "https://recruiting2.ultipro.com/BOI1001BOIS/JobBoard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/OpportunityDetail?opportunityId=d89b2c0c-72f1-4514-be38-7811b328abad"
   },
   "383c78ed-5add-4c89-ac47-4ad72c83d9d5": {
     "applied_at": null,
@@ -68858,7 +68886,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-25T07:40:28.524898Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-23T16:36:13.242722Z",
     "id": "7054a4f7-debc-4bd9-90c1-4aa94588b98f",
     "issue_number": 4986,
@@ -68866,7 +68895,7 @@
     "locations": [
       "Palo Alto, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -85035,6 +85064,33 @@
     ],
     "title": "Application Programmer Analyst Intern",
     "url": "https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false"
+  },
+  "89c3ba5b-5207-46cc-a161-69b394346277": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Grande Cheese Company",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-25T03:02:28Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-25T07:40:28.524898Z",
+    "id": "89c3ba5b-5207-46cc-a161-69b394346277",
+    "issue_number": 5048,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5048",
+    "locations": [
+      "Fond du Lac, WI"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Sales Analytics Intern",
+    "url": "https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf"
   },
   "89c95261-7ed7-445d-9298-4131cf049e2a": {
     "applied_at": null,
@@ -101918,6 +101974,34 @@
     "title": "GIS Intern",
     "url": "https://careers.trccompanies.com/jobs/26961?icims=1"
   },
+  "a21ef6ca-cf2b-4e1e-839f-356225aecd9e": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Airborne Maintenance and Engineering Services",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-25T02:30:05Z",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-25T07:40:28.524898Z",
+    "id": "a21ef6ca-cf2b-4e1e-839f-356225aecd9e",
+    "issue_number": 5049,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5049",
+    "locations": [
+      "Wilmington, OH"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Software Engineer Intern",
+    "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1"
+  },
   "a22505cf-c011-48dc-aff0-642aa353830e": {
     "applied_at": null,
     "backfilled": false,
@@ -116914,7 +116998,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-25T07:40:28.524898Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "ba037060-528f-49ff-b5b3-2f36539debf0",
     "issue_number": 4465,
@@ -116922,7 +117007,7 @@
     "locations": [
       "Sunnyvale, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
