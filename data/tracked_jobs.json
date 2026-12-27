@@ -2817,7 +2817,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-27T08:08:03.128943Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "04b4dbd1-b727-40f2-9ac5-7dd5fe47a411",
     "issue_number": 3723,
@@ -2825,7 +2826,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -21407,7 +21408,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-27T08:08:03.128943Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-01T06:07:39.393007Z",
     "id": "20121440-8762-49f1-90f5-e7338ce8e83f",
     "issue_number": 3829,
@@ -21415,7 +21417,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -64992,8 +64994,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "641a58d8-9016-4da1-ab64-36431f12f02d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5236,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5236",
     "locations": [
       "Newport Beach, CA"
     ],
@@ -65076,8 +65078,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "64403f03-98a2-4ebe-9f72-4c78a6f1cf3d",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5237,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5237",
     "locations": [
       "Lowell, MA"
     ],
@@ -65636,8 +65638,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "651abcd8-db0b-4a2c-bffd-830babfc9013",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5238,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5238",
     "locations": [
       "Lafayette, IN"
     ],
@@ -66143,8 +66145,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "65fa8c16-e921-4721-bacc-bd8fa794eacd",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5239,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5239",
     "locations": [
       "Alpharetta, GA"
     ],
@@ -70650,8 +70652,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "6d190ac3-0039-40c3-b734-e09581542ce1",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5240,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5240",
     "locations": [
       "Fremont, CA"
     ],
@@ -70874,7 +70876,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-27T08:08:03.128943Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-01T06:07:39.393007Z",
     "id": "6d7c8aff-38bf-47ae-9a8f-d0e59340c82d",
     "issue_number": 3850,
@@ -70882,7 +70885,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -72408,8 +72411,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "6f858cf2-aade-4e09-9282-de2557b44779",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5241,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5241",
     "locations": [
       "Lowell, MA"
     ],
@@ -78163,8 +78166,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "7863dbfc-693c-4d06-9464-b3836800075f",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5242,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5242",
     "locations": [
       "Pequot Lakes, MN"
     ],
@@ -79662,8 +79665,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "7a8218a0-fbab-4439-b975-c175a89c281b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5243,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5243",
     "locations": [
       "Columbia, MD"
     ],
@@ -79803,8 +79806,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "7aba8d7a-0735-43a0-aac8-5fff21858673",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5244,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5244",
     "locations": [
       "Canada"
     ],
@@ -83093,8 +83096,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "804531a5-d61a-4eaf-8193-074dc14fd49c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5245,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5245",
     "locations": [
       "Canada"
     ],
@@ -84743,8 +84746,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "82d4064c-f4c5-43bd-a12f-a11022cd7e1c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5246,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5246",
     "locations": [
       "Elk Grove Village, IL"
     ],
@@ -85633,7 +85636,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-27T08:08:03.128943Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-01T06:07:39.393007Z",
     "id": "840df014-b6ce-43ef-8117-21c0c2d793ac",
     "issue_number": 3857,
@@ -85641,7 +85645,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -85690,8 +85694,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "84243e5f-a1f6-4a80-9dd0-66bbdc140099",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5247,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5247",
     "locations": [
       "Brentwood, MO",
       "Burr Ridge, IL"
@@ -85746,8 +85750,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "8431fe5f-8ee9-4bf0-a0de-74ca87ce7057",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5248,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5248",
     "locations": [
       "Wilmington, DE"
     ],
@@ -88467,8 +88471,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "88ae7567-c697-4246-bcf8-a776fbdef4a8",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5249,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5249",
     "locations": [
       "Syracuse, NY"
     ],
@@ -89118,8 +89122,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "893def53-b2c3-4455-8d24-2898a05df07b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5250,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5250",
     "locations": [
       "Lowell, MA"
     ],
@@ -90632,8 +90636,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "8b86fba4-709b-43e7-bc5c-577cf9559f66",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5251,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5251",
     "locations": [
       "Des Moines, IA"
     ],
@@ -92258,8 +92262,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "8dfb35f9-4dc3-450a-b656-02bf9eaa0a4b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5252,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5252",
     "locations": [
       "St Charles, MO"
     ],
@@ -92792,7 +92796,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-27T08:08:03.128943Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-01T06:07:39.393007Z",
     "id": "8e926a21-4df9-4b2d-b36c-eb60640b6d11",
     "issue_number": 3860,
@@ -92800,7 +92805,7 @@
     "locations": [
       "Chicago, IL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -92910,8 +92915,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "8ea81bde-b2ca-483d-9537-b625322ec830",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5253,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5253",
     "locations": [
       "Marlborough, MA"
     ],
@@ -94779,8 +94784,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "91161ea0-d6dd-4ad1-bee0-6306fe594f12",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5254,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5254",
     "locations": [
       "Remote in USA"
     ],
@@ -96172,8 +96177,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "931d9cb0-5f4e-4b5c-bc00-ef8bf78ba514",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5255,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5255",
     "locations": [
       "White Plains, NY"
     ],
@@ -98743,8 +98748,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "96b68bd5-f195-41eb-a28f-b68bfaac31a1",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5256,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5256",
     "locations": [
       "Lexington, MA"
     ],
@@ -100393,8 +100398,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "98feb6a3-27f6-443a-939a-21b701b9763c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5257,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5257",
     "locations": [
       "Lexington, MA"
     ],
@@ -101312,8 +101317,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "9a3a03a0-c431-417c-bb14-99bca9b3d167",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5258,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5258",
     "locations": [
       "Calgary, AB, Canada"
     ],
@@ -101735,8 +101740,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "9ac9a7c0-82e6-4d2d-af77-87add7ca483c",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5259,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5259",
     "locations": [
       "Lexington, MA"
     ],
@@ -105698,8 +105703,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "a01983fe-1c07-49b2-a8b4-705ffdc38624",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5260,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5260",
     "locations": [
       "Greenville, SC"
     ],
@@ -127022,7 +127027,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-27T08:08:03.128943Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "bf9299ac-aa72-49a9-ba23-ac1b89596bed",
     "issue_number": 3783,
@@ -127030,7 +127036,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -150678,7 +150684,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-27T08:08:03.128943Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "e2826a50-1d95-4c56-9ca3-5e3fe84ffa9d",
     "issue_number": 3798,
@@ -150686,7 +150693,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
