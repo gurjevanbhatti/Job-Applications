@@ -2124,7 +2124,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-30T08:19:26.266754Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-21T03:51:12.947255Z",
     "id": "037c3293-1211-4287-b8b8-9886583b4674",
     "issue_number": 3488,
@@ -2132,7 +2133,7 @@
     "locations": [
       "Sanford, NC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -38512,7 +38513,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-30T08:19:26.266754Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-14T01:46:49.204590Z",
     "id": "39fa3b6e-c238-4958-a741-72035b1798f4",
     "issue_number": 1565,
@@ -38520,7 +38522,7 @@
     "locations": [
       "Spokane Valley, WA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -44717,6 +44719,33 @@
     ],
     "title": "Applied AI Engineer Intern",
     "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true"
+  },
+  "427442c6-b703-4e30-9d2a-f846f21c83a6": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "TSC",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-29T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-30T08:19:26.266754Z",
+    "id": "427442c6-b703-4e30-9d2a-f846f21c83a6",
+    "issue_number": 5481,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5481",
+    "locations": [
+      "Plymouth, MA"
+    ],
+    "status": "new",
+    "terms": [
+      "Spring 2027"
+    ],
+    "title": "Hardware Engineering Spring Intern",
+    "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2"
   },
   "42828f60-4e94-49ac-9c56-a0d2ef5bbfe7": {
     "applied_at": null,
@@ -62437,7 +62466,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-30T08:19:26.266754Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-28T15:42:03.415053Z",
     "id": "5d11caab-2ae8-4dbf-9d64-b3e5984a4d30",
     "issue_number": 2365,
@@ -62445,7 +62475,7 @@
     "locations": [
       "Golden, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -103239,7 +103269,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-30T08:19:26.266754Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-17T20:58:12.150182Z",
     "id": "99ee61c9-6bf3-47a5-a1ce-f0f25ae64639",
     "issue_number": 4727,
@@ -103247,7 +103278,7 @@
     "locations": [
       "Boston, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -142995,7 +143026,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-30T08:19:26.266754Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-23T16:36:13.242722Z",
     "id": "d33b301b-2b58-406b-91df-e83c25f6ec22",
     "issue_number": 4989,
@@ -143003,7 +143035,7 @@
     "locations": [
       "Bible Hill, NS, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027"
     ],
@@ -164885,6 +164917,33 @@
     ],
     "title": "Unreal Engine Developer Intern - Se - Engin Unreal",
     "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GE-900---Dveloppeur-se--Engin-Unreal_123654"
+  },
+  "f1c232bc-cfc2-49c5-86cf-8ac7395cdca9": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "TSC",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-29T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-30T08:19:26.266754Z",
+    "id": "f1c232bc-cfc2-49c5-86cf-8ac7395cdca9",
+    "issue_number": 5482,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5482",
+    "locations": [
+      "Plymouth, MA"
+    ],
+    "status": "new",
+    "terms": [
+      "Spring 2027"
+    ],
+    "title": "Computer Engineer Intern",
+    "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2"
   },
   "f1c7e60b-3ea0-485f-8837-d4c6ba624b7a": {
     "applied_at": null,
