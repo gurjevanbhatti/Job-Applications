@@ -28413,6 +28413,34 @@
     "title": "Software Engineer Intern",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927"
   },
+  "28c06748-ed00-4c9c-a65b-a5818daff49f": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "CNH Industrial",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-31T16:17:47Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-31T17:53:15.045278Z",
+    "id": "28c06748-ed00-4c9c-a65b-a5818daff49f",
+    "issue_number": 5541,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5541",
+    "locations": [
+      "Oak Brook, IL"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Firmware Software Intern",
+    "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors"
+  },
   "28da2a86-9f2e-45b0-98d5-9daf28f8a39d": {
     "applied_at": null,
     "backfilled": false,
@@ -32772,7 +32800,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T17:53:15.045278Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-03T02:17:33.455468Z",
     "id": "2f4044bd-36a6-4537-a63e-6dbebb99c1ce",
     "issue_number": 2588,
@@ -32780,7 +32809,7 @@
     "locations": [
       "Santa Clara, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -48954,6 +48983,33 @@
     "title": "Software Development Intern",
     "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1"
   },
+  "47fca2ab-8b4c-4bff-b7a1-829cc3ba3f26": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "CNH Industrial",
+    "countries": [
+      "Canada"
+    ],
+    "date_posted": "2026-12-31T16:17:38Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-31T17:53:15.045278Z",
+    "id": "47fca2ab-8b4c-4bff-b7a1-829cc3ba3f26",
+    "issue_number": 5542,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5542",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Geomatics Engineer Intern",
+    "url": "https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors"
+  },
   "481d8320-9c2c-4f81-aa92-b65099da3cf9": {
     "applied_at": null,
     "backfilled": false,
@@ -59089,7 +59145,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T17:53:15.045278Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-02T02:21:57.775697Z",
     "id": "56e1dfac-300d-4571-981a-cbd476545e9c",
     "issue_number": 3908,
@@ -59097,7 +59154,7 @@
     "locations": [
       "San Diego, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -64127,6 +64184,34 @@
     ],
     "title": "Software Intern",
     "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Intern_2642700-1"
+  },
+  "5e934ce8-26e9-4be0-b3d7-79d85a7e898c": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Teradyne",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-31T16:01:18Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-31T17:53:15.045278Z",
+    "id": "5e934ce8-26e9-4be0-b3d7-79d85a7e898c",
+    "issue_number": 5543,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5543",
+    "locations": [
+      "North Reading, MA"
+    ],
+    "status": "new",
+    "terms": [
+      "Spring 2027"
+    ],
+    "title": "Design Engineer Co-op",
+    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors"
   },
   "5ee601fa-dabe-4eb8-ba08-3425be03a8e7": {
     "applied_at": null,
@@ -76277,7 +76362,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T17:53:15.045278Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-15T13:25:06.527974Z",
     "id": "7176271b-fd47-4350-8b25-2cf17d5dede4",
     "issue_number": 4541,
@@ -76285,7 +76371,7 @@
     "locations": [
       "Huntsville, AL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -91776,6 +91862,33 @@
     ],
     "title": "Software Development & Quality Assurance Intern",
     "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160"
+  },
+  "89091744-a2ad-4c70-833c-5523ab61774e": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "UBS",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-31T15:57:35Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-31T17:53:15.045278Z",
+    "id": "89091744-a2ad-4c70-833c-5523ab61774e",
+    "issue_number": 5544,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5544",
+    "locations": [
+      "Birmingham, MI"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "AI & Automation Intern",
+    "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773"
   },
   "891249a0-9f2a-498b-98ff-d66eb21d33a8": {
     "applied_at": null,
@@ -122388,7 +122501,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T17:53:15.045278Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T18:26:58.513436Z",
     "id": "b38fbf11-ee49-4c82-9378-8580cb7b7989",
     "issue_number": 5334,
@@ -122396,7 +122510,7 @@
     "locations": [
       "Brooklyn Park, MN"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -138079,7 +138193,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T17:53:15.045278Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-26T23:22:16.490839Z",
     "id": "c9e31c4f-86b8-46c5-9152-5c9ae49ea875",
     "issue_number": 2233,
@@ -138087,7 +138202,7 @@
     "locations": [
       "Pittsburgh, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -138238,6 +138353,33 @@
     ],
     "title": "Data Science Intern",
     "url": "https://ats.rippling.com/apexanalytix-careers/jobs/0cfde729-9d23-4186-91a7-464a4b87af53"
+  },
+  "ca29ace2-e4a1-40df-b003-db1e3737f374": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Shamrock Trading",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-31T07:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-31T17:53:15.045278Z",
+    "id": "ca29ace2-e4a1-40df-b003-db1e3737f374",
+    "issue_number": 5545,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5545",
+    "locations": [
+      "Overland Park, KS"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Analytics Engineer Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664"
   },
   "ca3f8898-4242-437d-93c0-86e4161f061a": {
     "applied_at": null,
@@ -138857,7 +138999,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T17:53:15.045278Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "cb1e10dd-7cb0-48fe-aaa6-1653de3b34a3",
     "issue_number": 4468,
@@ -138865,7 +139008,7 @@
     "locations": [
       "San Diego, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -152164,7 +152307,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T17:53:15.045278Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-03T02:17:33.455468Z",
     "id": "de7b4b55-30be-4b9e-bfbd-814812a2192f",
     "issue_number": 2642,
@@ -152172,7 +152316,7 @@
     "locations": [
       "Santa Clara, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -152593,7 +152737,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T17:53:15.045278Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "df129ce9-0001-4dac-97e7-f969c98bad79",
     "issue_number": 5162,
@@ -152601,7 +152746,7 @@
     "locations": [
       "Greenville, SC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -164830,7 +164975,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T17:53:15.045278Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-17T03:33:00.147826Z",
     "id": "ef8f841a-4240-4ebd-8a29-b19e60115b87",
     "issue_number": 4704,
@@ -164838,7 +164984,7 @@
     "locations": [
       "San Diego, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
