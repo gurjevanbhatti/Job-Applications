@@ -2915,6 +2915,35 @@
     "title": "Computational Mechanics & Meshing Intern",
     "url": "https://synopsys.avature.net/careers/JobDetail/19909"
   },
+  "04a04c63-f22f-4c1e-8a72-f5086a5cb891": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Nuro",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-31T01:01:39Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-31T10:08:23.010903Z",
+    "id": "04a04c63-f22f-4c1e-8a72-f5086a5cb891",
+    "issue_number": 5538,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5538",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://nuro.ai/careersitem?gh_jid=8470421"
+  },
   "04a691aa-579c-4daf-98c5-87a42434da2b": {
     "applied_at": null,
     "backfilled": false,
@@ -6786,7 +6815,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "09883111-1a30-42d3-96e7-8e745b882866",
     "issue_number": 3946,
@@ -6794,7 +6824,7 @@
     "locations": [
       "San Diego, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -7009,7 +7039,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "09b5bee1-e167-4a3e-a60a-e452fa9686d3",
     "issue_number": 5071,
@@ -7017,7 +7048,7 @@
     "locations": [
       "Baton Rouge, LA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -14044,7 +14075,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-25T09:12:32.536333Z",
     "id": "13cb67a5-c287-4ef1-a6ec-ff256d6c3e0b",
     "issue_number": 3665,
@@ -14052,7 +14084,7 @@
     "locations": [
       "Fort Collins, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -14328,7 +14360,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-21T21:51:07.396864Z",
     "id": "1446bd51-b2e4-4180-8f37-3b4b4802b3b0",
     "issue_number": 4866,
@@ -14336,7 +14369,7 @@
     "locations": [
       "Round Lake, IL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -16615,6 +16648,34 @@
     ],
     "title": "E-commerce Data Analytics Intern",
     "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038"
+  },
+  "1752e58f-73ae-4896-9f3a-c1add3bd13fb": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Altera",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-30T00:00:00Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-31T10:08:23.010903Z",
+    "id": "1752e58f-73ae-4896-9f3a-c1add3bd13fb",
+    "issue_number": 5539,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5539",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Network Architecture Graduate Intern",
+    "url": "https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Network-Architecture--Intern-_R03213"
   },
   "1766b9ad-6231-4035-b13d-f0f5bf630fbe": {
     "applied_at": null,
@@ -20392,7 +20453,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-02T02:21:57.775697Z",
     "id": "1d17aeb3-b139-4c68-9f5b-78b5ba335c82",
     "issue_number": 3895,
@@ -20400,7 +20462,7 @@
     "locations": [
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -29659,7 +29721,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "2a9c09c1-58d5-49a2-8b2b-3525a9930975",
     "issue_number": 5086,
@@ -29667,7 +29730,7 @@
     "locations": [
       "Monroe, LA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -29829,7 +29892,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "2ad3a6cb-0d1c-41b6-b3ae-bc790525f2ca",
     "issue_number": 5087,
@@ -29837,7 +29901,7 @@
     "locations": [
       "Moorestown, NJ"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -62939,7 +63003,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-21T21:51:07.396864Z",
     "id": "5cf23bbd-e524-47d1-bd16-396ff59b743d",
     "issue_number": 4872,
@@ -62948,7 +63013,7 @@
       "Boston, MA",
       "Quincy, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027",
       "Summer 2027"
@@ -68179,7 +68244,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-21T21:51:07.396864Z",
     "id": "6559e0f3-600e-4585-90e5-6f9850464012",
     "issue_number": 4873,
@@ -68187,7 +68253,7 @@
     "locations": [
       "Round Lake, IL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -70223,7 +70289,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-21T21:51:07.396864Z",
     "id": "6907633e-7a6f-476d-a809-c8afaecb7c57",
     "issue_number": 4874,
@@ -70231,7 +70298,7 @@
     "locations": [
       "Raleigh, NC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -70507,7 +70574,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "6971d524-7d9e-4185-b786-f7f697366c90",
     "issue_number": 5113,
@@ -70515,7 +70583,7 @@
     "locations": [
       "Buffalo, NY"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -79140,7 +79208,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-09-25T22:49:28.249442Z",
     "id": "756c644e-8ae2-4cba-adb6-f26f5d0532ef",
     "issue_number": 452,
@@ -79148,7 +79217,7 @@
     "locations": [
       "Nampa, ID"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -87770,7 +87839,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-16T23:35:21.502102Z",
     "id": "82fc8b32-4b52-4090-9e1e-1375efc42390",
     "issue_number": 4660,
@@ -87778,7 +87848,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -87884,7 +87954,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "831ae0d0-2efb-450d-be02-c7294771f31c",
     "issue_number": 5130,
@@ -87892,7 +87963,7 @@
     "locations": [
       "Baton Rouge, LA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -118411,7 +118482,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-22T22:20:05.265021Z",
     "id": "ae4e610c-7c28-465c-a2c9-138d18c8e2cf",
     "issue_number": 4957,
@@ -118419,7 +118491,7 @@
     "locations": [
       "Moon Twp, PA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -120354,7 +120426,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-09T04:13:31.251158Z",
     "id": "b06b44c1-8094-4f23-9c9d-e0e32d771e99",
     "issue_number": 4267,
@@ -120362,7 +120435,7 @@
     "locations": [
       "McLean, VA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -131264,7 +131337,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-28T03:25:05.571020Z",
     "id": "bfe76672-c2b2-4e3b-b67e-2f0fa5d94aa8",
     "issue_number": 3784,
@@ -131272,7 +131346,7 @@
     "locations": [
       "Boston, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027",
       "Summer 2027"
@@ -131732,6 +131806,34 @@
     ],
     "title": "Data Integrity Intern",
     "url": "https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern"
+  },
+  "c0a73649-705f-4e9a-bfcd-a255c47784d0": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "Microsoft",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-31T02:46:06Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2026-12-31T10:08:23.010903Z",
+    "id": "c0a73649-705f-4e9a-bfcd-a255c47784d0",
+    "issue_number": 5540,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5540",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Research Intern - Large Language Model Foundations",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603"
   },
   "c0aed789-49bb-4850-9de6-09203a4e1a7a": {
     "applied_at": null,
@@ -146622,7 +146724,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-26T23:22:16.490839Z",
     "id": "d6943265-b3db-43a3-84ab-48acea19c07d",
     "issue_number": 2235,
@@ -146630,7 +146733,7 @@
     "locations": [
       "Palo Alto, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -153921,8 +154024,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-31T02:53:56.509123Z",
     "id": "e0af30c0-eea6-4da4-9d47-44e079f479a0",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5532,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5532",
     "locations": [
       "Westport, CT"
     ],
@@ -154712,8 +154815,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-31T02:53:56.509123Z",
     "id": "e1de0ab5-e9db-486e-aadb-78139c0944a7",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5533,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5533",
     "locations": [
       "Idaho Falls, ID"
     ],
@@ -155000,8 +155103,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-31T02:53:56.509123Z",
     "id": "e234de69-adbb-43d8-9fe5-28eba50f4684",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5534,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5534",
     "locations": [
       "Ann Arbor, MI"
     ],
@@ -155225,8 +155328,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-31T02:53:56.509123Z",
     "id": "e28b8456-aceb-4d3f-a2d1-1a392af73e9b",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5535,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5535",
     "locations": [
       "Houston, TX"
     ],
@@ -155896,7 +155999,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-10-06T02:17:41.169451Z",
     "id": "e3aecdd8-6f13-40ba-9cff-b81b59d50ff5",
     "issue_number": 1016,
@@ -155905,7 +156009,7 @@
       "St. Louis, MO",
       "Effingham, IL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -159528,7 +159632,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "e7e8da9f-9121-4252-b228-ed5715169dc6",
     "issue_number": 4477,
@@ -159536,7 +159641,7 @@
     "locations": [
       "Atlanta, GA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -160519,7 +160624,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "e8eee0eb-fa42-491d-97ca-47c81b2ad85b",
     "issue_number": 5167,
@@ -160527,7 +160633,7 @@
     "locations": [
       "Baton Rouge, LA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -163480,7 +163586,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2026-12-31T10:08:23.010903Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-19T01:29:47.950137Z",
     "id": "ed7434b9-376e-4899-b642-573225c9c7c9",
     "issue_number": 3395,
@@ -163488,7 +163595,7 @@
     "locations": [
       "Albany, NY"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -168970,8 +169077,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-31T02:53:56.509123Z",
     "id": "f5473b6e-8945-4a40-95e8-806380cd1ed8",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5536,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5536",
     "locations": [
       "Princeton, NJ"
     ],
@@ -174790,8 +174897,8 @@
     "expired_issue_closed": false,
     "found_at": "2026-12-31T02:53:56.509123Z",
     "id": "fcce3234-0f40-450a-9fc1-d2295c6bd71a",
-    "issue_number": null,
-    "issue_url": null,
+    "issue_number": 5537,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5537",
     "locations": [
       "Princeton, NJ"
     ],
