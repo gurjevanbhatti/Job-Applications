@@ -1239,7 +1239,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T18:26:58.513436Z",
     "id": "01d78269-a848-4b15-aa87-bc0e688cfe18",
     "issue_number": 5304,
@@ -1247,7 +1248,7 @@
     "locations": [
       "Scarborough, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027"
     ],
@@ -9434,7 +9435,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-02T02:21:57.775697Z",
     "id": "0ce78668-9c34-4a29-95da-7b42b730b094",
     "issue_number": 3889,
@@ -9442,7 +9444,7 @@
     "locations": [
       "Dallas, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -14230,6 +14232,33 @@
     ],
     "title": "Data Engineer Intern - Data Platform - TikTok BP",
     "url": "https://lifeattiktok.com/search/7681783406632782085"
+  },
+  "140c9234-34d2-45ab-8b12-2cc3bd848150": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Dollar Tree",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T19:49:41.718853Z",
+    "id": "140c9234-34d2-45ab-8b12-2cc3bd848150",
+    "issue_number": 5568,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5568",
+    "locations": [
+      "Chesapeake, VA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Supply Chain Intern - Engineering & Analytics",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958"
   },
   "140fab22-0b1d-498c-a250-8373856250d9": {
     "applied_at": null,
@@ -25992,7 +26021,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "2543bd40-62da-4721-a4d2-d49c9c9e2c27",
     "issue_number": 5083,
@@ -26000,7 +26030,7 @@
     "locations": [
       "Huntsville, AL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -29036,6 +29066,35 @@
     ],
     "title": "Electrical Engineer Intern - Hardware",
     "url": "https://jobs.lever.co/CesiumAstro/ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c/apply"
+  },
+  "29d31f2c-0bd6-4ee9-9614-b0e230a67e1e": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "The Church of Jesus Christ of Latter-day Saints",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T11:29:08Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T19:49:41.718853Z",
+    "id": "29d31f2c-0bd6-4ee9-9614-b0e230a67e1e",
+    "issue_number": 5569,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5569",
+    "locations": [
+      "Riverton, UT",
+      "Lehi, UT"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "title": "Software Engineer Technical Intern",
+    "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280"
   },
   "29d4669a-675b-4d18-914c-50fdee2a6431": {
     "applied_at": null,
@@ -48908,7 +48967,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-28T21:38:21.720061Z",
     "id": "47bd67f8-9b9b-4dba-824e-4db253b33b87",
     "issue_number": 5394,
@@ -48916,7 +48976,7 @@
     "locations": [
       "Modesto, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -54504,7 +54564,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-10T07:24:52.890419Z",
     "id": "509a5b70-21c3-4e5a-b201-8d49361382bb",
     "issue_number": 4310,
@@ -54512,7 +54573,7 @@
     "locations": [
       "San Jose, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -58681,7 +58742,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-10T09:10:33.504400Z",
     "id": "55e6b934-6590-46a7-97c8-0304e24dd3bb",
     "issue_number": 3028,
@@ -58689,7 +58751,7 @@
     "locations": [
       "North Kingstown, RI"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -64381,6 +64443,34 @@
     ],
     "title": "Design Engineer Co-op",
     "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors"
+  },
+  "5e9666e2-df32-4457-8fe6-72e426e1720e": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "ASTM International",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T10:54:20Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T19:49:41.718853Z",
+    "id": "5e9666e2-df32-4457-8fe6-72e426e1720e",
+    "issue_number": 5570,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5570",
+    "locations": [
+      "West Conshohocken, PA",
+      "United States"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Publishing Analyst Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33"
   },
   "5ee601fa-dabe-4eb8-ba08-3425be03a8e7": {
     "applied_at": null,
@@ -70373,7 +70463,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-07T20:45:06.903314Z",
     "id": "68caa801-ba48-4584-94dd-655e4aa29e97",
     "issue_number": 4145,
@@ -70383,7 +70474,7 @@
       "Redmond, WA",
       "NYC"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -84686,7 +84777,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T18:26:58.513436Z",
     "id": "7df27851-3b1a-4557-b71e-21abbef02c9d",
     "issue_number": 5326,
@@ -84694,7 +84786,7 @@
     "locations": [
       "Scarborough, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -89588,7 +89680,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-23T16:36:13.242722Z",
     "id": "858cc8e0-9d59-420c-83fa-7b2401761216",
     "issue_number": 4987,
@@ -89596,7 +89689,7 @@
     "locations": [
       "Minneapolis, MN"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -93953,7 +94046,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-04T21:39:28.839713Z",
     "id": "8b6954b4-b68d-4785-8074-d80492785352",
     "issue_number": 4083,
@@ -93961,7 +94055,7 @@
     "locations": [
       "Fort Collins, CO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -96886,7 +96980,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T18:26:58.513436Z",
     "id": "8f6f604c-9c9d-447b-9a3d-1c13756085a8",
     "issue_number": 5328,
@@ -96894,7 +96989,7 @@
     "locations": [
       "Scarborough, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -98316,6 +98411,33 @@
     "title": "Algorithm Apps Engineer Intern",
     "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586"
   },
+  "91368a17-5acd-4360-9bbf-de91e15bbe18": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Pasco County",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T05:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T19:49:41.718853Z",
+    "id": "91368a17-5acd-4360-9bbf-de91e15bbe18",
+    "issue_number": 5571,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5571",
+    "locations": [
+      "Land O' Lakes, FL"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "GIS Intern - GIS, Utilities",
+    "url": "https://www.governmentjobs.com/careers/pasco/jobs/5593927-0"
+  },
   "91392c37-e116-42a1-8566-d26fc39fd348": {
     "applied_at": null,
     "backfilled": false,
@@ -98816,7 +98938,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-03T00:50:50.734530Z",
     "id": "91e76e3c-b141-4d2f-b55a-18741a8609c2",
     "issue_number": 3972,
@@ -98824,7 +98947,7 @@
     "locations": [
       "St. Louis, MO"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Fall 2027"
     ],
@@ -99610,7 +99733,8 @@
       "Master's",
       "Associate's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "931d9cb0-5f4e-4b5c-bc00-ef8bf78ba514",
     "issue_number": 5255,
@@ -99618,7 +99742,7 @@
     "locations": [
       "White Plains, NY"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -101795,6 +101919,34 @@
     ],
     "title": "Engineering Software and Analysis Intern",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/Engineering-Software-and-Analysis-Intern_R10258772"
+  },
+  "9601e6bf-bf1b-4efb-8ec3-006daba7d1ec": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "ASTM International",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T10:54:21Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T19:49:41.718853Z",
+    "id": "9601e6bf-bf1b-4efb-8ec3-006daba7d1ec",
+    "issue_number": 5572,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5572",
+    "locations": [
+      "West Conshohocken, PA",
+      "United States"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Additive Manufacturing Materials Data Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42"
   },
   "960287c6-89d0-43d7-98da-9b444505a22a": {
     "applied_at": null,
@@ -110331,7 +110483,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "a117f14e-2788-4d15-8f21-2f9bea8ad3ab",
     "issue_number": 5261,
@@ -110339,7 +110492,7 @@
     "locations": [
       "Lexington, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027",
       "Summer 2027"
@@ -117035,7 +117188,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T18:26:58.513436Z",
     "id": "ab1941a7-5cc9-452c-9b0e-0aee75d0eb67",
     "issue_number": 5333,
@@ -117043,7 +117197,7 @@
     "locations": [
       "Houston, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -118393,7 +118547,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-22T02:59:23.131134Z",
     "id": "ad8e2cc1-6473-452f-8f18-02f30a23eca0",
     "issue_number": 4927,
@@ -118401,7 +118556,7 @@
     "locations": [
       "United States"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -123725,7 +123880,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "b5280d63-518a-4482-b34f-885cc0fb72d0",
     "issue_number": 5144,
@@ -123733,7 +123889,7 @@
     "locations": [
       "Jupiter, FL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -130367,6 +130523,34 @@
     "title": "Data & Analytics Co-op",
     "url": "https://job-boards.greenhouse.io/later/jobs/8880737002"
   },
+  "be584220-517a-40f3-92df-16a573830948": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "ASTM International",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T10:54:20Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T19:49:41.718853Z",
+    "id": "be584220-517a-40f3-92df-16a573830948",
+    "issue_number": 5573,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5573",
+    "locations": [
+      "West Conshohocken, PA",
+      "United States"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Additive Manufacturing Data Analyst Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92"
+  },
   "be6ad631-0dc1-427c-aaf1-88f8916fd4e9": {
     "applied_at": null,
     "backfilled": false,
@@ -135797,6 +135981,34 @@
     ],
     "title": "Machine Learning Intern",
     "url": "https://job-boards.greenhouse.io/covar/jobs/5240360007"
+  },
+  "c593c83f-767e-418e-a4c1-2099e353db44": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Adidas",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T10:20:59Z",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T19:49:41.718853Z",
+    "id": "c593c83f-767e-418e-a4c1-2099e353db44",
+    "issue_number": 5574,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5574",
+    "locations": [
+      "Portland, OR"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "AI & Automation Engineering Intern - Software Engineering",
+    "url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors"
   },
   "c59a1b99-17f3-442e-99fa-80e233cb39fb": {
     "applied_at": null,
@@ -147440,7 +147652,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "d6f761fd-f4af-47c9-b9aa-8492a11dd742",
     "issue_number": 4472,
@@ -147448,7 +147661,7 @@
     "locations": [
       "Salt Lake City, UT"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -154912,7 +155125,8 @@
       "Bachelor's",
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-22T02:59:23.131134Z",
     "id": "e10700ed-07bd-4666-9565-50a5700c7335",
     "issue_number": 4934,
@@ -154920,7 +155134,7 @@
     "locations": [
       "United States"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -155984,7 +156198,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-12T07:51:36.101763Z",
     "id": "e2b1027e-d147-4e35-b00f-a256a1144814",
     "issue_number": 4474,
@@ -155992,7 +156207,7 @@
     "locations": [
       "Hillsboro, OR"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -162855,7 +163070,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T18:26:58.513436Z",
     "id": "eb9b07ca-938f-46f4-84e9-4b1d2f90fa8c",
     "issue_number": 5342,
@@ -162863,7 +163079,7 @@
     "locations": [
       "Houston, TX"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -163112,7 +163328,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "ebf025b4-6031-4aa7-a036-944573ae9d12",
     "issue_number": 5171,
@@ -163120,7 +163337,7 @@
     "locations": [
       "Huntsville, AL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -165226,6 +165443,33 @@
     "title": "Mixed Signal Circuit Design Co-op",
     "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41222"
   },
+  "ef4dd4d9-f171-483b-9862-772ec24d1da1": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Dollar Tree",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T00:00:00Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T19:49:41.718853Z",
+    "id": "ef4dd4d9-f171-483b-9862-772ec24d1da1",
+    "issue_number": 5575,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5575",
+    "locations": [
+      "Chesapeake, VA"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "Merchandising Intern Co-op - Advanced Analytics",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878"
+  },
   "ef61d0e9-01f8-4c6d-a590-f6bac4200599": {
     "applied_at": null,
     "backfilled": false,
@@ -165754,7 +165998,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-19T18:28:24.513120Z",
     "id": "f015f687-d0c7-457d-b211-12b8b167fe60",
     "issue_number": 3400,
@@ -165762,7 +166007,7 @@
     "locations": [
       "Rochester, NY"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -166464,7 +166709,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T19:49:41.718853Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-31T23:07:24.796039Z",
     "id": "f12edd28-7430-4c0d-9db0-ed7461757328",
     "issue_number": 5556,
@@ -166472,7 +166718,7 @@
     "locations": [
       "Toronto, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
