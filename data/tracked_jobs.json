@@ -54839,7 +54839,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T03:48:00.984172Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-21T03:51:12.947255Z",
     "id": "513802ee-1c64-4abf-bab6-8b1bb6e754ec",
     "issue_number": 3513,
@@ -54848,7 +54849,7 @@
       "Austin, TX",
       "Torrance, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -71782,6 +71783,33 @@
     "title": "Water Infrastructure Intern - Water Infrastructure",
     "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405"
   },
+  "6ad29600-4b23-4ec1-9c26-8a41dbc7b90e": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "Stuller",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T00:12:56Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T03:48:00.984172Z",
+    "id": "6ad29600-4b23-4ec1-9c26-8a41dbc7b90e",
+    "issue_number": 5558,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5558",
+    "locations": [
+      "Lafayette, LA"
+    ],
+    "status": "new",
+    "terms": [
+      "N/A"
+    ],
+    "title": "Design Technologist Intern",
+    "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US"
+  },
   "6ad57247-699c-41de-9362-2395f80865d4": {
     "applied_at": null,
     "backfilled": false,
@@ -74483,7 +74511,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T03:48:00.984172Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-16T06:43:28.268995Z",
     "id": "6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb",
     "issue_number": 4604,
@@ -74491,7 +74520,7 @@
     "locations": [
       "Olathe, KS"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2026"
     ],
@@ -132550,6 +132579,35 @@
     "title": "AI-Agentic Embedded Software Development Intern",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989"
   },
+  "c117fef7-3e9f-444c-9d03-3a5fe5d87163": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": true,
+    "company": "IBM",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2026-12-31T23:41:37Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-01T03:48:00.984172Z",
+    "id": "c117fef7-3e9f-444c-9d03-3a5fe5d87163",
+    "issue_number": 5559,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5559",
+    "locations": [
+      "San Jose, CA",
+      "Yorktown Heights, NY"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "AI Native Hardware & Software Codesign Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488"
+  },
   "c120e840-2885-40e3-8061-0b63ca8cd259": {
     "applied_at": null,
     "backfilled": false,
@@ -141413,7 +141471,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T03:48:00.984172Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-11T00:30:05.300857Z",
     "id": "cebbe8f9-49eb-4bc9-a771-c746c20810b6",
     "issue_number": 4384,
@@ -141421,7 +141480,7 @@
     "locations": [
       "Burbank, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -152317,7 +152376,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-01T03:48:00.984172Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-14T17:22:08.943884Z",
     "id": "de16fa30-e19a-479b-bde7-82f303ea9dd2",
     "issue_number": 4508,
@@ -152325,7 +152385,7 @@
     "locations": [
       "Woodstock, ON, Canada"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
