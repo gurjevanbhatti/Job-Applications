@@ -22763,7 +22763,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-02T07:43:22.169772Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "20dbc690-6a46-49d5-8799-e50803538575",
     "issue_number": 5210,
@@ -22771,7 +22772,7 @@
     "locations": [
       "Lexington, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -39774,7 +39775,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-02T07:43:22.169772Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-30T01:26:36.729256Z",
     "id": "3a7d14b9-84c6-4754-a0fc-a27fde38efbe",
     "issue_number": 5471,
@@ -39782,7 +39784,7 @@
     "locations": [
       "North Reading, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Spring 2027"
     ],
@@ -102474,7 +102476,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-02T07:43:22.169772Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "96b68bd5-f195-41eb-a28f-b68bfaac31a1",
     "issue_number": 5256,
@@ -102482,7 +102485,7 @@
     "locations": [
       "Lexington, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Winter 2027",
       "Summer 2027"
@@ -105636,7 +105639,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-02T07:43:22.169772Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-29T04:00:43.258642Z",
     "id": "9afdd24d-11ee-4a69-8076-8aafd1ac2843",
     "issue_number": 5443,
@@ -105644,7 +105648,7 @@
     "locations": [
       "Santa Monica, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -163816,7 +163820,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-02T07:43:22.169772Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-21T21:51:07.396864Z",
     "id": "ec8f1998-d05d-44ab-b189-9a32593a651a",
     "issue_number": 4890,
@@ -163824,7 +163829,7 @@
     "locations": [
       "Boston, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
