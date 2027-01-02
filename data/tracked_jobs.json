@@ -96355,7 +96355,8 @@
     "degrees": [
       "Master's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-02T01:03:29.456826Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-14T20:26:30.790208Z",
     "id": "8e9af166-ff54-453a-b560-244a89a45555",
     "issue_number": 3282,
@@ -96364,7 +96365,7 @@
       "Chicago, IL",
       "Lincolnshire, IL"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -111901,7 +111902,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-02T01:03:29.456826Z",
+    "expired_issue_closed": true,
     "found_at": "2026-11-20T08:01:32.528126Z",
     "id": "a330f92d-8bbe-4101-99dd-42c10ff9ec7a",
     "issue_number": 3439,
@@ -111909,7 +111911,7 @@
     "locations": [
       "Milpitas, CA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "N/A"
     ],
@@ -137750,6 +137752,33 @@
     ],
     "title": "Data Analytics & Business Intelligence Intern",
     "url": "https://www.biodesix.com/careers/current-openings?gh_jid=4485182009"
+  },
+  "c88207df-b92b-4bd8-b016-d13902b74c27": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "WingSwept",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-02T00:07:22Z",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-02T01:03:29.456826Z",
+    "id": "c88207df-b92b-4bd8-b016-d13902b74c27",
+    "issue_number": 5576,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5576",
+    "locations": [
+      "Garner, NC"
+    ],
+    "status": "new",
+    "terms": [
+      "Spring 2027"
+    ],
+    "title": "Full Stack Web Developer Intern",
+    "url": "https://wingswept.bamboohr.com/careers/10/"
   },
   "c88eff3d-aa92-400f-81af-bc057b38bc77": {
     "applied_at": null,
@@ -177218,6 +177247,34 @@
     ],
     "title": "Software Engineer Intern",
     "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Minneapolis-MN/Software-Engineering-Intern_8940"
+  },
+  "fef097d5-db46-4355-a91c-0d7cba94c0b6": {
+    "applied_at": null,
+    "backfilled": false,
+    "big_tech": false,
+    "company": "CLO Virtual Fashion",
+    "countries": [
+      "USA"
+    ],
+    "date_posted": "2027-01-01T23:31:43Z",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "expired_issue_closed": false,
+    "found_at": "2027-01-02T01:03:29.456826Z",
+    "id": "fef097d5-db46-4355-a91c-0d7cba94c0b6",
+    "issue_number": 5577,
+    "issue_url": "https://github.com/gurjevanbhatti/Job-Applications/issues/5577",
+    "locations": [
+      "United States"
+    ],
+    "status": "new",
+    "terms": [
+      "Summer 2027"
+    ],
+    "title": "R&D Intern",
+    "url": "https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply"
   },
   "fefe3900-bf9a-4fe1-8ede-259288aed3e1": {
     "applied_at": null,
