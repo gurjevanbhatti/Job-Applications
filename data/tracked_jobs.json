@@ -48290,7 +48290,8 @@
       "Master's",
       "PhD"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-02T14:50:46.595646Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-26T13:44:43.348033Z",
     "id": "468c9155-9471-48ad-9d7b-1b0fccdd3f41",
     "issue_number": 5226,
@@ -48298,7 +48299,7 @@
     "locations": [
       "Lexington, MA"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
@@ -156316,7 +156317,8 @@
     "degrees": [
       "Bachelor's"
     ],
-    "expired_issue_closed": false,
+    "expired_at": "2027-01-02T14:50:46.595646Z",
+    "expired_issue_closed": true,
     "found_at": "2026-12-25T20:34:34.251617Z",
     "id": "e2ca2135-6d8b-40f8-bf39-defba60718e1",
     "issue_number": 5164,
@@ -156324,7 +156326,7 @@
     "locations": [
       "Mt Laurel Township, NJ"
     ],
-    "status": "new",
+    "status": "expired",
     "terms": [
       "Summer 2027"
     ],
